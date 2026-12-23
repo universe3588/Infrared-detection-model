@@ -1,0 +1,2 @@
+backbone,dataset,role,Pd,Fa,IoU,n_images,seconds,threshold,match_dist,ckpt
+uiu,NUAA-SIRST,teacher,1.000000,1.703307e-06,0.776036,86,322.8048937320709,0.5,3.0,/root/autodl-tmp/Infrared-detection-model/IEEE_TIP_UIU-Net-main/saved_models/uiunet_irstd/NUAA-SIRST_20261030_151749/uiunet_best.pth.tar

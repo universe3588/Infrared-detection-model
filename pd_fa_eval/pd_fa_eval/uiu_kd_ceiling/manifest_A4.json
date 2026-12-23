@@ -1,0 +1,16 @@
+{
+  "jobs": [
+    {
+      "backbone": "uiu",
+      "dataset": "NUAA-SIRST",
+      "role": "teacher",
+      "ckpt": "IEEE_TIP_UIU-Net-main/saved_models/uiunet_irstd/NUAA-SIRST_20261030_151749/uiunet_best.pth.tar"
+    },
+    {
+      "backbone": "uiu",
+      "dataset": "NUAA-SIRST",
+      "role": "student",
+      "ckpt": "IEEE_TIP_UIU-Net-main/compress_runs/kd_ceiling_NUAA-SIRST_20261119_211657/A4_seg_region_kd1/NUAA-SIRST_distill_20261119_220121/student_best.pth.tar"
+    }
+  ]
+}

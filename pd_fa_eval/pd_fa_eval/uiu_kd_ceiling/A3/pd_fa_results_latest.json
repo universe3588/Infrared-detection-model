@@ -1,0 +1,40 @@
+[
+  {
+    "backbone": "uiu",
+    "dataset": "NUAA-SIRST",
+    "role": "teacher",
+    "ckpt": "/root/autodl-tmp/Infrared-detection-model/IEEE_TIP_UIU-Net-main/saved_models/uiunet_irstd/NUAA-SIRST_20261030_151749/uiunet_best.pth.tar",
+    "Pd": 1.0,
+    "Fa": 1.7033066860465116e-06,
+    "IoU": 0.7760362243120864,
+    "n_images": 86,
+    "seconds": 327.589720249176,
+    "threshold": 0.5,
+    "match_dist": 3.0,
+    "note": "prob@thr + centroid<match_dist; Fa=unmatched_pred_pixels/all_pixels",
+    "extra": {
+      "targets": 109.0,
+      "pd_hits": 109.0,
+      "fa_pixels": 15.0
+    }
+  },
+  {
+    "backbone": "uiu",
+    "dataset": "NUAA-SIRST",
+    "role": "student",
+    "ckpt": "/root/autodl-tmp/Infrared-detection-model/IEEE_TIP_UIU-Net-main/compress_runs/kd_ceiling_NUAA-SIRST_20261119_211657/A3_seg_region/NUAA-SIRST_distill_20261119_211723/student_best.pth.tar",
+    "Pd": 0.981651376146789,
+    "Fa": 1.4761991279069767e-06,
+    "IoU": 0.7536656891495601,
+    "n_images": 86,
+    "seconds": 205.7816526889801,
+    "threshold": 0.5,
+    "match_dist": 3.0,
+    "note": "prob@thr + centroid<match_dist; Fa=unmatched_pred_pixels/all_pixels",
+    "extra": {
+      "targets": 109.0,
+      "pd_hits": 107.0,
+      "fa_pixels": 13.0
+    }
+  }
+]

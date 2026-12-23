@@ -1,0 +1,3 @@
+remove_ratio,topk_I,bottomk_I,bottomk_l1,random_mean,random_std,random_s0,random_s1
+0.00,0.7358,0.7358,0.7358,0.7358,0.0000,0.7358,0.7358
+0.30,0.0000,0.4681,0.0000,0.0213,0.0301,0.0426,0.0000

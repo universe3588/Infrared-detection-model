@@ -1,0 +1,21 @@
+{
+  "backbone": "dna",
+  "dataset": "NUAA-SIRST",
+  "teacher": "D:\\Desktop\\红外检测模型\\DNANet\\result\\NUAA-SIRST_DNANet_14_10_2026_11_07_43_wDS\\mIoU__DNANet_NUAA-SIRST_epoch.pth.tar",
+  "scores": "D:\\Desktop\\红外检测模型\\DNANet\\compress_runs\\NUAA-SIRST_pipeline_20261029_181406\\scores.pt",
+  "random_seeds": [
+    0,
+    1
+  ],
+  "l1_direction": "bottom-k (remove smallest l1)",
+  "random": "nested permutation per seed",
+  "comask": "same drop indices for all co-masked producers of a stage",
+  "eval_mode": true,
+  "widths": [
+    16,
+    32,
+    64,
+    128,
+    256
+  ]
+}
