@@ -1,0 +1,5 @@
+KD=/root/autodl-tmp/Infrared-detection-model/UIUNet/compress_runs/kd_ceiling_NUAA-SIRST_20261119_211657
+A3=/root/autodl-tmp/Infrared-detection-model/UIUNet/compress_runs/kd_ceiling_NUAA-SIRST_20261119_211657/A3_seg_region/NUAA-SIRST_distill_20261119_211723/student_best.pth.tar
+A4=/root/autodl-tmp/Infrared-detection-model/UIUNet/compress_runs/kd_ceiling_NUAA-SIRST_20261119_211657/A4_seg_region_kd1/NUAA-SIRST_distill_20261119_220121/student_best.pth.tar
+TCH=/root/autodl-tmp/Infrared-detection-model/UIUNet/saved_models/uiunet_irstd/NUAA-SIRST_20261030_151749/uiunet_best.pth.tar
+ROLES=teacher,student
