@@ -46,43 +46,12 @@ fmt_hms() {
   printf "%02d:%02d:%02d" $((s/3600)) $(((s%3600)/60)) $((s%60))
 }
 
-repo_candidates() {
-  case "$1" in
-    dna) echo "DNANet Infrared-Small-Target-Detection-master" ;;
-    # 服务器上的正式目录名是 MSHNet-main / IEEE_TIP_UIU-Net-main；
-    # 同名的 MSHNet / UIUNet 可能只是空目录或代码副本，不能只看目录是否存在
-    msh) echo "MSHNet-main MSHNet" ;;
-    uiu) echo "IEEE_TIP_UIU-Net-main UIUNet" ;;
-  esac
-}
-
-# 选出同时具备教师权重和 compress/ 包的仓库目录
 repo_dir() {
-  local bb="$1" ds="$2" d repo tch
-  for d in $(repo_candidates "$bb"); do
-    repo="$ROOT/$d"
-    [[ -d "$repo/compress" ]] || continue
-    tch="$(find_teacher "$bb" "$ds" "$repo")"
-    if [[ -n "$tch" && -f "$tch" ]]; then
-      echo "$repo"
-      return
-    fi
-  done
-}
-
-report_missing_teacher() {
-  local bb="$1" ds="$2" d repo
-  echo "[err] teacher for $bb/$ds not found. searched:"
-  for d in $(repo_candidates "$bb"); do
-    repo="$ROOT/$d"
-    if [[ ! -d "$repo" ]]; then
-      echo "  - $repo  (目录不存在)"
-    elif [[ ! -d "$repo/compress" ]]; then
-      echo "  - $repo  (缺少 compress/)"
-    else
-      echo "  - $repo  teacher=$(find_teacher "$bb" "$ds" "$repo")"
-    fi
-  done
+  case "$1" in
+    dna) for d in DNANet Infrared-Small-Target-Detection-master; do [[ -d "$ROOT/$d" ]] && { echo "$ROOT/$d"; return; }; done ;;
+    msh) for d in MSHNet MSHNet-main; do [[ -d "$ROOT/$d" ]] && { echo "$ROOT/$d"; return; }; done ;;
+    uiu) for d in UIUNet IEEE_TIP_UIU-Net-main; do [[ -d "$ROOT/$d" ]] && { echo "$ROOT/$d"; return; }; done ;;
+  esac
 }
 
 # 主实验使用的教师权重（目录名里的日期不是可排序格式，必须写死）
@@ -132,12 +101,10 @@ for j in "${JOB_ARR[@]}"; do
   I=$((I + 1))
   bb="${j%%:*}"
   ds="${j#*:}"
-  repo="$(repo_dir "$bb" "$ds")"
-  if [[ -z "$repo" ]]; then
-    report_missing_teacher "$bb" "$ds"
-    exit 1
-  fi
+  repo="$(repo_dir "$bb")"
+  [[ -n "$repo" ]] || { echo "[err] repo for $bb not found"; exit 1; }
   tch="$(find_teacher "$bb" "$ds" "$repo")"
+  [[ -n "$tch" && -f "$tch" ]] || { echo "[err] teacher for $bb/$ds not found under $repo"; exit 1; }
   [[ -d "$DATA_ROOT/$ds" ]] || { echo "[err] dataset missing: $DATA_ROOT/$ds"; exit 1; }
   scores="$(find_scores "$bb" "$ds" "$repo")"
   out="$OUT_ROOT/${bb}_${ds}"
