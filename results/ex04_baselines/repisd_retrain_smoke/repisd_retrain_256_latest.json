@@ -1,0 +1,16 @@
+{
+  "created": "20261224_184514",
+  "rows": [
+    {
+      "dataset": "NUAA-SIRST",
+      "model": "RepISD-Net-retrain",
+      "n_images": 86,
+      "IoU": 0.0,
+      "nIoU": 0.0,
+      "Pd": 0.0,
+      "Fa": 0.0,
+      "Fa_1e6": 0.0,
+      "ckpt": "results\\ex04_baselines\\repisd_retrain_smoke\\NUAA-SIRST\\deploy.pth.tar"
+    }
+  ]
+}

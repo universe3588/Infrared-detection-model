@@ -49,8 +49,8 @@ def main():
         img = Image.open(data / "images" / f"{stem}.png").convert("RGB")
         img = img.resize((args.size, args.size), Image.BILINEAR)
         img.save(img_dir / f"{stem}.png")
-        # 相对 deploy_rk3588/，便于在该目录执行 convert_rknn.py
-        lines.append(f"outputs/calib_nuaa_int8/images/{stem}.png")
+        # rknn-toolkit2 按 calib_list.txt 所在目录解析相对路径
+        lines.append(f"images/{stem}.png")
 
     (out / "calib_list.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
     (out / "calib_ids.txt").write_text("\n".join(picked) + "\n", encoding="utf-8")

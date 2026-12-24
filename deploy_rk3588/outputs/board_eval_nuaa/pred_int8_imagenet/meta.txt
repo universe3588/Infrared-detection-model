@@ -1,0 +1,5 @@
+rknn=/userdata/dnanet_bench/student_nuaa_int8_imagenet.rknn
+n=86
+input_dims=[1, 256, 256, 3]
+output_dims=[1, 1, 256, 256]
+out_elems=65536

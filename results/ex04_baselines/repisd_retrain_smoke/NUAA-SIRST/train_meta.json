@@ -1,0 +1,8 @@
+{
+  "dataset": "NUAA-SIRST",
+  "best_epoch": 1,
+  "best_val_iou": 0.0,
+  "train_ckpt": "results\\ex04_baselines\\repisd_retrain_smoke\\NUAA-SIRST\\best_train.pth.tar",
+  "deploy_ckpt": "results\\ex04_baselines\\repisd_retrain_smoke\\NUAA-SIRST\\deploy.pth.tar",
+  "protocol": "from scratch, 256, RepISD dice/Adagrad, project split"
+}

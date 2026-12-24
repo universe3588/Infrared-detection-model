@@ -1,0 +1,18 @@
+{
+  "created": "20261224_170739",
+  "thr": 0.5,
+  "rows": [
+    {
+      "dataset": "NUAA-SIRST",
+      "official_side": 256,
+      "n_images": 86,
+      "original_IoU": 0.5859218436873748,
+      "original_nIoU": 0.5886577388111639,
+      "official_resize_IoU": 0.6110823407560849,
+      "official_resize_nIoU": 0.6051655143315721,
+      "input256_IoU": 0.6714285714285714,
+      "input256_nIoU": 0.7092127600905173,
+      "ckpt": "D:\\Desktop\\\u7ea2\u5916\u68c0\u6d4b\u6a21\u578b\\Lightweight model comparison\\L2SKNet\\log\\NUAA-SIRST\\L2SKNet_UNet\\best_miou.pth.tar"
+    }
+  ]
+}

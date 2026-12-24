@@ -1,0 +1,3 @@
+dataset,model,n_images,IoU,nIoU,iou_std,iou_median,Pd,Fa,Fa_1e6,gt_resize_mismatch,ckpt
+NUAA-SIRST,L2SKNet_UNet,2,0.7151162790697675,0.6960093896713615,0.02934272300469487,0.6960093896713615,1.0,0.0,0.0,2,D:\Desktop\红外检测模型\Lightweight model comparison\L2SKNet\log\NUAA-SIRST\L2SKNet_UNet\best_miou.pth.tar
+NUAA-SIRST,DNA-student,2,0.8670886075949367,0.8610404297427199,0.009188577890867966,0.8610404297427199,1.0,0.0,0.0,2,D:\Desktop\红外检测模型\DNANet\compress_runs\NUAA-SIRST_pipeline_20261029_181406\student_best.pth.tar

@@ -1,0 +1,2 @@
+dataset,model,n_images,IoU,nIoU,Pd,Fa,Fa_1e6,ckpt
+NUAA-SIRST,RepISD-Net-retrain,86,0.0,0.0,0.0,0.0,0.0,results\ex04_baselines\repisd_retrain_smoke\NUAA-SIRST\deploy.pth.tar
