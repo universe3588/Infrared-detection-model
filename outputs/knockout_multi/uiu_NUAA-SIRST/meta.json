@@ -1,0 +1,23 @@
+{
+  "backbone": "uiu",
+  "dataset": "NUAA-SIRST",
+  "teacher": "/root/autodl-tmp/Infrared-detection-model/UIUNet/saved_models/uiunet_irstd/NUAA-SIRST_20261030_151749/uiunet_best.pth.tar",
+  "scores": "/root/autodl-tmp/Infrared-detection-model/UIUNet/compress_runs/NUAA-SIRST_bootstrap_20261119_211657/NUAA-SIRST_score_20261119_211701/scores.pt",
+  "random_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "l1_direction": "bottom-k (remove smallest l1)",
+  "random": "nested permutation per seed",
+  "comask": "same drop indices for all co-masked producers of a stage",
+  "eval_mode": true,
+  "widths": [
+    64,
+    128,
+    256,
+    512
+  ]
+}
