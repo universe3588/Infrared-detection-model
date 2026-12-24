@@ -1,0 +1,8 @@
+{
+  "dataset": "SIRST-V2",
+  "best_epoch": 216,
+  "best_val_iou": 0.3313693813551269,
+  "train_ckpt": "/root/autodl-tmp/Infrared-detection-model/results/ex04_baselines/repisd_retrain/SIRST-V2/best_train.pth.tar",
+  "deploy_ckpt": "/root/autodl-tmp/Infrared-detection-model/results/ex04_baselines/repisd_retrain/SIRST-V2/deploy.pth.tar",
+  "protocol": "from scratch, 256, RepISD dice/Adagrad, project split"
+}

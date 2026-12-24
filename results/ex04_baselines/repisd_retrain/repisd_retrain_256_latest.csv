@@ -1,0 +1,3 @@
+dataset,model,n_images,IoU,nIoU,Pd,Fa,Fa_1e6,ckpt
+NUAA-SIRST,RepISD-Net-retrain,86,0.7404718693284936,0.7268844358478874,0.963302752293578,4.5244083848110464e-05,45.24408384811046,/root/autodl-tmp/Infrared-detection-model/results/ex04_baselines/repisd_retrain/NUAA-SIRST/deploy.pth.tar
+SIRST-V2,RepISD-Net-retrain,256,0.3313688212927757,0.46857298470186454,0.9333333333333333,0.0003351569175720215,335.1569175720215,/root/autodl-tmp/Infrared-detection-model/results/ex04_baselines/repisd_retrain/SIRST-V2/deploy.pth.tar

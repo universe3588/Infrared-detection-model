@@ -1,0 +1,27 @@
+{
+  "created": "20261224_213531",
+  "rows": [
+    {
+      "dataset": "NUAA-SIRST",
+      "model": "RepISD-Net-retrain",
+      "n_images": 86,
+      "IoU": 0.7404718693284936,
+      "nIoU": 0.7268844358478874,
+      "Pd": 0.963302752293578,
+      "Fa": 4.5244083848110464e-05,
+      "Fa_1e6": 45.24408384811046,
+      "ckpt": "/root/autodl-tmp/Infrared-detection-model/results/ex04_baselines/repisd_retrain/NUAA-SIRST/deploy.pth.tar"
+    },
+    {
+      "dataset": "SIRST-V2",
+      "model": "RepISD-Net-retrain",
+      "n_images": 256,
+      "IoU": 0.3313688212927757,
+      "nIoU": 0.46857298470186454,
+      "Pd": 0.9333333333333333,
+      "Fa": 0.0003351569175720215,
+      "Fa_1e6": 335.1569175720215,
+      "ckpt": "/root/autodl-tmp/Infrared-detection-model/results/ex04_baselines/repisd_retrain/SIRST-V2/deploy.pth.tar"
+    }
+  ]
+}
