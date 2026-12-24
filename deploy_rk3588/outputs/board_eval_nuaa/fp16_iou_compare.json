@@ -1,0 +1,10 @@
+{
+  "dataset": "NUAA-SIRST",
+  "model": "DNA-Net student",
+  "n_images": 86,
+  "pytorch_imagenet": {"IoU": 0.7387, "Pd": 0.9908, "Fa_1e6": 3.90},
+  "pytorch_div255": {"IoU": 0.4924, "Pd": 0.8349, "Fa_1e6": 6.39},
+  "board_fp16_old_rknn": {"IoU": 0.4912, "Pd": 0.8349, "Fa_1e6": 5.86},
+  "board_fp16_imagenet_rknn": {"IoU": 0.7376, "nIoU": 0.7497, "Pd": 0.9908, "Fa_1e6": 3.90},
+  "note": "Rebuilt FP16 RKNN with ImageNet mean/std. Board IoU 0.7376 is within 0.0011 of PyTorch 0.7387. Pd and Fa match."
+}
