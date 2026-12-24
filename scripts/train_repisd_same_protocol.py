@@ -5,9 +5,11 @@
   - 从零训练，不加载公开权重
   - NUAA-SIRST 使用与 RepISD / 本项目相同的 trainval/test 划分
   - SIRST-V2 使用本项目 trainval/test 划分（RepISD 官方未提供该集）
-  - 优化器沿用 RepISD 官方：Dice、Adagrad、lr=0.05
-  - NUAA-SIRST 仍用官方 256 crop
-  - SIRST-V2 改为整图缩放到 256。该集大量图像宽 640 到 1920，且约一半训练图没有目标，随机 crop 会把小目标裁掉
+  - 优化器沿用 RepISD 官方：Adagrad、lr=0.05
+  - 有目标的图使用官方 Dice
+  - 空掩膜图使用前景质量惩罚。SIRST-V2 约一半训练图没有目标，官方 Dice 在这些图上梯度为 0，网络不会抑制虚警
+  - NUAA-SIRST 仍用官方 256 crop。该集没有空掩膜，损失退化为官方 Dice
+  - SIRST-V2 整图缩放到 256，避免随机 crop 裁掉小目标
   - 测试尺寸固定 256。最终数字用 scripts/eval_repisd_256.py 按统一口径重测
 
 用法（建议在有 CUDA 的机器上）：
@@ -176,11 +178,26 @@ def iou_of(pred: torch.Tensor, mask: torch.Tensor) -> tuple[float, float]:
     return float(inter), float(union)
 
 
+def batch_loss(pred: torch.Tensor, mask: torch.Tensor) -> torch.Tensor:
+    """有目标的图用官方 Dice；空掩膜图惩罚预测出的前景质量。"""
+    losses = []
+    flat_mask = mask.flatten(1)
+    for index in range(pred.shape[0]):
+        one_pred = pred[index:index + 1]
+        one_mask = mask[index:index + 1]
+        if float(flat_mask[index].sum()) > 0:
+            losses.append(dice_loss(one_pred, one_mask))
+        else:
+            # 预测接近全 1 时，前景质量比的梯度会消失；用平均前景概率才能压住空图虚警。
+            losses.append(one_pred.mean())
+    return torch.stack(losses).mean()
+
+
 @torch.no_grad()
-def evaluate(model, loader, device) -> float:
+def evaluate(model, loader, device) -> dict:
     model.eval()
-    inter = 0.0
-    union = 0.0
+    inter = union = pos_inter = pos_union = 0.0
+    empty_pred = empty_pixels = 0.0
     for img, mask in loader:
         img = img.to(device)
         mask = mask.to(device)
@@ -188,7 +205,20 @@ def evaluate(model, loader, device) -> float:
         i, u = iou_of(pred, mask)
         inter += i
         union += u
-    return inter / union if union > 0 else 0.0
+        target_count = mask.flatten(1).sum(1)
+        for index in range(pred.shape[0]):
+            if float(target_count[index]) > 0:
+                pi, pu = iou_of(pred[index:index + 1], mask[index:index + 1])
+                pos_inter += pi
+                pos_union += pu
+            else:
+                empty_pred += float((pred[index] > 0.5).sum())
+                empty_pixels += float(pred[index].numel())
+    return {
+        "val_iou": inter / union if union > 0 else 0.0,
+        "val_iou_pos": pos_inter / pos_union if pos_union > 0 else 0.0,
+        "empty_fp": empty_pred / empty_pixels if empty_pixels > 0 else 0.0,
+    }
 
 
 def export_deploy(train_state: dict, out_path: Path, device: torch.device) -> None:
@@ -221,7 +251,7 @@ def train_one(args, dataset: str, device: torch.device) -> Path:
     best_path = out_dir / "best_train.pth.tar"
     log_path = out_dir / "train_log.csv"
     with log_path.open("w", newline="", encoding="utf-8") as f:
-        csv.writer(f).writerow(["epoch", "lr", "train_loss", "val_iou"])
+        csv.writer(f).writerow(["epoch", "lr", "train_loss", "val_iou", "val_iou_pos", "empty_fp"])
 
     print(f"[{dataset}] train={len(train_set)} val={len(val_set)} aug={aug} device={device}", flush=True)
     for epoch in range(args.epochs):
@@ -232,18 +262,36 @@ def train_one(args, dataset: str, device: torch.device) -> Path:
             img = img.to(device)
             mask = mask.to(device)
             pred = model(img)[:, 1:, :, :]
-            loss = dice_loss(pred, mask)
+            loss = batch_loss(pred, mask)
             optimizer.zero_grad()
             loss.backward()
             optimizer.step()
             losses.append(float(loss.item()))
             bar.set_postfix(loss=f"{np.mean(losses):.4f}", lr=f"{optimizer.param_groups[0]['lr']:.5f}")
         scheduler.step()
-        val_iou = evaluate(model, val_loader, device)
+        metrics = evaluate(model, val_loader, device)
+        val_iou = metrics["val_iou"]
         train_loss = float(np.mean(losses)) if losses else 0.0
         with log_path.open("a", newline="", encoding="utf-8") as f:
-            csv.writer(f).writerow([epoch + 1, optimizer.param_groups[0]["lr"], f"{train_loss:.6f}", f"{val_iou:.6f}"])
-        print(f"[{dataset}] epoch {epoch+1}: loss={train_loss:.4f} val_iou={val_iou:.4f}", flush=True)
+            csv.writer(f).writerow([
+                epoch + 1,
+                optimizer.param_groups[0]["lr"],
+                f"{train_loss:.6f}",
+                f"{val_iou:.6f}",
+                f"{metrics['val_iou_pos']:.6f}",
+                f"{metrics['empty_fp']:.6e}",
+            ])
+        print(
+            f"[{dataset}] epoch {epoch+1}: loss={train_loss:.4f} "
+            f"val_iou={val_iou:.4f} pos_iou={metrics['val_iou_pos']:.4f} "
+            f"empty_fp={metrics['empty_fp']:.3e}",
+            flush=True,
+        )
+        if epoch + 1 == 20 and val_iou < 0.20:
+            print(
+                f"[{dataset}] 第 20 轮验证 IoU 仍低于 0.20，这次训练不能作为对照结果。",
+                flush=True,
+            )
         if val_iou > best_iou:
             best_iou = val_iou
             torch.save(
@@ -261,7 +309,7 @@ def train_one(args, dataset: str, device: torch.device) -> Path:
         "train_ckpt": str(best_path),
         "deploy_ckpt": str(deploy_path),
         "aug": aug,
-        "protocol": "from scratch, 256, RepISD dice/Adagrad, project split",
+        "protocol": "from scratch, 256, Dice on targets, empty-mask penalty, Adagrad, project split",
     }
     (out_dir / "train_meta.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"[{dataset}] best epoch={blob['epoch']} val_iou={blob['best_iou']:.4f}", flush=True)
