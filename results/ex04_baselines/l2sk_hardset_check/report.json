@@ -52,7 +52,7 @@
   ],
   "curves": {
     "NUAA-SIRST": {
-      "log": "D:\\Desktop\\红外检测模型\\Lightweight model comparison\\L2SKNet\\log\\NUAA-SIRST_L2SKNet_UNet_20261109_113201.txt",
+      "log": "/root/autodl-tmp/Infrared-detection-model/Lightweight model comparison/L2SKNet/log/NUAA-SIRST_L2SKNet_UNet_20261109_113201.txt",
       "epochs": 400,
       "complete": true,
       "best_miou": 0.563216,
@@ -66,7 +66,7 @@
       "epochs_within_0.02_of_best": 14
     },
     "SIRST-V2": {
-      "log": "D:\\Desktop\\红外检测模型\\Lightweight model comparison\\L2SKNet\\log\\SIRST-V2_L2SKNet_UNet_20261109_155127.txt",
+      "log": "/root/autodl-tmp/Infrared-detection-model/Lightweight model comparison/L2SKNet/log/SIRST-V2_L2SKNet_UNet_20261109_155127.txt",
       "epochs": 400,
       "complete": true,
       "best_miou": 0.520689,
@@ -82,28 +82,28 @@
   },
   "controls": {
     "NUDT-SIRST": {
-      "log": "D:\\Desktop\\红外检测模型\\Lightweight model comparison\\L2SKNet\\log\\NUDT-SIRST_L2SKNet_UNet_20261109_115617.txt",
+      "log": "/root/autodl-tmp/Infrared-detection-model/Lightweight model comparison/L2SKNet/log/NUDT-SIRST_L2SKNet_UNet_20261109_115617.txt",
       "epochs": 400,
       "complete": true,
       "best_miou": 0.935481,
       "best_epoch": 358,
       "best_pd": 0.972487,
       "last_miou": 0.933907,
-      "last50_mean": 0.9340322999999999,
+      "last50_mean": 0.9340323,
       "last50_max": 0.935481,
       "loss_first": 0.998605,
       "loss_last": 0.011175,
       "epochs_within_0.02_of_best": 277
     },
     "IRSTD-1K": {
-      "log": "D:\\Desktop\\红外检测模型\\Lightweight model comparison\\L2SKNet\\log\\IRSTD-1K_L2SKNet_UNet_20261109_132049.txt",
+      "log": "/root/autodl-tmp/Infrared-detection-model/Lightweight model comparison/L2SKNet/log/IRSTD-1K_L2SKNet_UNet_20261109_132049.txt",
       "epochs": 400,
       "complete": true,
       "best_miou": 0.676419,
       "best_epoch": 187,
       "best_pd": 0.892256,
       "last_miou": 0.665802,
-      "last50_mean": 0.66620152,
+      "last50_mean": 0.6662015200000002,
       "last50_max": 0.670033,
       "loss_first": 0.999246,
       "loss_last": 0.167514,
