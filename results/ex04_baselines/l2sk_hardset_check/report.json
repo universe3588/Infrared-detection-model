@@ -1,0 +1,118 @@
+{
+  "protocol": {
+    "model": "L2SKNet_UNet",
+    "train_input": "resize to 256x256, grayscale / 255, same as official NUDT/SIRST-aug loader",
+    "test_input": "original resolution, pad H/W to multiple of 32, crop back; threshold 0.5",
+    "dna_test_input": "DNA-Net test loader resizes to 256x256; L2SK official test keeps original size",
+    "split": "RDANet trainval.txt / test.txt, same files used by the DNA-Net student",
+    "optimizer": "Adam lr=5e-4, MultiStepLR milestones 200/300, gamma=0.1, 400 epochs",
+    "public_number_note": "Do not treat a later paper's NUAA IoU near 0.75 as the target of this protocol."
+  },
+  "splits": [
+    {
+      "dataset": "NUAA-SIRST",
+      "rda_train": 341,
+      "rda_test": 86,
+      "l2sk_train": 341,
+      "l2sk_test": 86,
+      "train_ids_equal": true,
+      "test_ids_equal": true,
+      "train_test_overlap": 0,
+      "test_sizes": {
+        "n": 86,
+        "missing": [],
+        "n_missing": 0,
+        "unique_sizes": 83,
+        "w_min": 200,
+        "w_max": 436,
+        "h_min": 150,
+        "h_max": 362
+      }
+    },
+    {
+      "dataset": "SIRST-V2",
+      "rda_train": 768,
+      "rda_test": 256,
+      "l2sk_train": 768,
+      "l2sk_test": 256,
+      "train_ids_equal": true,
+      "test_ids_equal": true,
+      "train_test_overlap": 0,
+      "test_sizes": {
+        "n": 256,
+        "missing": [],
+        "n_missing": 0,
+        "unique_sizes": 109,
+        "w_min": 206,
+        "w_max": 1918,
+        "h_min": 157,
+        "h_max": 1080
+      }
+    }
+  ],
+  "curves": {
+    "NUAA-SIRST": {
+      "log": "D:\\Desktop\\红外检测模型\\Lightweight model comparison\\L2SKNet\\log\\NUAA-SIRST_L2SKNet_UNet_20261109_113201.txt",
+      "epochs": 400,
+      "complete": true,
+      "best_miou": 0.563216,
+      "best_epoch": 127,
+      "best_pd": 0.954128,
+      "last_miou": 0.506695,
+      "last50_mean": 0.5105059200000001,
+      "last50_max": 0.515655,
+      "loss_first": 0.998512,
+      "loss_last": 0.067802,
+      "epochs_within_0.02_of_best": 14
+    },
+    "SIRST-V2": {
+      "log": "D:\\Desktop\\红外检测模型\\Lightweight model comparison\\L2SKNet\\log\\SIRST-V2_L2SKNet_UNet_20261109_155127.txt",
+      "epochs": 400,
+      "complete": true,
+      "best_miou": 0.520689,
+      "best_epoch": 112,
+      "best_pd": 0.906667,
+      "last_miou": 0.434499,
+      "last50_mean": 0.43134796000000003,
+      "last50_max": 0.439903,
+      "loss_first": 0.999281,
+      "loss_last": 0.106552,
+      "epochs_within_0.02_of_best": 9
+    }
+  },
+  "controls": {
+    "NUDT-SIRST": {
+      "log": "D:\\Desktop\\红外检测模型\\Lightweight model comparison\\L2SKNet\\log\\NUDT-SIRST_L2SKNet_UNet_20261109_115617.txt",
+      "epochs": 400,
+      "complete": true,
+      "best_miou": 0.935481,
+      "best_epoch": 358,
+      "best_pd": 0.972487,
+      "last_miou": 0.933907,
+      "last50_mean": 0.9340322999999999,
+      "last50_max": 0.935481,
+      "loss_first": 0.998605,
+      "loss_last": 0.011175,
+      "epochs_within_0.02_of_best": 277
+    },
+    "IRSTD-1K": {
+      "log": "D:\\Desktop\\红外检测模型\\Lightweight model comparison\\L2SKNet\\log\\IRSTD-1K_L2SKNet_UNet_20261109_132049.txt",
+      "epochs": 400,
+      "complete": true,
+      "best_miou": 0.676419,
+      "best_epoch": 187,
+      "best_pd": 0.892256,
+      "last_miou": 0.665802,
+      "last50_mean": 0.66620152,
+      "last50_max": 0.670033,
+      "loss_first": 0.999246,
+      "loss_last": 0.167514,
+      "epochs_within_0.02_of_best": 260
+    }
+  },
+  "reeval": [],
+  "verdict": [
+    "NUAA-SIRST: best 0.5632 at epoch 127, last-50 max 0.5157; curve did not climb toward 0.75",
+    "SIRST-V2: best 0.5207 at epoch 112, last-50 max 0.4399; curve did not climb toward 0.75"
+  ]
+}
