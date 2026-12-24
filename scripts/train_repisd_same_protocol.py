@@ -5,12 +5,14 @@
   - 从零训练，不加载公开权重
   - NUAA-SIRST 使用与 RepISD / 本项目相同的 trainval/test 划分
   - SIRST-V2 使用本项目 trainval/test 划分（RepISD 官方未提供该集）
-  - 训练增强与优化器沿用 RepISD 官方：256 crop、Dice、Adagrad、lr=0.05
+  - 优化器沿用 RepISD 官方：Dice、Adagrad、lr=0.05
+  - NUAA-SIRST 仍用官方 256 crop
+  - SIRST-V2 改为整图缩放到 256。该集大量图像宽 640 到 1920，且约一半训练图没有目标，随机 crop 会把小目标裁掉
   - 测试尺寸固定 256。最终数字用 scripts/eval_repisd_256.py 按统一口径重测
 
 用法（建议在有 CUDA 的机器上）：
-  python scripts/train_repisd_same_protocol.py --datasets NUAA-SIRST,SIRST-V2
-  python scripts/eval_repisd_256.py --datasets NUAA-SIRST,SIRST-V2
+  python scripts/train_repisd_same_protocol.py --datasets SIRST-V2 --aug resize --out-dir results/ex04_baselines/repisd_retrain_resize
+  python scripts/eval_repisd_256.py --datasets SIRST-V2 --ckpt-root results/ex04_baselines/repisd_retrain_resize --out-dir results/ex04_baselines/repisd_retrain_resize
 """
 from __future__ import annotations
 
@@ -80,8 +82,14 @@ def resolve_mask(masks: Path, stem: str) -> Path:
     raise FileNotFoundError(masks / stem)
 
 
+def resolve_aug(dataset: str, aug: str) -> str:
+    if aug != "auto":
+        return aug
+    return "resize" if dataset == "SIRST-V2" else "crop"
+
+
 class RepISDSplitDataset(Data.Dataset):
-    def __init__(self, data_root: Path, dataset: str, mode: str, base_size: int, limit: int = 0):
+    def __init__(self, data_root: Path, dataset: str, mode: str, base_size: int, limit: int = 0, aug: str = "crop"):
         train_txt, test_txt = split_files(data_root, dataset)
         ids = read_ids(train_txt if mode == "train" else test_txt)
         if limit > 0:
@@ -90,6 +98,7 @@ class RepISDSplitDataset(Data.Dataset):
         self.images = data_root / dataset / "images"
         self.masks = data_root / dataset / "masks"
         self.mode = mode
+        self.aug = aug
         self.base_size = base_size
         self.crop_size = base_size
         mean, std = (TRAIN_MEAN, TRAIN_STD) if mode == "train" else (TEST_MEAN, TEST_STD)
@@ -102,14 +111,24 @@ class RepISDSplitDataset(Data.Dataset):
         stem = self.ids[index]
         img = Image.open(resolve_image(self.images, stem)).convert("RGB")
         mask = Image.open(resolve_mask(self.masks, stem)).convert("L")
-        if self.mode == "train":
+        if self.mode == "train" and self.aug == "crop":
             img, mask = self._train_transform(img, mask)
+        elif self.mode == "train" and self.aug == "resize":
+            img, mask = self._resize_transform(img, mask)
         else:
             img = img.resize((self.base_size, self.base_size), Image.BILINEAR)
             mask = mask.resize((self.base_size, self.base_size), Image.NEAREST)
         img = self.img_tf(img)
         mask = transforms.ToTensor()(mask)
         mask = (mask > 0.5).float()
+        return img, mask
+
+    def _resize_transform(self, img, mask):
+        if random.random() < 0.5:
+            img = img.transpose(Image.FLIP_LEFT_RIGHT)
+            mask = mask.transpose(Image.FLIP_LEFT_RIGHT)
+        img = img.resize((self.base_size, self.base_size), Image.BILINEAR)
+        mask = mask.resize((self.base_size, self.base_size), Image.NEAREST)
         return img, mask
 
     def _train_transform(self, img, mask):
@@ -183,8 +202,9 @@ def export_deploy(train_state: dict, out_path: Path, device: torch.device) -> No
 def train_one(args, dataset: str, device: torch.device) -> Path:
     out_dir = Path(args.out_dir) / dataset
     out_dir.mkdir(parents=True, exist_ok=True)
-    train_set = RepISDSplitDataset(Path(args.data_root), dataset, "train", args.base_size, args.limit)
-    val_set = RepISDSplitDataset(Path(args.data_root), dataset, "val", args.base_size, args.limit)
+    aug = resolve_aug(dataset, args.aug)
+    train_set = RepISDSplitDataset(Path(args.data_root), dataset, "train", args.base_size, args.limit, aug=aug)
+    val_set = RepISDSplitDataset(Path(args.data_root), dataset, "val", args.base_size, args.limit, aug=aug)
     train_loader = Data.DataLoader(
         train_set, batch_size=args.batch_size, shuffle=True, num_workers=args.workers, drop_last=False
     )
@@ -203,7 +223,7 @@ def train_one(args, dataset: str, device: torch.device) -> Path:
     with log_path.open("w", newline="", encoding="utf-8") as f:
         csv.writer(f).writerow(["epoch", "lr", "train_loss", "val_iou"])
 
-    print(f"[{dataset}] train={len(train_set)} val={len(val_set)} device={device}", flush=True)
+    print(f"[{dataset}] train={len(train_set)} val={len(val_set)} aug={aug} device={device}", flush=True)
     for epoch in range(args.epochs):
         model.train()
         losses = []
@@ -240,6 +260,7 @@ def train_one(args, dataset: str, device: torch.device) -> Path:
         "best_val_iou": blob["best_iou"],
         "train_ckpt": str(best_path),
         "deploy_ckpt": str(deploy_path),
+        "aug": aug,
         "protocol": "from scratch, 256, RepISD dice/Adagrad, project split",
     }
     (out_dir / "train_meta.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False), encoding="utf-8")
@@ -262,6 +283,8 @@ def parse_args():
     p.add_argument("--seed", type=int, default=42)
     p.add_argument("--limit", type=int, default=0, help="只用前 N 张，供冒烟")
     p.add_argument("--device", default="cuda:0" if torch.cuda.is_available() else "cpu")
+    p.add_argument("--aug", choices=["auto", "crop", "resize"], default="auto",
+                   help="auto: SIRST-V2 用整图缩放，其余数据集用官方 crop")
     return p.parse_args()
 
 

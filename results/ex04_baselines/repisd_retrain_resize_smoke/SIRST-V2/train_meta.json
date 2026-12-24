@@ -1,0 +1,9 @@
+{
+  "dataset": "SIRST-V2",
+  "best_epoch": 1,
+  "best_val_iou": 0.000339508056640625,
+  "train_ckpt": "results\\ex04_baselines\\repisd_retrain_resize_smoke\\SIRST-V2\\best_train.pth.tar",
+  "deploy_ckpt": "results\\ex04_baselines\\repisd_retrain_resize_smoke\\SIRST-V2\\deploy.pth.tar",
+  "aug": "resize",
+  "protocol": "from scratch, 256, RepISD dice/Adagrad, project split"
+}
