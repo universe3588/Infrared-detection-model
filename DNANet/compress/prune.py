@@ -18,7 +18,10 @@ def save_keep_masks(path: str, keep_idx: Dict[int, torch.Tensor], meta: dict):
 
 
 def load_keep_masks(path: str):
-    payload = torch.load(path, map_location="cpu")
+    try:
+        payload = torch.load(path, map_location="cpu", weights_only=False)
+    except TypeError:
+        payload = torch.load(path, map_location="cpu")
     keep_idx = {int(k): v for k, v in payload["keep_idx"].items()}
     return keep_idx, payload.get("meta", {})
 

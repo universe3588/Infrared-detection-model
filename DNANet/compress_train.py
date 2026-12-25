@@ -165,8 +165,15 @@ def build_loaders(args):
     return train_loader, test_loader
 
 
+def torch_load(ckpt_path):
+    try:
+        return torch.load(ckpt_path, map_location="cpu", weights_only=False)
+    except TypeError:
+        return torch.load(ckpt_path, map_location="cpu")
+
+
 def load_state_dict_flexible(ckpt_path):
-    ckpt = torch.load(ckpt_path, map_location="cpu")
+    ckpt = torch_load(ckpt_path)
     if isinstance(ckpt, dict):
         for key in ("state_dict", "model", "net", "student", "teacher"):
             if key in ckpt and isinstance(ckpt[key], dict):
@@ -226,7 +233,7 @@ def evaluate(model, loader, device, deep_supervision=True):
 
 def build_student_from_ckpt(ckpt_path, args, device, num_blocks):
     """Rebuild narrowed DNANet from student_best.pth.tar (has nb_filter + state_dict)."""
-    ckpt = torch.load(ckpt_path, map_location="cpu")
+    ckpt = torch_load(ckpt_path)
     if not isinstance(ckpt, dict) or "state_dict" not in ckpt:
         raise ValueError(f"student ckpt must contain state_dict: {ckpt_path}")
     nb_filter = ckpt.get("nb_filter")

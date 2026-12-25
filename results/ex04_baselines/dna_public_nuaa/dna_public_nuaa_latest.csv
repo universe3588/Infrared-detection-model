@@ -1,0 +1,4 @@
+model,split,n_images,IoU,nIoU,Pd,Fa_1e6,ckpt_mean_IOU,ckpt
+paper_teacher,paper_test_86,86,0.71712652249565,0.7214072783107305,0.963302752293578,3.903411155523256,0.71712652249565,D:\Desktop\红外检测模型\DNANet\result\NUAA-SIRST_DNANet_14_10_2026_11_07_43_wDS\mIoU__DNANet_NUAA-SIRST_epoch.pth.tar
+public_resnet18,paper_test_86,86,0.8013513513513514,0.7746680076977943,1.0,1.2419944585755816,0.7808769149498151,D:\Desktop\红外检测模型\DNANet\result\public_nuaa\DNANet_resnet18_nuaa.pth.tar
+public_resnet18,official_5050_test_214,214,0.7925617184995191,0.760113127127297,0.9847908745247148,2.3529908367406542,0.7808769149498151,D:\Desktop\红外检测模型\DNANet\result\public_nuaa\DNANet_resnet18_nuaa.pth.tar

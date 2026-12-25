@@ -1,0 +1,2 @@
+dataset,model,n_images,IoU,nIoU,Pd,Fa,Fa_1e6,ckpt
+SIRST-V2,RepISD-Net-retrain,256,0.6116539992761492,0.5870249226820675,0.9266666666666666,5.316734313964844e-05,53.16734313964844,results\ex04_baselines\repisd_retrain_sirstv2\SIRST-V2\deploy.pth.tar

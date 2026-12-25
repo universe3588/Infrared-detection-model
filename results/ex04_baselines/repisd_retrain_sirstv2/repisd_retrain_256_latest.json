@@ -1,0 +1,16 @@
+{
+  "created": "20261225_103701",
+  "rows": [
+    {
+      "dataset": "SIRST-V2",
+      "model": "RepISD-Net-retrain",
+      "n_images": 256,
+      "IoU": 0.6116539992761492,
+      "nIoU": 0.5870249226820675,
+      "Pd": 0.9266666666666666,
+      "Fa": 5.316734313964844e-05,
+      "Fa_1e6": 53.16734313964844,
+      "ckpt": "results\\ex04_baselines\\repisd_retrain_sirstv2\\SIRST-V2\\deploy.pth.tar"
+    }
+  ]
+}
