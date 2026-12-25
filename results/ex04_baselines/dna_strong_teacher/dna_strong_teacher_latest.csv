@@ -1,0 +1,5 @@
+model,split,n_images,IoU,nIoU,Pd,Fa_1e6,ckpt
+public_teacher,official_5050_test_214,214,0.7925617184995191,0.760113127127297,0.9847908745247148,2.3529908367406542,/root/autodl-tmp/Infrared-detection-model/DNANet/result/public_nuaa/DNANet_resnet18_nuaa.pth.tar
+strong_student,official_5050_test_214,214,0.7255592377796188,0.7219661593732564,0.9619771863117871,19.67955972546729,DNANet/compress_runs/strong_teacher_nuaa/NUAA-SIRST_pipeline_20261225_200914/student_best.pth.tar
+public_teacher,leakfree_42,42,0.8092485549132948,0.7857027831473538,1.0,0.0,/root/autodl-tmp/Infrared-detection-model/DNANet/result/public_nuaa/DNANet_resnet18_nuaa.pth.tar
+strong_student,leakfree_42,42,0.7575083426028921,0.7493675315508076,1.0,18.891834077380953,DNANet/compress_runs/strong_teacher_nuaa/NUAA-SIRST_pipeline_20261225_200914/student_best.pth.tar
