@@ -1,0 +1,14 @@
+{
+  "dataset": "IRSTD-1k",
+  "teacher_ckpt": "result/IRSTD-1k_DNANet_14_10_2026_18_22_49_wDS/mIoU__DNANet_IRSTD-1k_epoch.pth.tar",
+  "student_ckpt": "compress_runs/IRSTD-1k_pipeline_20261029_191747/student_best.pth.tar",
+  "teacher_loss": 0.35652283026804377,
+  "teacher_mIoU": 0.6231386025200458,
+  "teacher_pixAcc": 0.7505518794059753,
+  "student_loss": 0.30076567094717455,
+  "student_mIoU": 0.6706049149338374,
+  "student_pixAcc": 0.7831125855445862,
+  "student_ckpt_best_iou": 0.6706049149338374,
+  "delta_pp": 4.746631241379163,
+  "note": "teacher/student evaluated with identical TestSetLoader + SoftIoU/mIoU in compress_train.evaluate"
+}

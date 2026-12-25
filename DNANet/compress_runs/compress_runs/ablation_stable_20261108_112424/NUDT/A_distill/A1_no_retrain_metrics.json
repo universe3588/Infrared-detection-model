@@ -1,0 +1,14 @@
+{
+  "dataset": "NUDT-SIRST",
+  "teacher_ckpt": "result/NUDT-SIRST_DNANet_14_10_2026_13_20_32_wDS/mIoU__DNANet_NUDT-SIRST_epoch.pth.tar",
+  "student_ckpt": "./compress_runs/ablation_stable_20261108_112424/NUDT/A_distill/NUDT-SIRST_pipeline_20261108_134640/student_init.pth.tar",
+  "teacher_loss": 0.1524901680917625,
+  "teacher_mIoU": 0.8486746987951808,
+  "teacher_pixAcc": 0.9328977465629578,
+  "student_loss": 0.7797052336026387,
+  "student_mIoU": 0.21833117163856464,
+  "student_pixAcc": 0.23185591399669647,
+  "student_ckpt_best_iou": null,
+  "delta_pp": -63.03435271566161,
+  "note": "teacher/student evaluated with identical TestSetLoader + SoftIoU/mIoU in compress_train.evaluate"
+}

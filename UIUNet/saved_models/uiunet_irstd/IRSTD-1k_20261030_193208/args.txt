@@ -1,0 +1,12 @@
+dataset=IRSTD-1k
+dataset_dir=../RDANet-main/datasets
+epochs=500
+batch_size=3
+lr=0.001
+rescale=320
+crop=288
+workers=4
+eval_every=10
+save_dir=saved_models/uiunet_irstd
+gpus=0
+seed=42

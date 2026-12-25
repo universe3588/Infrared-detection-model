@@ -1,0 +1,34 @@
+# Never commit GitHub tokens or AutoDL credential files
+.git-credentials
+*.token
+.env
+.env.*
+# ===== AutoDL / 训练产物（勿提交）=====
+__pycache__/
+*.pyc
+*.pyo
+# 权重与检查点
+saved_models/
+weight/
+weights/
+*.pth
+*.pt
+*.pth.tar
+*.ckpt
+*.pkl
+*.onnx
+*.rknn
+*.so
+# 压缩训练产物与日志
+compress_runs/
+logs/
+log/
+otherlogs/
+# 数据集大文件（如被误 add）
+RDANet-main/datasets/**/images/
+RDANet-main/datasets/**/masks/
+
+# 论文独立 git 仓库 / 备份，外层不跟踪
+面向边缘部署的红外弱小目标检测可迁移压缩框架/
+面向边缘部署的红外弱小目标检测可迁移压缩框架.zip
+knockout_iou_nuaa.csv.bak

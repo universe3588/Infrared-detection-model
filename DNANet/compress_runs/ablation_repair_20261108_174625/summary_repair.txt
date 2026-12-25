@@ -1,0 +1,11 @@
+DNA ablation REPAIR summary Sun Nov  8 19:35:39 CST 2026
+ABLATION_ROOT=./compress_runs/ablation_stable_20261108_112424
+REPAIR_ROOT=./compress_runs/ablation_repair_20261108_174625
+
+NUDT A4 kd=1.0: [done] best student mIoU=0.0000
+NUDT A4b kd=0.5: [done] best student mIoU=0.9184
+NUAA l1: [done] best student mIoU=0.7595
+
+Prev valid refs:
+  NUAA A2=0.7454 A3=0.7551 A4(old)=0.7188 teacher=0.7171
+  NUDT A2=0.9149 A3=0.9180 teacher=0.8487

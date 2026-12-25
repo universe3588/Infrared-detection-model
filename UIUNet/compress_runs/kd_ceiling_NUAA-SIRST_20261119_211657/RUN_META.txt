@@ -1,0 +1,8 @@
+dataset=NUAA-SIRST
+teacher=saved_models/uiunet_irstd/NUAA-SIRST_20261030_151749/uiunet_best.pth.tar
+base_pipe=./compress_runs/NUAA-SIRST_bootstrap_20261119_211657/shared_masks
+keep=./compress_runs/NUAA-SIRST_bootstrap_20261119_211657/shared_masks/keep_masks.pt
+init=./compress_runs/NUAA-SIRST_bootstrap_20261119_211657/shared_masks/student_init.pth.tar
+epochs=200 bs=3 seed=42
+started=Thu Nov 19 21:17:20 CST 2026
+total_steps=5

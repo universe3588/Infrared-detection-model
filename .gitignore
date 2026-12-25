@@ -3,27 +3,10 @@
 *.token
 .env
 .env.*
-# ===== AutoDL / 训练产物（勿提交）=====
+# ===== 缓存 =====
 __pycache__/
 *.pyc
 *.pyo
-# 权重与检查点
-saved_models/
-weight/
-weights/
-*.pth
-*.pt
-*.pth.tar
-*.ckpt
-*.pkl
-*.onnx
-*.rknn
-*.so
-# 压缩训练产物与日志
-compress_runs/
-logs/
-log/
-otherlogs/
 # 数据集大文件（如被误 add）
 RDANet-main/datasets/**/images/
 RDANet-main/datasets/**/masks/

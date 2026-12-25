@@ -1,0 +1,5 @@
+dataset,teacher_ckpt,student_ckpt,teacher_mIoU,student_mIoU,delta_pp,teacher_loss,student_loss,student_ckpt_best_iou
+NUAA-SIRST,result/NUAA-SIRST_DNANet_14_10_2026_11_07_43_wDS/mIoU__DNANet_NUAA-SIRST_epoch.pth.tar,compress_runs/NUAA-SIRST_pipeline_20261029_181406/student_best.pth.tar,0.717127,0.738707,2.158,0.270038,0.244182,0.738707
+NUDT-SIRST,result/NUDT-SIRST_DNANet_14_10_2026_13_20_32_wDS/mIoU__DNANet_NUDT-SIRST_epoch.pth.tar,compress_runs/NUDT-SIRST_pipeline_20261030_133454/student_best.pth.tar,0.848675,0.922556,7.388,0.152490,0.079343,0.922556
+IRSTD-1k,result/IRSTD-1k_DNANet_14_10_2026_18_22_49_wDS/mIoU__DNANet_IRSTD-1k_epoch.pth.tar,compress_runs/IRSTD-1k_pipeline_20261029_191747/student_best.pth.tar,0.623139,0.670605,4.747,0.356523,0.300766,0.670605
+SIRST-V2,result/SIRST-V2_DNANet_14_10_2026_23_22_42_wDS/mIoU__DNANet_SIRST-V2_epoch.pth.tar,compress_runs/SIRST-V2_pipeline_20261029_200429/student_best.pth.tar,0.710848,0.746392,3.554,0.257886,0.240085,0.746392

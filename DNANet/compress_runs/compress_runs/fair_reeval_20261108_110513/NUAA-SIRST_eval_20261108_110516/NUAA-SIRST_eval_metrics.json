@@ -1,0 +1,14 @@
+{
+  "dataset": "NUAA-SIRST",
+  "teacher_ckpt": "result/NUAA-SIRST_DNANet_14_10_2026_11_07_43_wDS/mIoU__DNANet_NUAA-SIRST_epoch.pth.tar",
+  "student_ckpt": "compress_runs/NUAA-SIRST_pipeline_20261029_181406/student_best.pth.tar",
+  "teacher_loss": 0.27003810294838837,
+  "teacher_mIoU": 0.71712652249565,
+  "teacher_pixAcc": 0.870811939239502,
+  "student_loss": 0.2441820502281189,
+  "student_mIoU": 0.7387070597781985,
+  "student_pixAcc": 0.8243284225463867,
+  "student_ckpt_best_iou": 0.7387070597781985,
+  "delta_pp": 2.1580537282548495,
+  "note": "teacher/student evaluated with identical TestSetLoader + SoftIoU/mIoU in compress_train.evaluate"
+}

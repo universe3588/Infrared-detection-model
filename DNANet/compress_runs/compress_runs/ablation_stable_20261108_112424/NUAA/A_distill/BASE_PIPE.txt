@@ -1,0 +1,1 @@
+BASE_PIPE=./compress_runs/ablation_stable_20261108_112424/NUAA/A_distill/NUAA-SIRST_pipeline_20261108_112427

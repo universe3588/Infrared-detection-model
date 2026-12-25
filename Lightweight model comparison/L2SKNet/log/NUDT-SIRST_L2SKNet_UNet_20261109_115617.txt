@@ -1,0 +1,2000 @@
+Nov  9 11:56:21 Epoch---1, total_loss---0.998605,
+pixAcc 0.927353, mIoU: 0.040235
+Pd: 0.907937, Fa: 0.03342916, fscore: 0.033442
+Best mIoU: 0.040235 @ Epoch=1 | Best fscore: 0.033442 @ Epoch=1
+Best Pd: 0.907937 @ Epoch=1 | Best Fa: 0.03342916 @ Epoch=1
+Nov  9 11:56:36 Epoch---2, total_loss---0.998253,
+pixAcc 0.983507, mIoU: 0.044282
+Pd: 0.951323, Fa: 0.01004768, fscore: 0.084635
+Best mIoU: 0.044282 @ Epoch=2 | Best fscore: 0.084635 @ Epoch=2
+Best Pd: 0.951323 @ Epoch=2 | Best Fa: 0.01004768 @ Epoch=2
+Nov  9 11:56:50 Epoch---3, total_loss---0.997829,
+pixAcc 0.984390, mIoU: 0.072881
+Pd: 0.958730, Fa: 0.00598131, fscore: 0.135466
+Best mIoU: 0.072881 @ Epoch=3 | Best fscore: 0.135466 @ Epoch=3
+Best Pd: 0.958730 @ Epoch=3 | Best Fa: 0.00598131 @ Epoch=3
+Nov  9 11:57:03 Epoch---4, total_loss---0.997053,
+pixAcc 0.976973, mIoU: 0.119206
+Pd: 0.968254, Fa: 0.00250479, fscore: 0.213040
+Best mIoU: 0.119206 @ Epoch=4 | Best fscore: 0.213040 @ Epoch=4
+Best Pd: 0.968254 @ Epoch=4 | Best Fa: 0.00250479 @ Epoch=4
+Nov  9 11:57:14 Epoch---5, total_loss---0.995354,
+pixAcc 0.993431, mIoU: 0.023452
+Pd: 0.895238, Fa: 0.02337856, fscore: 0.045829
+Best mIoU: 0.119206 @ Epoch=4 | Best fscore: 0.213040 @ Epoch=4
+Best Pd: 0.968254 @ Epoch=4 | Best Fa: 0.00250479 @ Epoch=4
+Nov  9 11:57:26 Epoch---6, total_loss---0.991013,
+pixAcc 0.947413, mIoU: 0.175972
+Pd: 0.952381, Fa: 0.00165388, fscore: 0.293633
+Best mIoU: 0.175972 @ Epoch=6 | Best fscore: 0.293633 @ Epoch=6
+Best Pd: 0.968254 @ Epoch=4 | Best Fa: 0.00165388 @ Epoch=6
+Nov  9 11:57:39 Epoch---7, total_loss---0.975928,
+pixAcc 0.943634, mIoU: 0.372910
+Pd: 0.973545, Fa: 0.00080292, fscore: 0.454839
+Best mIoU: 0.372910 @ Epoch=7 | Best fscore: 0.454839 @ Epoch=7
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00080292 @ Epoch=7
+Nov  9 11:57:50 Epoch---8, total_loss---0.913602,
+pixAcc 0.810065, mIoU: 0.588611
+Pd: 0.903704, Fa: 0.00037715, fscore: 0.615207
+Best mIoU: 0.588611 @ Epoch=8 | Best fscore: 0.615207 @ Epoch=8
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00037715 @ Epoch=8
+Nov  9 11:58:03 Epoch---9, total_loss---0.703589,
+pixAcc 0.952322, mIoU: 0.292383
+Pd: 0.953439, Fa: 0.00121942, fscore: 0.452459
+Best mIoU: 0.588611 @ Epoch=8 | Best fscore: 0.615207 @ Epoch=8
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00037715 @ Epoch=8
+Nov  9 11:58:16 Epoch---10, total_loss---0.456808,
+pixAcc 0.784461, mIoU: 0.703267
+Pd: 0.955556, Fa: 0.00005416, fscore: 0.824297
+Best mIoU: 0.703267 @ Epoch=10 | Best fscore: 0.824297 @ Epoch=10
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00005416 @ Epoch=10
+Nov  9 11:58:29 Epoch---11, total_loss---0.297911,
+pixAcc 0.916475, mIoU: 0.702243
+Pd: 0.941799, Fa: 0.00010362, fscore: 0.824718
+Best mIoU: 0.703267 @ Epoch=10 | Best fscore: 0.824718 @ Epoch=11
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00005416 @ Epoch=10
+Nov  9 11:58:40 Epoch---12, total_loss---0.244108,
+pixAcc 0.821543, mIoU: 0.759303
+Pd: 0.933333, Fa: 0.00004587, fscore: 0.859258
+Best mIoU: 0.759303 @ Epoch=12 | Best fscore: 0.859258 @ Epoch=12
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00004587 @ Epoch=12
+Nov  9 11:58:53 Epoch---13, total_loss---0.209393,
+pixAcc 0.922550, mIoU: 0.764628
+Pd: 0.967196, Fa: 0.00007082, fscore: 0.865572
+Best mIoU: 0.764628 @ Epoch=13 | Best fscore: 0.865572 @ Epoch=13
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00004587 @ Epoch=12
+Nov  9 11:59:05 Epoch---14, total_loss---0.172443,
+pixAcc 0.916723, mIoU: 0.841694
+Pd: 0.962963, Fa: 0.00002498, fscore: 0.912927
+Best mIoU: 0.841694 @ Epoch=14 | Best fscore: 0.912927 @ Epoch=14
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00002498 @ Epoch=14
+Nov  9 11:59:17 Epoch---15, total_loss---0.153876,
+pixAcc 0.882642, mIoU: 0.836580
+Pd: 0.958730, Fa: 0.00001866, fscore: 0.909422
+Best mIoU: 0.841694 @ Epoch=14 | Best fscore: 0.912927 @ Epoch=14
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00001866 @ Epoch=15
+Nov  9 11:59:29 Epoch---16, total_loss---0.134007,
+pixAcc 0.897899, mIoU: 0.854847
+Pd: 0.969312, Fa: 0.00001563, fscore: 0.921137
+Best mIoU: 0.854847 @ Epoch=16 | Best fscore: 0.921137 @ Epoch=16
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00001563 @ Epoch=16
+Nov  9 11:59:42 Epoch---17, total_loss---0.134642,
+pixAcc 0.839237, mIoU: 0.800559
+Pd: 0.912169, Fa: 0.00000811, fscore: 0.887393
+Best mIoU: 0.854847 @ Epoch=16 | Best fscore: 0.921137 @ Epoch=16
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00000811 @ Epoch=17
+Nov  9 11:59:55 Epoch---18, total_loss---0.139882,
+pixAcc 0.865619, mIoU: 0.834156
+Pd: 0.910053, Fa: 0.00000648, fscore: 0.906620
+Best mIoU: 0.854847 @ Epoch=16 | Best fscore: 0.921137 @ Epoch=16
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00000648 @ Epoch=18
+Nov  9 12:00:08 Epoch---19, total_loss---0.117458,
+pixAcc 0.893696, mIoU: 0.845558
+Pd: 0.964021, Fa: 0.00002468, fscore: 0.915455
+Best mIoU: 0.854847 @ Epoch=16 | Best fscore: 0.921137 @ Epoch=16
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00000648 @ Epoch=18
+Nov  9 12:00:21 Epoch---20, total_loss---0.121665,
+pixAcc 0.866714, mIoU: 0.840791
+Pd: 0.916402, Fa: 0.00001356, fscore: 0.909495
+Best mIoU: 0.854847 @ Epoch=16 | Best fscore: 0.921137 @ Epoch=16
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00000648 @ Epoch=18
+Nov  9 12:00:33 Epoch---21, total_loss---0.108174,
+pixAcc 0.900406, mIoU: 0.869424
+Pd: 0.944974, Fa: 0.00000722, fscore: 0.929511
+Best mIoU: 0.869424 @ Epoch=21 | Best fscore: 0.929511 @ Epoch=21
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00000648 @ Epoch=18
+Nov  9 12:00:45 Epoch---22, total_loss---0.099888,
+pixAcc 0.923998, mIoU: 0.873148
+Pd: 0.969312, Fa: 0.00001613, fscore: 0.932177
+Best mIoU: 0.873148 @ Epoch=22 | Best fscore: 0.932177 @ Epoch=22
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00000648 @ Epoch=18
+Nov  9 12:00:56 Epoch---23, total_loss---0.097122,
+pixAcc 0.925728, mIoU: 0.853505
+Pd: 0.969312, Fa: 0.00003498, fscore: 0.920364
+Best mIoU: 0.873148 @ Epoch=22 | Best fscore: 0.932177 @ Epoch=22
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00000648 @ Epoch=18
+Nov  9 12:01:09 Epoch---24, total_loss---0.102704,
+pixAcc 0.930390, mIoU: 0.873070
+Pd: 0.968254, Fa: 0.00001379, fscore: 0.931784
+Best mIoU: 0.873148 @ Epoch=22 | Best fscore: 0.932177 @ Epoch=22
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00000648 @ Epoch=18
+Nov  9 12:01:22 Epoch---25, total_loss---0.087737,
+pixAcc 0.918171, mIoU: 0.885038
+Pd: 0.957672, Fa: 0.00000848, fscore: 0.937905
+Best mIoU: 0.885038 @ Epoch=25 | Best fscore: 0.937905 @ Epoch=25
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00000648 @ Epoch=18
+Nov  9 12:01:35 Epoch---26, total_loss---0.079848,
+pixAcc 0.925905, mIoU: 0.888923
+Pd: 0.961905, Fa: 0.00000869, fscore: 0.939581
+Best mIoU: 0.888923 @ Epoch=26 | Best fscore: 0.939581 @ Epoch=26
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00000648 @ Epoch=18
+Nov  9 12:01:47 Epoch---27, total_loss---0.080905,
+pixAcc 0.889811, mIoU: 0.865480
+Pd: 0.928042, Fa: 0.00000676, fscore: 0.927391
+Best mIoU: 0.888923 @ Epoch=26 | Best fscore: 0.939581 @ Epoch=26
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00000648 @ Epoch=18
+Nov  9 12:02:00 Epoch---28, total_loss---0.079813,
+pixAcc 0.933216, mIoU: 0.872511
+Pd: 0.956614, Fa: 0.00000910, fscore: 0.930529
+Best mIoU: 0.888923 @ Epoch=26 | Best fscore: 0.939581 @ Epoch=26
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00000648 @ Epoch=18
+Nov  9 12:02:13 Epoch---29, total_loss---0.081234,
+pixAcc 0.923715, mIoU: 0.869948
+Pd: 0.954497, Fa: 0.00001193, fscore: 0.929580
+Best mIoU: 0.888923 @ Epoch=26 | Best fscore: 0.939581 @ Epoch=26
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00000648 @ Epoch=18
+Nov  9 12:02:26 Epoch---30, total_loss---0.075339,
+pixAcc 0.885291, mIoU: 0.866621
+Pd: 0.933333, Fa: 0.00000563, fscore: 0.926856
+Best mIoU: 0.888923 @ Epoch=26 | Best fscore: 0.939581 @ Epoch=26
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00000563 @ Epoch=30
+Nov  9 12:02:37 Epoch---31, total_loss---0.081343,
+pixAcc 0.915981, mIoU: 0.838674
+Pd: 0.956614, Fa: 0.00004015, fscore: 0.911759
+Best mIoU: 0.888923 @ Epoch=26 | Best fscore: 0.939581 @ Epoch=26
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00000563 @ Epoch=30
+Nov  9 12:02:50 Epoch---32, total_loss---0.134370,
+pixAcc 0.898216, mIoU: 0.853858
+Pd: 0.950265, Fa: 0.00002482, fscore: 0.920925
+Best mIoU: 0.888923 @ Epoch=26 | Best fscore: 0.939581 @ Epoch=26
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00000563 @ Epoch=30
+Nov  9 12:03:02 Epoch---33, total_loss---0.077118,
+pixAcc 0.913262, mIoU: 0.881777
+Pd: 0.958730, Fa: 0.00000896, fscore: 0.936993
+Best mIoU: 0.888923 @ Epoch=26 | Best fscore: 0.939581 @ Epoch=26
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00000563 @ Epoch=30
+Nov  9 12:03:15 Epoch---34, total_loss---0.073205,
+pixAcc 0.895638, mIoU: 0.872317
+Pd: 0.948148, Fa: 0.00001218, fscore: 0.931019
+Best mIoU: 0.888923 @ Epoch=26 | Best fscore: 0.939581 @ Epoch=26
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00000563 @ Epoch=30
+Nov  9 12:03:29 Epoch---35, total_loss---0.072402,
+pixAcc 0.934487, mIoU: 0.887949
+Pd: 0.967196, Fa: 0.00001616, fscore: 0.940123
+Best mIoU: 0.888923 @ Epoch=26 | Best fscore: 0.940123 @ Epoch=35
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00000563 @ Epoch=30
+Nov  9 12:03:41 Epoch---36, total_loss---0.086654,
+pixAcc 0.882818, mIoU: 0.860304
+Pd: 0.936508, Fa: 0.00000924, fscore: 0.924718
+Best mIoU: 0.888923 @ Epoch=26 | Best fscore: 0.940123 @ Epoch=35
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00000563 @ Epoch=30
+Nov  9 12:03:54 Epoch---37, total_loss---0.085497,
+pixAcc 0.918312, mIoU: 0.887986
+Pd: 0.971429, Fa: 0.00001360, fscore: 0.940417
+Best mIoU: 0.888923 @ Epoch=26 | Best fscore: 0.940417 @ Epoch=37
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00000563 @ Epoch=30
+Nov  9 12:04:07 Epoch---38, total_loss---0.066480,
+pixAcc 0.923468, mIoU: 0.896247
+Pd: 0.956614, Fa: 0.00000768, fscore: 0.944441
+Best mIoU: 0.896247 @ Epoch=38 | Best fscore: 0.944441 @ Epoch=38
+Best Pd: 0.973545 @ Epoch=7 | Best Fa: 0.00000563 @ Epoch=30
+Nov  9 12:04:20 Epoch---39, total_loss---0.055188,
+pixAcc 0.937630, mIoU: 0.900088
+Pd: 0.974603, Fa: 0.00001328, fscore: 0.946758
+Best mIoU: 0.900088 @ Epoch=39 | Best fscore: 0.946758 @ Epoch=39
+Best Pd: 0.974603 @ Epoch=39 | Best Fa: 0.00000563 @ Epoch=30
+Nov  9 12:04:33 Epoch---40, total_loss---0.060386,
+pixAcc 0.943563, mIoU: 0.891131
+Pd: 0.973545, Fa: 0.00001625, fscore: 0.942149
+Best mIoU: 0.900088 @ Epoch=39 | Best fscore: 0.946758 @ Epoch=39
+Best Pd: 0.974603 @ Epoch=39 | Best Fa: 0.00000563 @ Epoch=30
+Nov  9 12:04:45 Epoch---41, total_loss---0.072076,
+pixAcc 0.910683, mIoU: 0.893207
+Pd: 0.960847, Fa: 0.00000485, fscore: 0.943253
+Best mIoU: 0.900088 @ Epoch=39 | Best fscore: 0.946758 @ Epoch=39
+Best Pd: 0.974603 @ Epoch=39 | Best Fa: 0.00000485 @ Epoch=41
+Nov  9 12:04:58 Epoch---42, total_loss---0.051800,
+pixAcc 0.938654, mIoU: 0.903123
+Pd: 0.970370, Fa: 0.00001018, fscore: 0.948723
+Best mIoU: 0.903123 @ Epoch=42 | Best fscore: 0.948723 @ Epoch=42
+Best Pd: 0.974603 @ Epoch=39 | Best Fa: 0.00000485 @ Epoch=41
+Nov  9 12:05:10 Epoch---43, total_loss---0.051287,
+pixAcc 0.909447, mIoU: 0.890699
+Pd: 0.969312, Fa: 0.00000671, fscore: 0.941523
+Best mIoU: 0.903123 @ Epoch=42 | Best fscore: 0.948723 @ Epoch=42
+Best Pd: 0.974603 @ Epoch=39 | Best Fa: 0.00000485 @ Epoch=41
+Nov  9 12:05:23 Epoch---44, total_loss---0.054328,
+pixAcc 0.917288, mIoU: 0.900433
+Pd: 0.959788, Fa: 0.00000290, fscore: 0.947303
+Best mIoU: 0.903123 @ Epoch=42 | Best fscore: 0.948723 @ Epoch=42
+Best Pd: 0.974603 @ Epoch=39 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:05:36 Epoch---45, total_loss---0.048496,
+pixAcc 0.909447, mIoU: 0.892799
+Pd: 0.962963, Fa: 0.00000623, fscore: 0.943147
+Best mIoU: 0.903123 @ Epoch=42 | Best fscore: 0.948723 @ Epoch=42
+Best Pd: 0.974603 @ Epoch=39 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:05:47 Epoch---46, total_loss---0.050496,
+pixAcc 0.937242, mIoU: 0.910082
+Pd: 0.965079, Fa: 0.00000600, fscore: 0.952617
+Best mIoU: 0.910082 @ Epoch=46 | Best fscore: 0.952617 @ Epoch=46
+Best Pd: 0.974603 @ Epoch=39 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:06:00 Epoch---47, total_loss---0.048235,
+pixAcc 0.925940, mIoU: 0.898954
+Pd: 0.954497, Fa: 0.00000756, fscore: 0.946041
+Best mIoU: 0.910082 @ Epoch=46 | Best fscore: 0.952617 @ Epoch=46
+Best Pd: 0.974603 @ Epoch=39 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:06:12 Epoch---48, total_loss---0.046276,
+pixAcc 0.937454, mIoU: 0.908761
+Pd: 0.971429, Fa: 0.00000878, fscore: 0.951966
+Best mIoU: 0.910082 @ Epoch=46 | Best fscore: 0.952617 @ Epoch=46
+Best Pd: 0.974603 @ Epoch=39 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:06:25 Epoch---49, total_loss---0.060010,
+pixAcc 0.912379, mIoU: 0.881646
+Pd: 0.951323, Fa: 0.00001023, fscore: 0.936976
+Best mIoU: 0.910082 @ Epoch=46 | Best fscore: 0.952617 @ Epoch=46
+Best Pd: 0.974603 @ Epoch=39 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:06:37 Epoch---50, total_loss---0.054360,
+pixAcc 0.941091, mIoU: 0.914981
+Pd: 0.964021, Fa: 0.00000570, fscore: 0.955351
+Best mIoU: 0.914981 @ Epoch=50 | Best fscore: 0.955351 @ Epoch=50
+Best Pd: 0.974603 @ Epoch=39 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:06:50 Epoch---51, total_loss---0.047885,
+pixAcc 0.936288, mIoU: 0.904534
+Pd: 0.969312, Fa: 0.00000880, fscore: 0.949472
+Best mIoU: 0.914981 @ Epoch=50 | Best fscore: 0.955351 @ Epoch=50
+Best Pd: 0.974603 @ Epoch=39 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:07:02 Epoch---52, total_loss---0.047434,
+pixAcc 0.934946, mIoU: 0.905307
+Pd: 0.964021, Fa: 0.00000876, fscore: 0.949609
+Best mIoU: 0.914981 @ Epoch=50 | Best fscore: 0.955351 @ Epoch=50
+Best Pd: 0.974603 @ Epoch=39 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:07:15 Epoch---53, total_loss---0.044720,
+pixAcc 0.942504, mIoU: 0.904307
+Pd: 0.966138, Fa: 0.00000722, fscore: 0.949529
+Best mIoU: 0.914981 @ Epoch=50 | Best fscore: 0.955351 @ Epoch=50
+Best Pd: 0.974603 @ Epoch=39 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:07:26 Epoch---54, total_loss---0.046099,
+pixAcc 0.938160, mIoU: 0.835609
+Pd: 0.978836, Fa: 0.00006274, fscore: 0.910272
+Best mIoU: 0.914981 @ Epoch=50 | Best fscore: 0.955351 @ Epoch=50
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:07:39 Epoch---55, total_loss---0.052781,
+pixAcc 0.928730, mIoU: 0.906356
+Pd: 0.959788, Fa: 0.00000425, fscore: 0.950574
+Best mIoU: 0.914981 @ Epoch=50 | Best fscore: 0.955351 @ Epoch=50
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:07:51 Epoch---56, total_loss---0.044662,
+pixAcc 0.937100, mIoU: 0.889686
+Pd: 0.972487, Fa: 0.00001804, fscore: 0.941210
+Best mIoU: 0.914981 @ Epoch=50 | Best fscore: 0.955351 @ Epoch=50
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:08:04 Epoch---57, total_loss---0.041768,
+pixAcc 0.946601, mIoU: 0.911884
+Pd: 0.976720, Fa: 0.00000885, fscore: 0.953458
+Best mIoU: 0.914981 @ Epoch=50 | Best fscore: 0.955351 @ Epoch=50
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:08:16 Epoch---58, total_loss---0.041785,
+pixAcc 0.920537, mIoU: 0.901778
+Pd: 0.951323, Fa: 0.00000322, fscore: 0.948027
+Best mIoU: 0.914981 @ Epoch=50 | Best fscore: 0.955351 @ Epoch=50
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:08:29 Epoch---59, total_loss---0.038426,
+pixAcc 0.954759, mIoU: 0.909623
+Pd: 0.977778, Fa: 0.00001098, fscore: 0.952423
+Best mIoU: 0.914981 @ Epoch=50 | Best fscore: 0.955351 @ Epoch=50
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:08:42 Epoch---60, total_loss---0.049482,
+pixAcc 0.817305, mIoU: 0.783094
+Pd: 0.857143, Fa: 0.00001848, fscore: 0.875489
+Best mIoU: 0.914981 @ Epoch=50 | Best fscore: 0.955351 @ Epoch=50
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:08:54 Epoch---61, total_loss---0.085183,
+pixAcc 0.918806, mIoU: 0.876845
+Pd: 0.962963, Fa: 0.00002201, fscore: 0.933946
+Best mIoU: 0.914981 @ Epoch=50 | Best fscore: 0.955351 @ Epoch=50
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:09:07 Epoch---62, total_loss---0.087652,
+pixAcc 0.919513, mIoU: 0.886211
+Pd: 0.944974, Fa: 0.00000791, fscore: 0.939125
+Best mIoU: 0.914981 @ Epoch=50 | Best fscore: 0.955351 @ Epoch=50
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:09:19 Epoch---63, total_loss---0.069084,
+pixAcc 0.929755, mIoU: 0.888012
+Pd: 0.962963, Fa: 0.00001266, fscore: 0.940267
+Best mIoU: 0.914981 @ Epoch=50 | Best fscore: 0.955351 @ Epoch=50
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:09:32 Epoch---64, total_loss---0.053716,
+pixAcc 0.921561, mIoU: 0.896732
+Pd: 0.952381, Fa: 0.00000839, fscore: 0.945258
+Best mIoU: 0.914981 @ Epoch=50 | Best fscore: 0.955351 @ Epoch=50
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:09:45 Epoch---65, total_loss---0.039990,
+pixAcc 0.923150, mIoU: 0.901967
+Pd: 0.956614, Fa: 0.00000726, fscore: 0.948168
+Best mIoU: 0.914981 @ Epoch=50 | Best fscore: 0.955351 @ Epoch=50
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:09:57 Epoch---66, total_loss---0.038361,
+pixAcc 0.943705, mIoU: 0.906165
+Pd: 0.978836, Fa: 0.00001645, fscore: 0.950300
+Best mIoU: 0.914981 @ Epoch=50 | Best fscore: 0.955351 @ Epoch=50
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:10:10 Epoch---67, total_loss---0.039100,
+pixAcc 0.927070, mIoU: 0.907645
+Pd: 0.969312, Fa: 0.00000542, fscore: 0.951435
+Best mIoU: 0.914981 @ Epoch=50 | Best fscore: 0.955351 @ Epoch=50
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:10:22 Epoch---68, total_loss---0.035440,
+pixAcc 0.937030, mIoU: 0.915528
+Pd: 0.970370, Fa: 0.00000949, fscore: 0.955678
+Best mIoU: 0.915528 @ Epoch=68 | Best fscore: 0.955678 @ Epoch=68
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:10:35 Epoch---69, total_loss---0.035513,
+pixAcc 0.946248, mIoU: 0.915906
+Pd: 0.968254, Fa: 0.00000643, fscore: 0.955802
+Best mIoU: 0.915906 @ Epoch=69 | Best fscore: 0.955802 @ Epoch=69
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:10:48 Epoch---70, total_loss---0.034170,
+pixAcc 0.950839, mIoU: 0.912211
+Pd: 0.972487, Fa: 0.00000933, fscore: 0.953719
+Best mIoU: 0.915906 @ Epoch=69 | Best fscore: 0.955802 @ Epoch=69
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:11:01 Epoch---71, total_loss---0.031785,
+pixAcc 0.925870, mIoU: 0.908732
+Pd: 0.961905, Fa: 0.00000393, fscore: 0.951995
+Best mIoU: 0.915906 @ Epoch=69 | Best fscore: 0.955802 @ Epoch=69
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:11:13 Epoch---72, total_loss---0.032876,
+pixAcc 0.936394, mIoU: 0.917217
+Pd: 0.966138, Fa: 0.00000593, fscore: 0.956373
+Best mIoU: 0.917217 @ Epoch=72 | Best fscore: 0.956373 @ Epoch=72
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:11:26 Epoch---73, total_loss---0.031264,
+pixAcc 0.941303, mIoU: 0.919006
+Pd: 0.971429, Fa: 0.00000476, fscore: 0.957570
+Best mIoU: 0.919006 @ Epoch=73 | Best fscore: 0.957570 @ Epoch=73
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:11:39 Epoch---74, total_loss---0.032062,
+pixAcc 0.944411, mIoU: 0.919567
+Pd: 0.968254, Fa: 0.00000705, fscore: 0.957772
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957772 @ Epoch=74
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:11:52 Epoch---75, total_loss---0.032975,
+pixAcc 0.943316, mIoU: 0.916515
+Pd: 0.962963, Fa: 0.00000414, fscore: 0.955927
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957772 @ Epoch=74
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:12:05 Epoch---76, total_loss---0.031772,
+pixAcc 0.932015, mIoU: 0.911100
+Pd: 0.969312, Fa: 0.00000653, fscore: 0.953157
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957772 @ Epoch=74
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:12:18 Epoch---77, total_loss---0.030541,
+pixAcc 0.942080, mIoU: 0.913559
+Pd: 0.967196, Fa: 0.00000620, fscore: 0.954693
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957772 @ Epoch=74
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:12:30 Epoch---78, total_loss---0.056432,
+pixAcc 0.922585, mIoU: 0.839536
+Pd: 0.950265, Fa: 0.00003367, fscore: 0.912262
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957772 @ Epoch=74
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:12:43 Epoch---79, total_loss---0.075851,
+pixAcc 0.936041, mIoU: 0.893474
+Pd: 0.968254, Fa: 0.00001517, fscore: 0.943477
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957772 @ Epoch=74
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:12:56 Epoch---80, total_loss---0.045994,
+pixAcc 0.930673, mIoU: 0.903797
+Pd: 0.961905, Fa: 0.00000797, fscore: 0.949087
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957772 @ Epoch=74
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:13:08 Epoch---81, total_loss---0.048057,
+pixAcc 0.882642, mIoU: 0.867326
+Pd: 0.917460, Fa: 0.00000689, fscore: 0.928241
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957772 @ Epoch=74
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:13:20 Epoch---82, total_loss---0.073759,
+pixAcc 0.901077, mIoU: 0.883174
+Pd: 0.925926, Fa: 0.00000825, fscore: 0.936688
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957772 @ Epoch=74
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:13:32 Epoch---83, total_loss---0.047561,
+pixAcc 0.927812, mIoU: 0.900771
+Pd: 0.956614, Fa: 0.00000820, fscore: 0.947439
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957772 @ Epoch=74
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:13:44 Epoch---84, total_loss---0.047982,
+pixAcc 0.925375, mIoU: 0.901528
+Pd: 0.954497, Fa: 0.00000699, fscore: 0.947995
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957772 @ Epoch=74
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:13:54 Epoch---85, total_loss---0.038504,
+pixAcc 0.921561, mIoU: 0.892682
+Pd: 0.957672, Fa: 0.00001399, fscore: 0.943034
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957772 @ Epoch=74
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:14:07 Epoch---86, total_loss---0.031051,
+pixAcc 0.923327, mIoU: 0.904918
+Pd: 0.951323, Fa: 0.00000439, fscore: 0.949973
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957772 @ Epoch=74
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:14:20 Epoch---87, total_loss---0.031272,
+pixAcc 0.928342, mIoU: 0.911632
+Pd: 0.957672, Fa: 0.00000384, fscore: 0.953310
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957772 @ Epoch=74
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:14:32 Epoch---88, total_loss---0.035701,
+pixAcc 0.925163, mIoU: 0.903435
+Pd: 0.964021, Fa: 0.00000942, fscore: 0.949134
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957772 @ Epoch=74
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:14:45 Epoch---89, total_loss---0.030757,
+pixAcc 0.941162, mIoU: 0.912606
+Pd: 0.964021, Fa: 0.00000662, fscore: 0.954123
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957772 @ Epoch=74
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:14:57 Epoch---90, total_loss---0.027917,
+pixAcc 0.939679, mIoU: 0.917040
+Pd: 0.964021, Fa: 0.00000363, fscore: 0.956647
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957772 @ Epoch=74
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:15:10 Epoch---91, total_loss---0.026693,
+pixAcc 0.945683, mIoU: 0.915328
+Pd: 0.969312, Fa: 0.00001257, fscore: 0.955385
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957772 @ Epoch=74
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:15:23 Epoch---92, total_loss---0.027450,
+pixAcc 0.936853, mIoU: 0.909892
+Pd: 0.960847, Fa: 0.00000666, fscore: 0.952624
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957772 @ Epoch=74
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:15:36 Epoch---93, total_loss---0.029676,
+pixAcc 0.931309, mIoU: 0.913152
+Pd: 0.960847, Fa: 0.00000503, fscore: 0.954599
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957772 @ Epoch=74
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:15:48 Epoch---94, total_loss---0.025750,
+pixAcc 0.935617, mIoU: 0.916076
+Pd: 0.966138, Fa: 0.00000439, fscore: 0.956189
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957772 @ Epoch=74
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:15:59 Epoch---95, total_loss---0.026432,
+pixAcc 0.937242, mIoU: 0.917254
+Pd: 0.970370, Fa: 0.00000611, fscore: 0.956724
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957772 @ Epoch=74
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:16:12 Epoch---96, total_loss---0.023828,
+pixAcc 0.935264, mIoU: 0.915224
+Pd: 0.967196, Fa: 0.00000336, fscore: 0.955516
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957772 @ Epoch=74
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:16:25 Epoch---97, total_loss---0.025359,
+pixAcc 0.950168, mIoU: 0.919418
+Pd: 0.970370, Fa: 0.00000444, fscore: 0.957952
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:16:37 Epoch---98, total_loss---0.025001,
+pixAcc 0.941339, mIoU: 0.917648
+Pd: 0.965079, Fa: 0.00000347, fscore: 0.956956
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:16:49 Epoch---99, total_loss---0.027335,
+pixAcc 0.929931, mIoU: 0.912971
+Pd: 0.960847, Fa: 0.00000524, fscore: 0.954298
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:17:02 Epoch---100, total_loss---0.026025,
+pixAcc 0.942681, mIoU: 0.916684
+Pd: 0.970370, Fa: 0.00000784, fscore: 0.956516
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:17:14 Epoch---101, total_loss---0.027891,
+pixAcc 0.938513, mIoU: 0.915335
+Pd: 0.970370, Fa: 0.00000632, fscore: 0.955401
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:17:26 Epoch---102, total_loss---0.025584,
+pixAcc 0.948932, mIoU: 0.916499
+Pd: 0.970370, Fa: 0.00000820, fscore: 0.956090
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:17:39 Epoch---103, total_loss---0.025420,
+pixAcc 0.936500, mIoU: 0.916560
+Pd: 0.969312, Fa: 0.00000561, fscore: 0.956329
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:17:52 Epoch---104, total_loss---0.028635,
+pixAcc 0.947448, mIoU: 0.918764
+Pd: 0.971429, Fa: 0.00000696, fscore: 0.957406
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:18:04 Epoch---105, total_loss---0.027365,
+pixAcc 0.936783, mIoU: 0.917185
+Pd: 0.960847, Fa: 0.00000595, fscore: 0.956701
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:18:17 Epoch---106, total_loss---0.025217,
+pixAcc 0.941056, mIoU: 0.916205
+Pd: 0.968254, Fa: 0.00000738, fscore: 0.956083
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:18:29 Epoch---107, total_loss---0.024236,
+pixAcc 0.937771, mIoU: 0.918566
+Pd: 0.969312, Fa: 0.00000542, fscore: 0.957400
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:18:41 Epoch---108, total_loss---0.025946,
+pixAcc 0.941162, mIoU: 0.917981
+Pd: 0.957672, Fa: 0.00000726, fscore: 0.957065
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:18:53 Epoch---109, total_loss---0.026537,
+pixAcc 0.918806, mIoU: 0.898839
+Pd: 0.944974, Fa: 0.00000381, fscore: 0.945838
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:19:05 Epoch---110, total_loss---0.027567,
+pixAcc 0.928660, mIoU: 0.909012
+Pd: 0.968254, Fa: 0.00000802, fscore: 0.952148
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:19:18 Epoch---111, total_loss---0.025333,
+pixAcc 0.954265, mIoU: 0.916181
+Pd: 0.976720, Fa: 0.00000942, fscore: 0.956191
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:19:31 Epoch---112, total_loss---0.024634,
+pixAcc 0.939325, mIoU: 0.918500
+Pd: 0.970370, Fa: 0.00000901, fscore: 0.957398
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:19:44 Epoch---113, total_loss---0.023215,
+pixAcc 0.942716, mIoU: 0.918295
+Pd: 0.965079, Fa: 0.00000701, fscore: 0.957306
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:19:57 Epoch---114, total_loss---0.023445,
+pixAcc 0.941409, mIoU: 0.912877
+Pd: 0.964021, Fa: 0.00000517, fscore: 0.954114
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:20:10 Epoch---115, total_loss---0.024505,
+pixAcc 0.937312, mIoU: 0.917736
+Pd: 0.966138, Fa: 0.00000869, fscore: 0.956882
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000290 @ Epoch=44
+Nov  9 12:20:23 Epoch---116, total_loss---0.029391,
+pixAcc 0.934487, mIoU: 0.910593
+Pd: 0.957672, Fa: 0.00000255, fscore: 0.952864
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:20:36 Epoch---117, total_loss---0.025193,
+pixAcc 0.937913, mIoU: 0.907559
+Pd: 0.972487, Fa: 0.00000825, fscore: 0.951291
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:20:49 Epoch---118, total_loss---0.023351,
+pixAcc 0.939926, mIoU: 0.915011
+Pd: 0.965079, Fa: 0.00000710, fscore: 0.955573
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:21:02 Epoch---119, total_loss---0.028330,
+pixAcc 0.940173, mIoU: 0.908970
+Pd: 0.971429, Fa: 0.00001073, fscore: 0.952252
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:21:15 Epoch---120, total_loss---0.026156,
+pixAcc 0.927070, mIoU: 0.899681
+Pd: 0.958730, Fa: 0.00000965, fscore: 0.946839
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:21:28 Epoch---121, total_loss---0.055414,
+pixAcc 0.850751, mIoU: 0.820666
+Pd: 0.907937, Fa: 0.00001687, fscore: 0.900387
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:21:41 Epoch---122, total_loss---0.052915,
+pixAcc 0.938513, mIoU: 0.907551
+Pd: 0.968254, Fa: 0.00001016, fscore: 0.951452
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:21:55 Epoch---123, total_loss---0.032794,
+pixAcc 0.922868, mIoU: 0.899425
+Pd: 0.936508, Fa: 0.00000604, fscore: 0.946614
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:22:08 Epoch---124, total_loss---0.062370,
+pixAcc 0.929190, mIoU: 0.864977
+Pd: 0.978836, Fa: 0.00003755, fscore: 0.927306
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:22:21 Epoch---125, total_loss---0.048898,
+pixAcc 0.931097, mIoU: 0.884372
+Pd: 0.968254, Fa: 0.00002542, fscore: 0.938070
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:22:33 Epoch---126, total_loss---0.034151,
+pixAcc 0.942681, mIoU: 0.911986
+Pd: 0.965079, Fa: 0.00000926, fscore: 0.953754
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:22:46 Epoch---127, total_loss---0.027212,
+pixAcc 0.930532, mIoU: 0.903536
+Pd: 0.958730, Fa: 0.00000984, fscore: 0.949107
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:22:59 Epoch---128, total_loss---0.027563,
+pixAcc 0.938548, mIoU: 0.911164
+Pd: 0.967196, Fa: 0.00000944, fscore: 0.953476
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:23:11 Epoch---129, total_loss---0.023744,
+pixAcc 0.946036, mIoU: 0.913827
+Pd: 0.964021, Fa: 0.00000728, fscore: 0.954946
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:23:25 Epoch---130, total_loss---0.024685,
+pixAcc 0.948508, mIoU: 0.917561
+Pd: 0.974603, Fa: 0.00000928, fscore: 0.956856
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:23:38 Epoch---131, total_loss---0.026678,
+pixAcc 0.943705, mIoU: 0.913476
+Pd: 0.972487, Fa: 0.00000832, fscore: 0.954497
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:23:50 Epoch---132, total_loss---0.022642,
+pixAcc 0.935900, mIoU: 0.908748
+Pd: 0.969312, Fa: 0.00001023, fscore: 0.952092
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:24:03 Epoch---133, total_loss---0.024160,
+pixAcc 0.946389, mIoU: 0.914698
+Pd: 0.970370, Fa: 0.00001149, fscore: 0.955299
+Best mIoU: 0.919567 @ Epoch=74 | Best fscore: 0.957952 @ Epoch=97
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:24:16 Epoch---134, total_loss---0.019687,
+pixAcc 0.952393, mIoU: 0.920438
+Pd: 0.972487, Fa: 0.00001344, fscore: 0.958487
+Best mIoU: 0.920438 @ Epoch=134 | Best fscore: 0.958487 @ Epoch=134
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:24:29 Epoch---135, total_loss---0.018913,
+pixAcc 0.944835, mIoU: 0.919979
+Pd: 0.970370, Fa: 0.00000848, fscore: 0.958256
+Best mIoU: 0.920438 @ Epoch=134 | Best fscore: 0.958487 @ Epoch=134
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:24:42 Epoch---136, total_loss---0.019687,
+pixAcc 0.941056, mIoU: 0.921019
+Pd: 0.969312, Fa: 0.00001007, fscore: 0.958800
+Best mIoU: 0.921019 @ Epoch=136 | Best fscore: 0.958800 @ Epoch=136
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:24:56 Epoch---137, total_loss---0.021035,
+pixAcc 0.937030, mIoU: 0.910407
+Pd: 0.961905, Fa: 0.00000719, fscore: 0.952694
+Best mIoU: 0.921019 @ Epoch=136 | Best fscore: 0.958800 @ Epoch=136
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:25:08 Epoch---138, total_loss---0.018305,
+pixAcc 0.940773, mIoU: 0.915993
+Pd: 0.964021, Fa: 0.00000986, fscore: 0.956088
+Best mIoU: 0.921019 @ Epoch=136 | Best fscore: 0.958800 @ Epoch=136
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:25:21 Epoch---139, total_loss---0.017819,
+pixAcc 0.941656, mIoU: 0.921798
+Pd: 0.969312, Fa: 0.00000967, fscore: 0.959257
+Best mIoU: 0.921798 @ Epoch=139 | Best fscore: 0.959257 @ Epoch=139
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:25:34 Epoch---140, total_loss---0.019660,
+pixAcc 0.940138, mIoU: 0.917330
+Pd: 0.969312, Fa: 0.00000742, fscore: 0.956820
+Best mIoU: 0.921798 @ Epoch=139 | Best fscore: 0.959257 @ Epoch=139
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:25:47 Epoch---141, total_loss---0.017802,
+pixAcc 0.946813, mIoU: 0.921240
+Pd: 0.965079, Fa: 0.00000669, fscore: 0.958904
+Best mIoU: 0.921798 @ Epoch=139 | Best fscore: 0.959257 @ Epoch=139
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:26:00 Epoch---142, total_loss---0.017361,
+pixAcc 0.942998, mIoU: 0.917876
+Pd: 0.964021, Fa: 0.00000710, fscore: 0.957150
+Best mIoU: 0.921798 @ Epoch=139 | Best fscore: 0.959257 @ Epoch=139
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:26:13 Epoch---143, total_loss---0.018296,
+pixAcc 0.931626, mIoU: 0.911979
+Pd: 0.954497, Fa: 0.00000572, fscore: 0.953662
+Best mIoU: 0.921798 @ Epoch=139 | Best fscore: 0.959257 @ Epoch=139
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:26:26 Epoch---144, total_loss---0.022149,
+pixAcc 0.943881, mIoU: 0.913303
+Pd: 0.964021, Fa: 0.00000922, fscore: 0.954331
+Best mIoU: 0.921798 @ Epoch=139 | Best fscore: 0.959257 @ Epoch=139
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:26:39 Epoch---145, total_loss---0.022279,
+pixAcc 0.949214, mIoU: 0.917836
+Pd: 0.968254, Fa: 0.00000809, fscore: 0.957149
+Best mIoU: 0.921798 @ Epoch=139 | Best fscore: 0.959257 @ Epoch=139
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:26:52 Epoch---146, total_loss---0.020860,
+pixAcc 0.941162, mIoU: 0.920964
+Pd: 0.968254, Fa: 0.00000820, fscore: 0.958752
+Best mIoU: 0.921798 @ Epoch=139 | Best fscore: 0.959257 @ Epoch=139
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:27:05 Epoch---147, total_loss---0.023575,
+pixAcc 0.940420, mIoU: 0.909830
+Pd: 0.971429, Fa: 0.00001482, fscore: 0.952636
+Best mIoU: 0.921798 @ Epoch=139 | Best fscore: 0.959257 @ Epoch=139
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:27:18 Epoch---148, total_loss---0.024784,
+pixAcc 0.947872, mIoU: 0.918861
+Pd: 0.969312, Fa: 0.00000687, fscore: 0.957597
+Best mIoU: 0.921798 @ Epoch=139 | Best fscore: 0.959257 @ Epoch=139
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:27:31 Epoch---149, total_loss---0.020828,
+pixAcc 0.945647, mIoU: 0.918213
+Pd: 0.971429, Fa: 0.00001041, fscore: 0.956986
+Best mIoU: 0.921798 @ Epoch=139 | Best fscore: 0.959257 @ Epoch=139
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:27:44 Epoch---150, total_loss---0.017990,
+pixAcc 0.942045, mIoU: 0.922816
+Pd: 0.962963, Fa: 0.00000476, fscore: 0.959531
+Best mIoU: 0.922816 @ Epoch=150 | Best fscore: 0.959531 @ Epoch=150
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:27:57 Epoch---151, total_loss---0.021457,
+pixAcc 0.949073, mIoU: 0.917731
+Pd: 0.977778, Fa: 0.00001181, fscore: 0.956948
+Best mIoU: 0.922816 @ Epoch=150 | Best fscore: 0.959531 @ Epoch=150
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:28:09 Epoch---152, total_loss---0.019081,
+pixAcc 0.950344, mIoU: 0.920123
+Pd: 0.971429, Fa: 0.00000972, fscore: 0.958112
+Best mIoU: 0.922816 @ Epoch=150 | Best fscore: 0.959531 @ Epoch=150
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:28:23 Epoch---153, total_loss---0.018161,
+pixAcc 0.942645, mIoU: 0.919112
+Pd: 0.961905, Fa: 0.00000496, fscore: 0.957576
+Best mIoU: 0.922816 @ Epoch=150 | Best fscore: 0.959531 @ Epoch=150
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:28:36 Epoch---154, total_loss---0.018196,
+pixAcc 0.948049, mIoU: 0.923490
+Pd: 0.969312, Fa: 0.00000508, fscore: 0.960190
+Best mIoU: 0.923490 @ Epoch=154 | Best fscore: 0.960190 @ Epoch=154
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:28:49 Epoch---155, total_loss---0.018076,
+pixAcc 0.945011, mIoU: 0.925434
+Pd: 0.969312, Fa: 0.00000683, fscore: 0.961204
+Best mIoU: 0.925434 @ Epoch=155 | Best fscore: 0.961204 @ Epoch=155
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:29:03 Epoch---156, total_loss---0.022970,
+pixAcc 0.950909, mIoU: 0.915256
+Pd: 0.965079, Fa: 0.00000666, fscore: 0.955585
+Best mIoU: 0.925434 @ Epoch=155 | Best fscore: 0.961204 @ Epoch=155
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:29:17 Epoch---157, total_loss---0.057654,
+pixAcc 0.928872, mIoU: 0.864567
+Pd: 0.955556, Fa: 0.00002505, fscore: 0.927223
+Best mIoU: 0.925434 @ Epoch=155 | Best fscore: 0.961204 @ Epoch=155
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:29:31 Epoch---158, total_loss---0.053023,
+pixAcc 0.943881, mIoU: 0.908059
+Pd: 0.969312, Fa: 0.00001239, fscore: 0.951662
+Best mIoU: 0.925434 @ Epoch=155 | Best fscore: 0.961204 @ Epoch=155
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:29:44 Epoch---159, total_loss---0.045812,
+pixAcc 0.921632, mIoU: 0.902913
+Pd: 0.951323, Fa: 0.00000552, fscore: 0.948554
+Best mIoU: 0.925434 @ Epoch=155 | Best fscore: 0.961204 @ Epoch=155
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:29:56 Epoch---160, total_loss---0.026100,
+pixAcc 0.928236, mIoU: 0.906217
+Pd: 0.950265, Fa: 0.00000455, fscore: 0.950083
+Best mIoU: 0.925434 @ Epoch=155 | Best fscore: 0.961204 @ Epoch=155
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:30:09 Epoch---161, total_loss---0.021521,
+pixAcc 0.931662, mIoU: 0.914005
+Pd: 0.957672, Fa: 0.00000627, fscore: 0.954554
+Best mIoU: 0.925434 @ Epoch=155 | Best fscore: 0.961204 @ Epoch=155
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:30:22 Epoch---162, total_loss---0.019210,
+pixAcc 0.937983, mIoU: 0.918965
+Pd: 0.961905, Fa: 0.00000772, fscore: 0.957531
+Best mIoU: 0.925434 @ Epoch=155 | Best fscore: 0.961204 @ Epoch=155
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:30:35 Epoch---163, total_loss---0.025167,
+pixAcc 0.941303, mIoU: 0.921866
+Pd: 0.972487, Fa: 0.00000830, fscore: 0.959224
+Best mIoU: 0.925434 @ Epoch=155 | Best fscore: 0.961204 @ Epoch=155
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:30:47 Epoch---164, total_loss---0.019292,
+pixAcc 0.943104, mIoU: 0.919844
+Pd: 0.970370, Fa: 0.00000834, fscore: 0.958183
+Best mIoU: 0.925434 @ Epoch=155 | Best fscore: 0.961204 @ Epoch=155
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:31:01 Epoch---165, total_loss---0.017196,
+pixAcc 0.947590, mIoU: 0.926005
+Pd: 0.975661, Fa: 0.00000561, fscore: 0.961461
+Best mIoU: 0.926005 @ Epoch=165 | Best fscore: 0.961461 @ Epoch=165
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:31:14 Epoch---166, total_loss---0.017319,
+pixAcc 0.953699, mIoU: 0.927017
+Pd: 0.972487, Fa: 0.00000671, fscore: 0.961972
+Best mIoU: 0.927017 @ Epoch=166 | Best fscore: 0.961972 @ Epoch=166
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:31:27 Epoch---167, total_loss---0.018294,
+pixAcc 0.948402, mIoU: 0.925234
+Pd: 0.969312, Fa: 0.00000632, fscore: 0.961082
+Best mIoU: 0.927017 @ Epoch=166 | Best fscore: 0.961972 @ Epoch=166
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:31:40 Epoch---168, total_loss---0.017779,
+pixAcc 0.950945, mIoU: 0.922597
+Pd: 0.971429, Fa: 0.00000552, fscore: 0.959570
+Best mIoU: 0.927017 @ Epoch=166 | Best fscore: 0.961972 @ Epoch=166
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:31:53 Epoch---169, total_loss---0.028120,
+pixAcc 0.939149, mIoU: 0.915766
+Pd: 0.957672, Fa: 0.00000887, fscore: 0.955825
+Best mIoU: 0.927017 @ Epoch=166 | Best fscore: 0.961972 @ Epoch=166
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:32:06 Epoch---170, total_loss---0.028319,
+pixAcc 0.936324, mIoU: 0.880446
+Pd: 0.975661, Fa: 0.00003424, fscore: 0.936423
+Best mIoU: 0.927017 @ Epoch=166 | Best fscore: 0.961972 @ Epoch=166
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:32:19 Epoch---171, total_loss---0.035237,
+pixAcc 0.942610, mIoU: 0.903032
+Pd: 0.977778, Fa: 0.00001673, fscore: 0.948884
+Best mIoU: 0.927017 @ Epoch=166 | Best fscore: 0.961972 @ Epoch=166
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:32:32 Epoch---172, total_loss---0.026036,
+pixAcc 0.938584, mIoU: 0.913547
+Pd: 0.965079, Fa: 0.00000823, fscore: 0.954618
+Best mIoU: 0.927017 @ Epoch=166 | Best fscore: 0.961972 @ Epoch=166
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:32:45 Epoch---173, total_loss---0.018363,
+pixAcc 0.942575, mIoU: 0.916046
+Pd: 0.974603, Fa: 0.00001269, fscore: 0.956047
+Best mIoU: 0.927017 @ Epoch=166 | Best fscore: 0.961972 @ Epoch=166
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:32:57 Epoch---174, total_loss---0.017844,
+pixAcc 0.941868, mIoU: 0.922579
+Pd: 0.970370, Fa: 0.00000565, fscore: 0.959577
+Best mIoU: 0.927017 @ Epoch=166 | Best fscore: 0.961972 @ Epoch=166
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:33:10 Epoch---175, total_loss---0.016313,
+pixAcc 0.949320, mIoU: 0.925238
+Pd: 0.970370, Fa: 0.00000620, fscore: 0.961098
+Best mIoU: 0.927017 @ Epoch=166 | Best fscore: 0.961972 @ Epoch=166
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:33:23 Epoch---176, total_loss---0.016978,
+pixAcc 0.945471, mIoU: 0.924094
+Pd: 0.972487, Fa: 0.00000549, fscore: 0.960484
+Best mIoU: 0.927017 @ Epoch=166 | Best fscore: 0.961972 @ Epoch=166
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:33:36 Epoch---177, total_loss---0.016329,
+pixAcc 0.946848, mIoU: 0.928678
+Pd: 0.974603, Fa: 0.00000565, fscore: 0.962779
+Best mIoU: 0.928678 @ Epoch=177 | Best fscore: 0.962779 @ Epoch=177
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:33:49 Epoch---178, total_loss---0.015107,
+pixAcc 0.950486, mIoU: 0.927875
+Pd: 0.973545, Fa: 0.00000637, fscore: 0.962519
+Best mIoU: 0.928678 @ Epoch=177 | Best fscore: 0.962779 @ Epoch=177
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:34:02 Epoch---179, total_loss---0.016329,
+pixAcc 0.952640, mIoU: 0.922724
+Pd: 0.974603, Fa: 0.00000657, fscore: 0.959587
+Best mIoU: 0.928678 @ Epoch=177 | Best fscore: 0.962779 @ Epoch=177
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:34:15 Epoch---180, total_loss---0.016257,
+pixAcc 0.953488, mIoU: 0.926366
+Pd: 0.970370, Fa: 0.00000715, fscore: 0.961604
+Best mIoU: 0.928678 @ Epoch=177 | Best fscore: 0.962779 @ Epoch=177
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:34:28 Epoch---181, total_loss---0.015995,
+pixAcc 0.947201, mIoU: 0.922632
+Pd: 0.971429, Fa: 0.00000591, fscore: 0.959625
+Best mIoU: 0.928678 @ Epoch=177 | Best fscore: 0.962779 @ Epoch=177
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:34:41 Epoch---182, total_loss---0.016457,
+pixAcc 0.940668, mIoU: 0.922616
+Pd: 0.967196, Fa: 0.00000685, fscore: 0.959614
+Best mIoU: 0.928678 @ Epoch=177 | Best fscore: 0.962779 @ Epoch=177
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:34:53 Epoch---183, total_loss---0.017561,
+pixAcc 0.947166, mIoU: 0.925431
+Pd: 0.976720, Fa: 0.00000427, fscore: 0.961151
+Best mIoU: 0.928678 @ Epoch=177 | Best fscore: 0.962779 @ Epoch=177
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:35:07 Epoch---184, total_loss---0.015906,
+pixAcc 0.925269, mIoU: 0.911270
+Pd: 0.971429, Fa: 0.00000724, fscore: 0.953386
+Best mIoU: 0.928678 @ Epoch=177 | Best fscore: 0.962779 @ Epoch=177
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:35:19 Epoch---185, total_loss---0.018811,
+pixAcc 0.951757, mIoU: 0.925224
+Pd: 0.977778, Fa: 0.00000616, fscore: 0.961074
+Best mIoU: 0.928678 @ Epoch=177 | Best fscore: 0.962779 @ Epoch=177
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:35:32 Epoch---186, total_loss---0.015350,
+pixAcc 0.949779, mIoU: 0.923397
+Pd: 0.972487, Fa: 0.00000836, fscore: 0.960090
+Best mIoU: 0.928678 @ Epoch=177 | Best fscore: 0.962779 @ Epoch=177
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:35:45 Epoch---187, total_loss---0.016297,
+pixAcc 0.951227, mIoU: 0.920443
+Pd: 0.973545, Fa: 0.00000880, fscore: 0.958473
+Best mIoU: 0.928678 @ Epoch=177 | Best fscore: 0.962779 @ Epoch=177
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:35:57 Epoch---188, total_loss---0.017222,
+pixAcc 0.941762, mIoU: 0.924362
+Pd: 0.973545, Fa: 0.00000634, fscore: 0.960573
+Best mIoU: 0.928678 @ Epoch=177 | Best fscore: 0.962779 @ Epoch=177
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:36:10 Epoch---189, total_loss---0.017328,
+pixAcc 0.949709, mIoU: 0.928493
+Pd: 0.977778, Fa: 0.00000558, fscore: 0.962834
+Best mIoU: 0.928678 @ Epoch=177 | Best fscore: 0.962834 @ Epoch=189
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:36:22 Epoch---190, total_loss---0.015687,
+pixAcc 0.949532, mIoU: 0.926976
+Pd: 0.974603, Fa: 0.00000591, fscore: 0.962004
+Best mIoU: 0.928678 @ Epoch=177 | Best fscore: 0.962834 @ Epoch=189
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:36:34 Epoch---191, total_loss---0.016812,
+pixAcc 0.950556, mIoU: 0.930060
+Pd: 0.976720, Fa: 0.00000501, fscore: 0.963625
+Best mIoU: 0.930060 @ Epoch=191 | Best fscore: 0.963625 @ Epoch=191
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:36:45 Epoch---192, total_loss---0.014635,
+pixAcc 0.960622, mIoU: 0.921160
+Pd: 0.978836, Fa: 0.00000889, fscore: 0.958913
+Best mIoU: 0.930060 @ Epoch=191 | Best fscore: 0.963625 @ Epoch=191
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:36:58 Epoch---193, total_loss---0.016838,
+pixAcc 0.951263, mIoU: 0.930140
+Pd: 0.977778, Fa: 0.00000627, fscore: 0.963635
+Best mIoU: 0.930140 @ Epoch=193 | Best fscore: 0.963635 @ Epoch=193
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:37:10 Epoch---194, total_loss---0.018357,
+pixAcc 0.944906, mIoU: 0.920460
+Pd: 0.978836, Fa: 0.00000756, fscore: 0.958515
+Best mIoU: 0.930140 @ Epoch=193 | Best fscore: 0.963635 @ Epoch=193
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:37:23 Epoch---195, total_loss---0.023587,
+pixAcc 0.949815, mIoU: 0.924161
+Pd: 0.972487, Fa: 0.00000483, fscore: 0.960364
+Best mIoU: 0.930140 @ Epoch=193 | Best fscore: 0.963635 @ Epoch=193
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:37:34 Epoch---196, total_loss---0.017859,
+pixAcc 0.947307, mIoU: 0.922577
+Pd: 0.976720, Fa: 0.00000774, fscore: 0.959697
+Best mIoU: 0.930140 @ Epoch=193 | Best fscore: 0.963635 @ Epoch=193
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:37:47 Epoch---197, total_loss---0.017809,
+pixAcc 0.950238, mIoU: 0.927345
+Pd: 0.968254, Fa: 0.00000439, fscore: 0.962133
+Best mIoU: 0.930140 @ Epoch=193 | Best fscore: 0.963635 @ Epoch=193
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:38:00 Epoch---198, total_loss---0.016036,
+pixAcc 0.945082, mIoU: 0.925119
+Pd: 0.972487, Fa: 0.00000572, fscore: 0.961092
+Best mIoU: 0.930140 @ Epoch=193 | Best fscore: 0.963635 @ Epoch=193
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:38:12 Epoch---199, total_loss---0.015046,
+pixAcc 0.956066, mIoU: 0.920751
+Pd: 0.970370, Fa: 0.00000717, fscore: 0.958766
+Best mIoU: 0.930140 @ Epoch=193 | Best fscore: 0.963635 @ Epoch=193
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:38:24 Epoch---200, total_loss---0.015727,
+pixAcc 0.953276, mIoU: 0.927273
+Pd: 0.971429, Fa: 0.00000575, fscore: 0.962180
+Best mIoU: 0.930140 @ Epoch=193 | Best fscore: 0.963635 @ Epoch=193
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:38:37 Epoch---201, total_loss---0.014118,
+pixAcc 0.954547, mIoU: 0.929596
+Pd: 0.973545, Fa: 0.00000480, fscore: 0.963414
+Best mIoU: 0.930140 @ Epoch=193 | Best fscore: 0.963635 @ Epoch=193
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:38:50 Epoch---202, total_loss---0.012973,
+pixAcc 0.954830, mIoU: 0.930960
+Pd: 0.973545, Fa: 0.00000533, fscore: 0.964075
+Best mIoU: 0.930960 @ Epoch=202 | Best fscore: 0.964075 @ Epoch=202
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:39:02 Epoch---203, total_loss---0.011976,
+pixAcc 0.954512, mIoU: 0.930682
+Pd: 0.972487, Fa: 0.00000480, fscore: 0.963874
+Best mIoU: 0.930960 @ Epoch=202 | Best fscore: 0.964075 @ Epoch=202
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:39:15 Epoch---204, total_loss---0.012573,
+pixAcc 0.952428, mIoU: 0.928490
+Pd: 0.969312, Fa: 0.00000494, fscore: 0.962852
+Best mIoU: 0.930960 @ Epoch=202 | Best fscore: 0.964075 @ Epoch=202
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:39:28 Epoch---205, total_loss---0.011514,
+pixAcc 0.953523, mIoU: 0.930262
+Pd: 0.971429, Fa: 0.00000444, fscore: 0.963736
+Best mIoU: 0.930960 @ Epoch=202 | Best fscore: 0.964075 @ Epoch=202
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:39:40 Epoch---206, total_loss---0.011970,
+pixAcc 0.954794, mIoU: 0.930765
+Pd: 0.973545, Fa: 0.00000446, fscore: 0.964092
+Best mIoU: 0.930960 @ Epoch=202 | Best fscore: 0.964092 @ Epoch=206
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:39:53 Epoch---207, total_loss---0.011855,
+pixAcc 0.954512, mIoU: 0.931484
+Pd: 0.973545, Fa: 0.00000427, fscore: 0.964530
+Best mIoU: 0.931484 @ Epoch=207 | Best fscore: 0.964530 @ Epoch=207
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:40:06 Epoch---208, total_loss---0.010717,
+pixAcc 0.955995, mIoU: 0.930910
+Pd: 0.973545, Fa: 0.00000545, fscore: 0.964150
+Best mIoU: 0.931484 @ Epoch=207 | Best fscore: 0.964530 @ Epoch=207
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:40:20 Epoch---209, total_loss---0.012433,
+pixAcc 0.956030, mIoU: 0.931136
+Pd: 0.973545, Fa: 0.00000501, fscore: 0.964289
+Best mIoU: 0.931484 @ Epoch=207 | Best fscore: 0.964530 @ Epoch=207
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:40:33 Epoch---210, total_loss---0.011277,
+pixAcc 0.953699, mIoU: 0.931108
+Pd: 0.974603, Fa: 0.00000434, fscore: 0.964240
+Best mIoU: 0.931484 @ Epoch=207 | Best fscore: 0.964530 @ Epoch=207
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:40:46 Epoch---211, total_loss---0.011249,
+pixAcc 0.955289, mIoU: 0.931632
+Pd: 0.973545, Fa: 0.00000522, fscore: 0.964486
+Best mIoU: 0.931632 @ Epoch=211 | Best fscore: 0.964530 @ Epoch=207
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:40:57 Epoch---212, total_loss---0.011290,
+pixAcc 0.956631, mIoU: 0.932106
+Pd: 0.973545, Fa: 0.00000508, fscore: 0.964757
+Best mIoU: 0.932106 @ Epoch=212 | Best fscore: 0.964757 @ Epoch=212
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:41:09 Epoch---213, total_loss---0.012179,
+pixAcc 0.953947, mIoU: 0.931510
+Pd: 0.974603, Fa: 0.00000460, fscore: 0.964473
+Best mIoU: 0.932106 @ Epoch=212 | Best fscore: 0.964757 @ Epoch=212
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:41:22 Epoch---214, total_loss---0.011861,
+pixAcc 0.951757, mIoU: 0.930046
+Pd: 0.970370, Fa: 0.00000409, fscore: 0.963671
+Best mIoU: 0.932106 @ Epoch=212 | Best fscore: 0.964757 @ Epoch=212
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:41:35 Epoch---215, total_loss---0.011951,
+pixAcc 0.953947, mIoU: 0.932346
+Pd: 0.972487, Fa: 0.00000453, fscore: 0.964903
+Best mIoU: 0.932346 @ Epoch=215 | Best fscore: 0.964903 @ Epoch=215
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:41:47 Epoch---216, total_loss---0.011301,
+pixAcc 0.953064, mIoU: 0.932062
+Pd: 0.971429, Fa: 0.00000402, fscore: 0.964787
+Best mIoU: 0.932346 @ Epoch=215 | Best fscore: 0.964903 @ Epoch=215
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:41:59 Epoch---217, total_loss---0.011023,
+pixAcc 0.953346, mIoU: 0.931277
+Pd: 0.971429, Fa: 0.00000391, fscore: 0.964314
+Best mIoU: 0.932346 @ Epoch=215 | Best fscore: 0.964903 @ Epoch=215
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:42:12 Epoch---218, total_loss---0.011479,
+pixAcc 0.951510, mIoU: 0.931025
+Pd: 0.970370, Fa: 0.00000363, fscore: 0.964214
+Best mIoU: 0.932346 @ Epoch=215 | Best fscore: 0.964903 @ Epoch=215
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:42:25 Epoch---219, total_loss---0.011552,
+pixAcc 0.955854, mIoU: 0.932344
+Pd: 0.972487, Fa: 0.00000432, fscore: 0.964919
+Best mIoU: 0.932346 @ Epoch=215 | Best fscore: 0.964919 @ Epoch=219
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:42:38 Epoch---220, total_loss---0.011261,
+pixAcc 0.950627, mIoU: 0.930998
+Pd: 0.970370, Fa: 0.00000425, fscore: 0.964199
+Best mIoU: 0.932346 @ Epoch=215 | Best fscore: 0.964919 @ Epoch=219
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:42:51 Epoch---221, total_loss---0.011158,
+pixAcc 0.952146, mIoU: 0.930522
+Pd: 0.969312, Fa: 0.00000414, fscore: 0.963924
+Best mIoU: 0.932346 @ Epoch=215 | Best fscore: 0.964919 @ Epoch=219
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:43:04 Epoch---222, total_loss---0.011559,
+pixAcc 0.953064, mIoU: 0.931387
+Pd: 0.973545, Fa: 0.00000386, fscore: 0.964444
+Best mIoU: 0.932346 @ Epoch=215 | Best fscore: 0.964919 @ Epoch=219
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:43:16 Epoch---223, total_loss---0.013110,
+pixAcc 0.953205, mIoU: 0.931943
+Pd: 0.968254, Fa: 0.00000377, fscore: 0.964705
+Best mIoU: 0.932346 @ Epoch=215 | Best fscore: 0.964919 @ Epoch=219
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:43:29 Epoch---224, total_loss---0.010583,
+pixAcc 0.956101, mIoU: 0.933228
+Pd: 0.971429, Fa: 0.00000434, fscore: 0.965409
+Best mIoU: 0.933228 @ Epoch=224 | Best fscore: 0.965409 @ Epoch=224
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:43:42 Epoch---225, total_loss---0.011330,
+pixAcc 0.953346, mIoU: 0.930892
+Pd: 0.970370, Fa: 0.00000370, fscore: 0.964073
+Best mIoU: 0.933228 @ Epoch=224 | Best fscore: 0.965409 @ Epoch=224
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:43:55 Epoch---226, total_loss---0.011820,
+pixAcc 0.952711, mIoU: 0.931074
+Pd: 0.972487, Fa: 0.00000446, fscore: 0.964239
+Best mIoU: 0.933228 @ Epoch=224 | Best fscore: 0.965409 @ Epoch=224
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:44:08 Epoch---227, total_loss---0.010890,
+pixAcc 0.954053, mIoU: 0.932611
+Pd: 0.970370, Fa: 0.00000524, fscore: 0.965044
+Best mIoU: 0.933228 @ Epoch=224 | Best fscore: 0.965409 @ Epoch=224
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:44:20 Epoch---228, total_loss---0.011218,
+pixAcc 0.954194, mIoU: 0.932362
+Pd: 0.970370, Fa: 0.00000485, fscore: 0.964929
+Best mIoU: 0.933228 @ Epoch=224 | Best fscore: 0.965409 @ Epoch=224
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:44:33 Epoch---229, total_loss---0.010563,
+pixAcc 0.953805, mIoU: 0.931726
+Pd: 0.971429, Fa: 0.00000388, fscore: 0.964605
+Best mIoU: 0.933228 @ Epoch=224 | Best fscore: 0.965409 @ Epoch=224
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:44:45 Epoch---230, total_loss---0.010745,
+pixAcc 0.953311, mIoU: 0.931435
+Pd: 0.971429, Fa: 0.00000375, fscore: 0.964469
+Best mIoU: 0.933228 @ Epoch=224 | Best fscore: 0.965409 @ Epoch=224
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:44:58 Epoch---231, total_loss---0.011185,
+pixAcc 0.949921, mIoU: 0.928988
+Pd: 0.967196, Fa: 0.00000414, fscore: 0.963105
+Best mIoU: 0.933228 @ Epoch=224 | Best fscore: 0.965409 @ Epoch=224
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:45:10 Epoch---232, total_loss---0.010389,
+pixAcc 0.956242, mIoU: 0.931663
+Pd: 0.975661, Fa: 0.00000512, fscore: 0.964554
+Best mIoU: 0.933228 @ Epoch=224 | Best fscore: 0.965409 @ Epoch=224
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:45:23 Epoch---233, total_loss---0.011197,
+pixAcc 0.952287, mIoU: 0.931689
+Pd: 0.972487, Fa: 0.00000515, fscore: 0.964567
+Best mIoU: 0.933228 @ Epoch=224 | Best fscore: 0.965409 @ Epoch=224
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:45:35 Epoch---234, total_loss---0.010688,
+pixAcc 0.954582, mIoU: 0.932710
+Pd: 0.973545, Fa: 0.00000586, fscore: 0.965080
+Best mIoU: 0.933228 @ Epoch=224 | Best fscore: 0.965409 @ Epoch=224
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:45:48 Epoch---235, total_loss---0.012329,
+pixAcc 0.957019, mIoU: 0.931747
+Pd: 0.974603, Fa: 0.00000570, fscore: 0.964548
+Best mIoU: 0.933228 @ Epoch=224 | Best fscore: 0.965409 @ Epoch=224
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:46:00 Epoch---236, total_loss---0.010996,
+pixAcc 0.956419, mIoU: 0.931996
+Pd: 0.973545, Fa: 0.00000666, fscore: 0.964732
+Best mIoU: 0.933228 @ Epoch=224 | Best fscore: 0.965409 @ Epoch=224
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:46:13 Epoch---237, total_loss---0.010147,
+pixAcc 0.954653, mIoU: 0.931686
+Pd: 0.973545, Fa: 0.00000565, fscore: 0.964549
+Best mIoU: 0.933228 @ Epoch=224 | Best fscore: 0.965409 @ Epoch=224
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:46:25 Epoch---238, total_loss---0.011478,
+pixAcc 0.954830, mIoU: 0.930607
+Pd: 0.972487, Fa: 0.00000630, fscore: 0.963988
+Best mIoU: 0.933228 @ Epoch=224 | Best fscore: 0.965409 @ Epoch=224
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:46:38 Epoch---239, total_loss---0.010668,
+pixAcc 0.955783, mIoU: 0.932307
+Pd: 0.973545, Fa: 0.00000563, fscore: 0.964864
+Best mIoU: 0.933228 @ Epoch=224 | Best fscore: 0.965409 @ Epoch=224
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:46:50 Epoch---240, total_loss---0.011487,
+pixAcc 0.957302, mIoU: 0.932086
+Pd: 0.975661, Fa: 0.00000526, fscore: 0.964798
+Best mIoU: 0.933228 @ Epoch=224 | Best fscore: 0.965409 @ Epoch=224
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:47:03 Epoch---241, total_loss---0.011372,
+pixAcc 0.955783, mIoU: 0.933078
+Pd: 0.976720, Fa: 0.00000476, fscore: 0.965312
+Best mIoU: 0.933228 @ Epoch=224 | Best fscore: 0.965409 @ Epoch=224
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:47:15 Epoch---242, total_loss---0.010726,
+pixAcc 0.955465, mIoU: 0.932446
+Pd: 0.973545, Fa: 0.00000597, fscore: 0.964956
+Best mIoU: 0.933228 @ Epoch=224 | Best fscore: 0.965409 @ Epoch=224
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:47:27 Epoch---243, total_loss---0.010518,
+pixAcc 0.956454, mIoU: 0.933379
+Pd: 0.977778, Fa: 0.00000492, fscore: 0.965456
+Best mIoU: 0.933379 @ Epoch=243 | Best fscore: 0.965456 @ Epoch=243
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:47:40 Epoch---244, total_loss---0.010662,
+pixAcc 0.957761, mIoU: 0.932117
+Pd: 0.976720, Fa: 0.00000630, fscore: 0.964797
+Best mIoU: 0.933379 @ Epoch=243 | Best fscore: 0.965456 @ Epoch=243
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:47:52 Epoch---245, total_loss---0.011940,
+pixAcc 0.956348, mIoU: 0.931574
+Pd: 0.975661, Fa: 0.00000643, fscore: 0.964472
+Best mIoU: 0.933379 @ Epoch=243 | Best fscore: 0.965456 @ Epoch=243
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:48:05 Epoch---246, total_loss---0.010884,
+pixAcc 0.956560, mIoU: 0.932647
+Pd: 0.975661, Fa: 0.00000499, fscore: 0.964978
+Best mIoU: 0.933379 @ Epoch=243 | Best fscore: 0.965456 @ Epoch=243
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:48:18 Epoch---247, total_loss---0.011435,
+pixAcc 0.954335, mIoU: 0.932822
+Pd: 0.974603, Fa: 0.00000464, fscore: 0.965140
+Best mIoU: 0.933379 @ Epoch=243 | Best fscore: 0.965456 @ Epoch=243
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:48:29 Epoch---248, total_loss---0.011577,
+pixAcc 0.953664, mIoU: 0.934037
+Pd: 0.975661, Fa: 0.00000540, fscore: 0.965721
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:48:42 Epoch---249, total_loss---0.010887,
+pixAcc 0.956101, mIoU: 0.932745
+Pd: 0.974603, Fa: 0.00000531, fscore: 0.965013
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:48:55 Epoch---250, total_loss---0.010490,
+pixAcc 0.954053, mIoU: 0.932804
+Pd: 0.972487, Fa: 0.00000517, fscore: 0.965079
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:49:08 Epoch---251, total_loss---0.010653,
+pixAcc 0.952322, mIoU: 0.932851
+Pd: 0.972487, Fa: 0.00000478, fscore: 0.965104
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:49:21 Epoch---252, total_loss---0.011406,
+pixAcc 0.954830, mIoU: 0.932276
+Pd: 0.971429, Fa: 0.00000501, fscore: 0.964882
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:49:33 Epoch---253, total_loss---0.011076,
+pixAcc 0.953240, mIoU: 0.932944
+Pd: 0.972487, Fa: 0.00000483, fscore: 0.965155
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:49:46 Epoch---254, total_loss---0.010482,
+pixAcc 0.953699, mIoU: 0.932813
+Pd: 0.971429, Fa: 0.00000508, fscore: 0.965066
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:49:59 Epoch---255, total_loss---0.011395,
+pixAcc 0.954900, mIoU: 0.931221
+Pd: 0.970370, Fa: 0.00000487, fscore: 0.964267
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:50:11 Epoch---256, total_loss---0.010947,
+pixAcc 0.954194, mIoU: 0.932684
+Pd: 0.970370, Fa: 0.00000524, fscore: 0.965118
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:50:23 Epoch---257, total_loss---0.012085,
+pixAcc 0.954194, mIoU: 0.931141
+Pd: 0.971429, Fa: 0.00000531, fscore: 0.964258
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:50:36 Epoch---258, total_loss---0.010244,
+pixAcc 0.954017, mIoU: 0.933511
+Pd: 0.972487, Fa: 0.00000519, fscore: 0.965457
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:50:48 Epoch---259, total_loss---0.010639,
+pixAcc 0.953488, mIoU: 0.932412
+Pd: 0.970370, Fa: 0.00000524, fscore: 0.964904
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:51:00 Epoch---260, total_loss---0.009992,
+pixAcc 0.953382, mIoU: 0.932180
+Pd: 0.969312, Fa: 0.00000499, fscore: 0.964745
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:51:12 Epoch---261, total_loss---0.011469,
+pixAcc 0.955041, mIoU: 0.931647
+Pd: 0.971429, Fa: 0.00000584, fscore: 0.964547
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:51:25 Epoch---262, total_loss---0.009762,
+pixAcc 0.955924, mIoU: 0.932188
+Pd: 0.972487, Fa: 0.00000597, fscore: 0.964819
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:51:37 Epoch---263, total_loss---0.010746,
+pixAcc 0.954194, mIoU: 0.931655
+Pd: 0.970370, Fa: 0.00000506, fscore: 0.964498
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:51:50 Epoch---264, total_loss---0.010715,
+pixAcc 0.954441, mIoU: 0.930837
+Pd: 0.970370, Fa: 0.00000563, fscore: 0.964060
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:52:03 Epoch---265, total_loss---0.010609,
+pixAcc 0.950733, mIoU: 0.932133
+Pd: 0.968254, Fa: 0.00000517, fscore: 0.964788
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:52:16 Epoch---266, total_loss---0.011324,
+pixAcc 0.953805, mIoU: 0.931854
+Pd: 0.970370, Fa: 0.00000563, fscore: 0.964624
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:52:27 Epoch---267, total_loss---0.010351,
+pixAcc 0.952393, mIoU: 0.931181
+Pd: 0.969312, Fa: 0.00000478, fscore: 0.964261
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:52:40 Epoch---268, total_loss---0.010275,
+pixAcc 0.953876, mIoU: 0.931891
+Pd: 0.970370, Fa: 0.00000563, fscore: 0.964659
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:52:53 Epoch---269, total_loss---0.010603,
+pixAcc 0.955571, mIoU: 0.932261
+Pd: 0.971429, Fa: 0.00000563, fscore: 0.964874
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:53:06 Epoch---270, total_loss---0.010017,
+pixAcc 0.952146, mIoU: 0.931647
+Pd: 0.969312, Fa: 0.00000483, fscore: 0.964511
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:53:19 Epoch---271, total_loss---0.010757,
+pixAcc 0.952004, mIoU: 0.930416
+Pd: 0.969312, Fa: 0.00000529, fscore: 0.963833
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:53:31 Epoch---272, total_loss---0.011078,
+pixAcc 0.950662, mIoU: 0.930871
+Pd: 0.970370, Fa: 0.00000473, fscore: 0.964167
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:53:44 Epoch---273, total_loss---0.011282,
+pixAcc 0.950309, mIoU: 0.930557
+Pd: 0.969312, Fa: 0.00000439, fscore: 0.963945
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:53:56 Epoch---274, total_loss---0.009794,
+pixAcc 0.952322, mIoU: 0.931788
+Pd: 0.970370, Fa: 0.00000529, fscore: 0.964517
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:54:09 Epoch---275, total_loss---0.010145,
+pixAcc 0.951192, mIoU: 0.931648
+Pd: 0.969312, Fa: 0.00000503, fscore: 0.964531
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:54:22 Epoch---276, total_loss---0.010339,
+pixAcc 0.952146, mIoU: 0.931422
+Pd: 0.970370, Fa: 0.00000404, fscore: 0.964480
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:54:34 Epoch---277, total_loss---0.010438,
+pixAcc 0.951722, mIoU: 0.932747
+Pd: 0.970370, Fa: 0.00000414, fscore: 0.965101
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:54:47 Epoch---278, total_loss---0.010670,
+pixAcc 0.955147, mIoU: 0.932136
+Pd: 0.971429, Fa: 0.00000506, fscore: 0.964756
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:55:00 Epoch---279, total_loss---0.010774,
+pixAcc 0.954370, mIoU: 0.931731
+Pd: 0.969312, Fa: 0.00000625, fscore: 0.964590
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:55:13 Epoch---280, total_loss---0.010309,
+pixAcc 0.952746, mIoU: 0.932073
+Pd: 0.968254, Fa: 0.00000496, fscore: 0.964722
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:55:25 Epoch---281, total_loss---0.010917,
+pixAcc 0.951227, mIoU: 0.932941
+Pd: 0.970370, Fa: 0.00000457, fscore: 0.965239
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:55:38 Epoch---282, total_loss---0.011403,
+pixAcc 0.953735, mIoU: 0.931625
+Pd: 0.970370, Fa: 0.00000591, fscore: 0.964516
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:55:51 Epoch---283, total_loss---0.011024,
+pixAcc 0.950662, mIoU: 0.932064
+Pd: 0.970370, Fa: 0.00000462, fscore: 0.964751
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:56:03 Epoch---284, total_loss---0.011227,
+pixAcc 0.953099, mIoU: 0.931421
+Pd: 0.969312, Fa: 0.00000501, fscore: 0.964424
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:56:16 Epoch---285, total_loss---0.011034,
+pixAcc 0.953770, mIoU: 0.931434
+Pd: 0.971429, Fa: 0.00000545, fscore: 0.964431
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:56:28 Epoch---286, total_loss---0.010253,
+pixAcc 0.953735, mIoU: 0.931657
+Pd: 0.971429, Fa: 0.00000524, fscore: 0.964550
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:56:41 Epoch---287, total_loss---0.009748,
+pixAcc 0.952605, mIoU: 0.931517
+Pd: 0.969312, Fa: 0.00000512, fscore: 0.964477
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:56:53 Epoch---288, total_loss---0.011182,
+pixAcc 0.953205, mIoU: 0.930658
+Pd: 0.970370, Fa: 0.00000620, fscore: 0.963997
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:57:06 Epoch---289, total_loss---0.010467,
+pixAcc 0.954794, mIoU: 0.932209
+Pd: 0.972487, Fa: 0.00000506, fscore: 0.964865
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:57:18 Epoch---290, total_loss---0.011039,
+pixAcc 0.954194, mIoU: 0.931141
+Pd: 0.971429, Fa: 0.00000593, fscore: 0.964207
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:57:29 Epoch---291, total_loss---0.010695,
+pixAcc 0.951580, mIoU: 0.930322
+Pd: 0.970370, Fa: 0.00000494, fscore: 0.963767
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:57:42 Epoch---292, total_loss---0.010666,
+pixAcc 0.949850, mIoU: 0.931816
+Pd: 0.968254, Fa: 0.00000476, fscore: 0.964654
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:57:55 Epoch---293, total_loss---0.009593,
+pixAcc 0.951545, mIoU: 0.930834
+Pd: 0.970370, Fa: 0.00000508, fscore: 0.964024
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:58:07 Epoch---294, total_loss---0.011060,
+pixAcc 0.956666, mIoU: 0.927703
+Pd: 0.978836, Fa: 0.00001064, fscore: 0.962427
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:58:20 Epoch---295, total_loss---0.010057,
+pixAcc 0.956843, mIoU: 0.929785
+Pd: 0.978836, Fa: 0.00000961, fscore: 0.963546
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:58:33 Epoch---296, total_loss---0.010893,
+pixAcc 0.955571, mIoU: 0.933097
+Pd: 0.976720, Fa: 0.00000620, fscore: 0.965236
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:58:45 Epoch---297, total_loss---0.010794,
+pixAcc 0.954724, mIoU: 0.933524
+Pd: 0.975661, Fa: 0.00000561, fscore: 0.965447
+Best mIoU: 0.934037 @ Epoch=248 | Best fscore: 0.965721 @ Epoch=248
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:58:58 Epoch---298, total_loss---0.009897,
+pixAcc 0.954017, mIoU: 0.934059
+Pd: 0.974603, Fa: 0.00000503, fscore: 0.965837
+Best mIoU: 0.934059 @ Epoch=298 | Best fscore: 0.965837 @ Epoch=298
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:59:08 Epoch---299, total_loss---0.010630,
+pixAcc 0.952781, mIoU: 0.934562
+Pd: 0.971429, Fa: 0.00000531, fscore: 0.966105
+Best mIoU: 0.934562 @ Epoch=299 | Best fscore: 0.966105 @ Epoch=299
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:59:20 Epoch---300, total_loss---0.010054,
+pixAcc 0.956701, mIoU: 0.933267
+Pd: 0.973545, Fa: 0.00000586, fscore: 0.965378
+Best mIoU: 0.934562 @ Epoch=299 | Best fscore: 0.966105 @ Epoch=299
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:59:33 Epoch---301, total_loss---0.011040,
+pixAcc 0.955889, mIoU: 0.934761
+Pd: 0.973545, Fa: 0.00000501, fscore: 0.966194
+Best mIoU: 0.934761 @ Epoch=301 | Best fscore: 0.966194 @ Epoch=301
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:59:46 Epoch---302, total_loss---0.010555,
+pixAcc 0.955995, mIoU: 0.933446
+Pd: 0.973545, Fa: 0.00000611, fscore: 0.965509
+Best mIoU: 0.934761 @ Epoch=301 | Best fscore: 0.966194 @ Epoch=301
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 12:59:59 Epoch---303, total_loss---0.010437,
+pixAcc 0.956772, mIoU: 0.934398
+Pd: 0.975661, Fa: 0.00000570, fscore: 0.966000
+Best mIoU: 0.934761 @ Epoch=301 | Best fscore: 0.966194 @ Epoch=301
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:00:12 Epoch---304, total_loss---0.010319,
+pixAcc 0.956807, mIoU: 0.934497
+Pd: 0.974603, Fa: 0.00000529, fscore: 0.966036
+Best mIoU: 0.934761 @ Epoch=301 | Best fscore: 0.966194 @ Epoch=301
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:00:24 Epoch---305, total_loss---0.010783,
+pixAcc 0.955218, mIoU: 0.933911
+Pd: 0.972487, Fa: 0.00000542, fscore: 0.965740
+Best mIoU: 0.934761 @ Epoch=301 | Best fscore: 0.966194 @ Epoch=301
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:00:37 Epoch---306, total_loss---0.010663,
+pixAcc 0.955783, mIoU: 0.934980
+Pd: 0.974603, Fa: 0.00000506, fscore: 0.966329
+Best mIoU: 0.934980 @ Epoch=306 | Best fscore: 0.966329 @ Epoch=306
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:00:48 Epoch---307, total_loss---0.011023,
+pixAcc 0.955960, mIoU: 0.934120
+Pd: 0.972487, Fa: 0.00000554, fscore: 0.965869
+Best mIoU: 0.934980 @ Epoch=306 | Best fscore: 0.966329 @ Epoch=306
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:01:00 Epoch---308, total_loss---0.009341,
+pixAcc 0.956207, mIoU: 0.933943
+Pd: 0.974603, Fa: 0.00000512, fscore: 0.965792
+Best mIoU: 0.934980 @ Epoch=306 | Best fscore: 0.966329 @ Epoch=306
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:01:12 Epoch---309, total_loss---0.010660,
+pixAcc 0.956595, mIoU: 0.934322
+Pd: 0.973545, Fa: 0.00000510, fscore: 0.965977
+Best mIoU: 0.934980 @ Epoch=306 | Best fscore: 0.966329 @ Epoch=306
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:01:25 Epoch---310, total_loss---0.009979,
+pixAcc 0.956242, mIoU: 0.933526
+Pd: 0.973545, Fa: 0.00000616, fscore: 0.965552
+Best mIoU: 0.934980 @ Epoch=306 | Best fscore: 0.966329 @ Epoch=306
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:01:37 Epoch---311, total_loss---0.009993,
+pixAcc 0.955465, mIoU: 0.934411
+Pd: 0.973545, Fa: 0.00000519, fscore: 0.966042
+Best mIoU: 0.934980 @ Epoch=306 | Best fscore: 0.966329 @ Epoch=306
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:01:50 Epoch---312, total_loss---0.010396,
+pixAcc 0.955571, mIoU: 0.934967
+Pd: 0.973545, Fa: 0.00000512, fscore: 0.966339
+Best mIoU: 0.934980 @ Epoch=306 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:02:02 Epoch---313, total_loss---0.010933,
+pixAcc 0.956878, mIoU: 0.934083
+Pd: 0.974603, Fa: 0.00000538, fscore: 0.965832
+Best mIoU: 0.934980 @ Epoch=306 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:02:15 Epoch---314, total_loss---0.009972,
+pixAcc 0.955571, mIoU: 0.934224
+Pd: 0.971429, Fa: 0.00000522, fscore: 0.965942
+Best mIoU: 0.934980 @ Epoch=306 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:02:28 Epoch---315, total_loss---0.011849,
+pixAcc 0.954724, mIoU: 0.934137
+Pd: 0.972487, Fa: 0.00000515, fscore: 0.965861
+Best mIoU: 0.934980 @ Epoch=306 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:02:40 Epoch---316, total_loss---0.011015,
+pixAcc 0.955077, mIoU: 0.934257
+Pd: 0.972487, Fa: 0.00000547, fscore: 0.965942
+Best mIoU: 0.934980 @ Epoch=306 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:02:53 Epoch---317, total_loss---0.009998,
+pixAcc 0.954194, mIoU: 0.933393
+Pd: 0.973545, Fa: 0.00000512, fscore: 0.965480
+Best mIoU: 0.934980 @ Epoch=306 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:03:06 Epoch---318, total_loss---0.010390,
+pixAcc 0.954512, mIoU: 0.933736
+Pd: 0.972487, Fa: 0.00000512, fscore: 0.965612
+Best mIoU: 0.934980 @ Epoch=306 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:03:19 Epoch---319, total_loss---0.010282,
+pixAcc 0.955854, mIoU: 0.933244
+Pd: 0.973545, Fa: 0.00000618, fscore: 0.965400
+Best mIoU: 0.934980 @ Epoch=306 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:03:31 Epoch---320, total_loss---0.010187,
+pixAcc 0.955112, mIoU: 0.934776
+Pd: 0.972487, Fa: 0.00000519, fscore: 0.966219
+Best mIoU: 0.934980 @ Epoch=306 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:03:44 Epoch---321, total_loss---0.010123,
+pixAcc 0.955536, mIoU: 0.934383
+Pd: 0.973545, Fa: 0.00000519, fscore: 0.966027
+Best mIoU: 0.934980 @ Epoch=306 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:03:56 Epoch---322, total_loss---0.010670,
+pixAcc 0.956701, mIoU: 0.934297
+Pd: 0.973545, Fa: 0.00000529, fscore: 0.965981
+Best mIoU: 0.934980 @ Epoch=306 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:04:09 Epoch---323, total_loss---0.010555,
+pixAcc 0.955854, mIoU: 0.934178
+Pd: 0.973545, Fa: 0.00000437, fscore: 0.965883
+Best mIoU: 0.934980 @ Epoch=306 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:04:21 Epoch---324, total_loss---0.010546,
+pixAcc 0.956631, mIoU: 0.933552
+Pd: 0.974603, Fa: 0.00000577, fscore: 0.965548
+Best mIoU: 0.934980 @ Epoch=306 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:04:33 Epoch---325, total_loss---0.009805,
+pixAcc 0.954900, mIoU: 0.934020
+Pd: 0.971429, Fa: 0.00000487, fscore: 0.965833
+Best mIoU: 0.934980 @ Epoch=306 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:04:47 Epoch---326, total_loss---0.010083,
+pixAcc 0.956313, mIoU: 0.934207
+Pd: 0.972487, Fa: 0.00000588, fscore: 0.965916
+Best mIoU: 0.934980 @ Epoch=306 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:05:00 Epoch---327, total_loss---0.010285,
+pixAcc 0.955395, mIoU: 0.934536
+Pd: 0.973545, Fa: 0.00000508, fscore: 0.966091
+Best mIoU: 0.934980 @ Epoch=306 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:05:13 Epoch---328, total_loss---0.010328,
+pixAcc 0.954618, mIoU: 0.933776
+Pd: 0.973545, Fa: 0.00000499, fscore: 0.965650
+Best mIoU: 0.934980 @ Epoch=306 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:05:26 Epoch---329, total_loss---0.010919,
+pixAcc 0.955677, mIoU: 0.934392
+Pd: 0.972487, Fa: 0.00000529, fscore: 0.965997
+Best mIoU: 0.934980 @ Epoch=306 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:05:40 Epoch---330, total_loss---0.010011,
+pixAcc 0.956631, mIoU: 0.934131
+Pd: 0.974603, Fa: 0.00000444, fscore: 0.965892
+Best mIoU: 0.934980 @ Epoch=306 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:05:53 Epoch---331, total_loss---0.010399,
+pixAcc 0.955571, mIoU: 0.933805
+Pd: 0.972487, Fa: 0.00000535, fscore: 0.965701
+Best mIoU: 0.934980 @ Epoch=306 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:06:06 Epoch---332, total_loss---0.009660,
+pixAcc 0.954865, mIoU: 0.934405
+Pd: 0.972487, Fa: 0.00000496, fscore: 0.966021
+Best mIoU: 0.934980 @ Epoch=306 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:06:18 Epoch---333, total_loss---0.010326,
+pixAcc 0.956172, mIoU: 0.935037
+Pd: 0.973545, Fa: 0.00000535, fscore: 0.966307
+Best mIoU: 0.935037 @ Epoch=333 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:06:31 Epoch---334, total_loss---0.010301,
+pixAcc 0.955924, mIoU: 0.934311
+Pd: 0.972487, Fa: 0.00000515, fscore: 0.965989
+Best mIoU: 0.935037 @ Epoch=333 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:06:44 Epoch---335, total_loss---0.010041,
+pixAcc 0.954900, mIoU: 0.933794
+Pd: 0.971429, Fa: 0.00000478, fscore: 0.965713
+Best mIoU: 0.935037 @ Epoch=333 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:06:57 Epoch---336, total_loss---0.010761,
+pixAcc 0.957443, mIoU: 0.933186
+Pd: 0.972487, Fa: 0.00000639, fscore: 0.965387
+Best mIoU: 0.935037 @ Epoch=333 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:07:10 Epoch---337, total_loss---0.010500,
+pixAcc 0.955218, mIoU: 0.933395
+Pd: 0.972487, Fa: 0.00000508, fscore: 0.965517
+Best mIoU: 0.935037 @ Epoch=333 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:07:23 Epoch---338, total_loss---0.009286,
+pixAcc 0.955183, mIoU: 0.934651
+Pd: 0.971429, Fa: 0.00000469, fscore: 0.966153
+Best mIoU: 0.935037 @ Epoch=333 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:07:35 Epoch---339, total_loss---0.009285,
+pixAcc 0.956136, mIoU: 0.933745
+Pd: 0.974603, Fa: 0.00000538, fscore: 0.965669
+Best mIoU: 0.935037 @ Epoch=333 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:07:49 Epoch---340, total_loss---0.010505,
+pixAcc 0.955748, mIoU: 0.934236
+Pd: 0.973545, Fa: 0.00000506, fscore: 0.965914
+Best mIoU: 0.935037 @ Epoch=333 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:08:01 Epoch---341, total_loss---0.009927,
+pixAcc 0.956843, mIoU: 0.933791
+Pd: 0.973545, Fa: 0.00000586, fscore: 0.965693
+Best mIoU: 0.935037 @ Epoch=333 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:08:15 Epoch---342, total_loss---0.009938,
+pixAcc 0.955077, mIoU: 0.934063
+Pd: 0.973545, Fa: 0.00000489, fscore: 0.965839
+Best mIoU: 0.935037 @ Epoch=333 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:08:28 Epoch---343, total_loss---0.009822,
+pixAcc 0.955359, mIoU: 0.934049
+Pd: 0.972487, Fa: 0.00000510, fscore: 0.965831
+Best mIoU: 0.935037 @ Epoch=333 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:08:41 Epoch---344, total_loss---0.009710,
+pixAcc 0.955218, mIoU: 0.934524
+Pd: 0.971429, Fa: 0.00000501, fscore: 0.966068
+Best mIoU: 0.935037 @ Epoch=333 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:08:54 Epoch---345, total_loss---0.010086,
+pixAcc 0.954688, mIoU: 0.933974
+Pd: 0.972487, Fa: 0.00000517, fscore: 0.965791
+Best mIoU: 0.935037 @ Epoch=333 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:09:06 Epoch---346, total_loss---0.010880,
+pixAcc 0.954265, mIoU: 0.933656
+Pd: 0.971429, Fa: 0.00000506, fscore: 0.965621
+Best mIoU: 0.935037 @ Epoch=333 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:09:19 Epoch---347, total_loss---0.010406,
+pixAcc 0.955041, mIoU: 0.934222
+Pd: 0.972487, Fa: 0.00000501, fscore: 0.965924
+Best mIoU: 0.935037 @ Epoch=333 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:09:32 Epoch---348, total_loss---0.010357,
+pixAcc 0.955571, mIoU: 0.933934
+Pd: 0.974603, Fa: 0.00000524, fscore: 0.965752
+Best mIoU: 0.935037 @ Epoch=333 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:09:45 Epoch---349, total_loss---0.009188,
+pixAcc 0.955041, mIoU: 0.934481
+Pd: 0.973545, Fa: 0.00000506, fscore: 0.966044
+Best mIoU: 0.935037 @ Epoch=333 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:09:58 Epoch---350, total_loss---0.011079,
+pixAcc 0.955006, mIoU: 0.934640
+Pd: 0.972487, Fa: 0.00000526, fscore: 0.966130
+Best mIoU: 0.935037 @ Epoch=333 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:10:11 Epoch---351, total_loss---0.010671,
+pixAcc 0.952499, mIoU: 0.933186
+Pd: 0.971429, Fa: 0.00000512, fscore: 0.965386
+Best mIoU: 0.935037 @ Epoch=333 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:10:23 Epoch---352, total_loss---0.010514,
+pixAcc 0.954936, mIoU: 0.934926
+Pd: 0.972487, Fa: 0.00000489, fscore: 0.966300
+Best mIoU: 0.935037 @ Epoch=333 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:10:36 Epoch---353, total_loss---0.011366,
+pixAcc 0.955536, mIoU: 0.934480
+Pd: 0.971429, Fa: 0.00000487, fscore: 0.966061
+Best mIoU: 0.935037 @ Epoch=333 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:10:49 Epoch---354, total_loss---0.010440,
+pixAcc 0.956136, mIoU: 0.934486
+Pd: 0.973545, Fa: 0.00000522, fscore: 0.966065
+Best mIoU: 0.935037 @ Epoch=333 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:11:02 Epoch---355, total_loss---0.011028,
+pixAcc 0.955607, mIoU: 0.932906
+Pd: 0.971429, Fa: 0.00000614, fscore: 0.965202
+Best mIoU: 0.935037 @ Epoch=333 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:11:15 Epoch---356, total_loss---0.010818,
+pixAcc 0.955995, mIoU: 0.933929
+Pd: 0.973545, Fa: 0.00000515, fscore: 0.965784
+Best mIoU: 0.935037 @ Epoch=333 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:11:28 Epoch---357, total_loss---0.011148,
+pixAcc 0.956348, mIoU: 0.933855
+Pd: 0.972487, Fa: 0.00000568, fscore: 0.965728
+Best mIoU: 0.935037 @ Epoch=333 | Best fscore: 0.966339 @ Epoch=312
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:11:41 Epoch---358, total_loss---0.010405,
+pixAcc 0.956030, mIoU: 0.935481
+Pd: 0.972487, Fa: 0.00000473, fscore: 0.966596
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:11:54 Epoch---359, total_loss---0.010150,
+pixAcc 0.955395, mIoU: 0.934245
+Pd: 0.973545, Fa: 0.00000480, fscore: 0.965972
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:12:07 Epoch---360, total_loss---0.010945,
+pixAcc 0.956807, mIoU: 0.934271
+Pd: 0.973545, Fa: 0.00000604, fscore: 0.965967
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:12:19 Epoch---361, total_loss---0.010542,
+pixAcc 0.955112, mIoU: 0.934195
+Pd: 0.972487, Fa: 0.00000473, fscore: 0.965892
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:12:31 Epoch---362, total_loss---0.009900,
+pixAcc 0.955924, mIoU: 0.933699
+Pd: 0.973545, Fa: 0.00000558, fscore: 0.965662
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:12:45 Epoch---363, total_loss---0.010751,
+pixAcc 0.955818, mIoU: 0.934079
+Pd: 0.971429, Fa: 0.00000499, fscore: 0.965865
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:12:58 Epoch---364, total_loss---0.009942,
+pixAcc 0.954370, mIoU: 0.934405
+Pd: 0.971429, Fa: 0.00000469, fscore: 0.966004
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:13:11 Epoch---365, total_loss---0.011275,
+pixAcc 0.955324, mIoU: 0.934273
+Pd: 0.973545, Fa: 0.00000485, fscore: 0.965951
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:13:24 Epoch---366, total_loss---0.010405,
+pixAcc 0.956490, mIoU: 0.934154
+Pd: 0.973545, Fa: 0.00000554, fscore: 0.965870
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:13:36 Epoch---367, total_loss---0.010689,
+pixAcc 0.955395, mIoU: 0.934665
+Pd: 0.973545, Fa: 0.00000471, fscore: 0.966160
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:13:49 Epoch---368, total_loss---0.009856,
+pixAcc 0.955642, mIoU: 0.934487
+Pd: 0.973545, Fa: 0.00000503, fscore: 0.966082
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:14:02 Epoch---369, total_loss---0.010227,
+pixAcc 0.955712, mIoU: 0.933621
+Pd: 0.973545, Fa: 0.00000517, fscore: 0.965638
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:14:16 Epoch---370, total_loss---0.010340,
+pixAcc 0.955536, mIoU: 0.933416
+Pd: 0.973545, Fa: 0.00000533, fscore: 0.965494
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:14:29 Epoch---371, total_loss---0.010473,
+pixAcc 0.954653, mIoU: 0.934100
+Pd: 0.972487, Fa: 0.00000469, fscore: 0.965877
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:14:42 Epoch---372, total_loss---0.010608,
+pixAcc 0.955995, mIoU: 0.934897
+Pd: 0.972487, Fa: 0.00000496, fscore: 0.966250
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:14:55 Epoch---373, total_loss---0.010689,
+pixAcc 0.954053, mIoU: 0.934223
+Pd: 0.972487, Fa: 0.00000462, fscore: 0.965908
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:15:08 Epoch---374, total_loss---0.009675,
+pixAcc 0.954053, mIoU: 0.932933
+Pd: 0.972487, Fa: 0.00000558, fscore: 0.965044
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:15:20 Epoch---375, total_loss---0.010396,
+pixAcc 0.955253, mIoU: 0.934559
+Pd: 0.972487, Fa: 0.00000489, fscore: 0.966104
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:15:33 Epoch---376, total_loss---0.010175,
+pixAcc 0.954618, mIoU: 0.934260
+Pd: 0.973545, Fa: 0.00000501, fscore: 0.965961
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:15:46 Epoch---377, total_loss---0.009884,
+pixAcc 0.955324, mIoU: 0.933467
+Pd: 0.972487, Fa: 0.00000535, fscore: 0.965520
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:15:59 Epoch---378, total_loss---0.010335,
+pixAcc 0.955289, mIoU: 0.933819
+Pd: 0.972487, Fa: 0.00000510, fscore: 0.965709
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:16:12 Epoch---379, total_loss---0.010212,
+pixAcc 0.953240, mIoU: 0.933525
+Pd: 0.970370, Fa: 0.00000499, fscore: 0.965551
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:16:25 Epoch---380, total_loss---0.009996,
+pixAcc 0.954300, mIoU: 0.934659
+Pd: 0.973545, Fa: 0.00000464, fscore: 0.966157
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:16:37 Epoch---381, total_loss---0.011441,
+pixAcc 0.953911, mIoU: 0.933859
+Pd: 0.972487, Fa: 0.00000473, fscore: 0.965626
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:16:50 Epoch---382, total_loss---0.009978,
+pixAcc 0.956560, mIoU: 0.934030
+Pd: 0.973545, Fa: 0.00000561, fscore: 0.965821
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:17:04 Epoch---383, total_loss---0.010100,
+pixAcc 0.955748, mIoU: 0.934268
+Pd: 0.974603, Fa: 0.00000411, fscore: 0.965948
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:17:17 Epoch---384, total_loss---0.010444,
+pixAcc 0.954053, mIoU: 0.933707
+Pd: 0.972487, Fa: 0.00000480, fscore: 0.965684
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:17:28 Epoch---385, total_loss---0.010692,
+pixAcc 0.954936, mIoU: 0.934280
+Pd: 0.972487, Fa: 0.00000432, fscore: 0.965955
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:17:41 Epoch---386, total_loss---0.010470,
+pixAcc 0.954900, mIoU: 0.933987
+Pd: 0.972487, Fa: 0.00000466, fscore: 0.965764
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:17:54 Epoch---387, total_loss---0.010765,
+pixAcc 0.955253, mIoU: 0.934268
+Pd: 0.972487, Fa: 0.00000485, fscore: 0.965967
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:18:07 Epoch---388, total_loss---0.009890,
+pixAcc 0.954053, mIoU: 0.934708
+Pd: 0.971429, Fa: 0.00000430, fscore: 0.966219
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:18:20 Epoch---389, total_loss---0.010430,
+pixAcc 0.953805, mIoU: 0.934240
+Pd: 0.971429, Fa: 0.00000455, fscore: 0.965951
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:18:33 Epoch---390, total_loss---0.009639,
+pixAcc 0.954724, mIoU: 0.933621
+Pd: 0.972487, Fa: 0.00000496, fscore: 0.965619
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:18:46 Epoch---391, total_loss---0.010430,
+pixAcc 0.954582, mIoU: 0.934354
+Pd: 0.972487, Fa: 0.00000384, fscore: 0.965994
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:18:58 Epoch---392, total_loss---0.010113,
+pixAcc 0.954759, mIoU: 0.934204
+Pd: 0.972487, Fa: 0.00000501, fscore: 0.965931
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:19:10 Epoch---393, total_loss---0.010434,
+pixAcc 0.954582, mIoU: 0.932774
+Pd: 0.972487, Fa: 0.00000549, fscore: 0.965169
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:19:22 Epoch---394, total_loss---0.010895,
+pixAcc 0.952499, mIoU: 0.933089
+Pd: 0.971429, Fa: 0.00000393, fscore: 0.965300
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:19:35 Epoch---395, total_loss---0.010617,
+pixAcc 0.955041, mIoU: 0.933545
+Pd: 0.972487, Fa: 0.00000423, fscore: 0.965527
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:19:48 Epoch---396, total_loss---0.009777,
+pixAcc 0.953064, mIoU: 0.933772
+Pd: 0.971429, Fa: 0.00000487, fscore: 0.965613
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:20:01 Epoch---397, total_loss---0.010762,
+pixAcc 0.953805, mIoU: 0.934272
+Pd: 0.971429, Fa: 0.00000448, fscore: 0.965864
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:20:13 Epoch---398, total_loss---0.010034,
+pixAcc 0.953735, mIoU: 0.933363
+Pd: 0.972487, Fa: 0.00000489, fscore: 0.965361
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:20:27 Epoch---399, total_loss---0.010308,
+pixAcc 0.953664, mIoU: 0.934166
+Pd: 0.972487, Fa: 0.00000432, fscore: 0.965876
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116
+Nov  9 13:20:40 Epoch---400, total_loss---0.011175,
+pixAcc 0.953664, mIoU: 0.933907
+Pd: 0.972487, Fa: 0.00000478, fscore: 0.965721
+Best mIoU: 0.935481 @ Epoch=358 | Best fscore: 0.966596 @ Epoch=358
+Best Pd: 0.978836 @ Epoch=54 | Best Fa: 0.00000255 @ Epoch=116

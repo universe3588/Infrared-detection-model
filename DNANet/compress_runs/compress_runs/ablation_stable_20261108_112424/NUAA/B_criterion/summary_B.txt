@@ -1,0 +1,6 @@
+[NUAA] Group B Sun Nov  8 13:46:37 CST 2026
+full(from A0): [done] best student mIoU=0.7188
+random: [done] best student mIoU=0.7247
+l1: [done] best student mIoU=0.0000
+task: [done] best student mIoU=0.7374
+contrast: [done] best student mIoU=0.7408

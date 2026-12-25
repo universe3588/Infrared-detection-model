@@ -1,0 +1,1 @@
+./compress_runs/kd_ceiling_NUAA-SIRST_20261119_211657/A3_seg_region/NUAA-SIRST_distill_20261119_211723

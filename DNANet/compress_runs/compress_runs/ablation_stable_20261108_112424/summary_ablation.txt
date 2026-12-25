@@ -1,0 +1,26 @@
+DNANet STABLE ablation summary Sun Nov  8 16:10:51 CST 2026
+plan: NUAA=A+B, NUDT=A_only
+
+==== NUAA Group A ====
+[NUAA-SIRST] Group A Sun Nov  8 12:25:15 CST 2026
+teacher=result/NUAA-SIRST_DNANet_14_10_2026_11_07_43_wDS/mIoU__DNANet_NUAA-SIRST_epoch.pth.tar  teacher_fair_ref=0.7171
+A1_no_retrain student_mIoU=0.008149713250830063 teacher_mIoU=0.71712652249565
+A2_seg_only: [done] best student mIoU=0.7454
+A3_seg_region: [done] best student mIoU=0.7551
+A4_full(A0): [done] best student mIoU=0.7188
+
+==== NUAA Group B ====
+[NUAA] Group B Sun Nov  8 13:46:37 CST 2026
+full(from A0): [done] best student mIoU=0.7188
+random: [done] best student mIoU=0.7247
+l1: [done] best student mIoU=0.0000
+task: [done] best student mIoU=0.7374
+contrast: [done] best student mIoU=0.7408
+
+==== NUDT Group A ====
+[NUDT-SIRST] Group A Sun Nov  8 16:10:51 CST 2026
+teacher=result/NUDT-SIRST_DNANet_14_10_2026_13_20_32_wDS/mIoU__DNANet_NUDT-SIRST_epoch.pth.tar  teacher_fair_ref=0.8487
+A1_no_retrain student_mIoU=0.21833117163856464 teacher_mIoU=0.8486746987951808
+A2_seg_only: [done] best student mIoU=0.9149
+A3_seg_region: [done] best student mIoU=0.9180
+A4_full(A0): [done] best student mIoU=0.0000

@@ -1,0 +1,14 @@
+======== UIU KD ceiling summary Thu Nov 19 22:43:45 CST 2026 ========
+teacher=saved_models/uiunet_irstd/NUAA-SIRST_20261030_151749/uiunet_best.pth.tar
+base_pipe=./compress_runs/NUAA-SIRST_bootstrap_20261119_211657/shared_masks
+主表参照：UIU 教师 NUAA=0.7686 / 学生完整配方=0.7741
+总耗时=01:26:48
+
+A3_seg_region: [done] best student IoU=0.7693
+A4_seg_region_kd1: [done] best student IoU=0.7736
+
+判读：
+  Δ = A4(kd=1) - A3(no kd)
+  Δ ≥ +0.005  → 强教师上 KD 有正向增益，Teacher Ceiling 叙事闭环
+  |Δ| < 0.003 → KD 近似中性，正文继续写『可选正则/校准项』
+  Δ ≤ -0.005  → 即使强教师也偏负；保留 KD 但默认权重要下调叙事

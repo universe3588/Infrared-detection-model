@@ -1,0 +1,6 @@
+[NUDT-SIRST] Group A Sun Nov  8 16:10:51 CST 2026
+teacher=result/NUDT-SIRST_DNANet_14_10_2026_13_20_32_wDS/mIoU__DNANet_NUDT-SIRST_epoch.pth.tar  teacher_fair_ref=0.8487
+A1_no_retrain student_mIoU=0.21833117163856464 teacher_mIoU=0.8486746987951808
+A2_seg_only: [done] best student mIoU=0.9149
+A3_seg_region: [done] best student mIoU=0.9180
+A4_full(A0): [done] best student mIoU=0.0000
