@@ -74,6 +74,20 @@ def background_leak_loss(pred, target, dilate=3):
     return prob[bg].mean()
 
 
+def teacher_connect_loss(student_logits, teacher_logits, thr=0.5):
+    """Lift student pixels that the teacher already marks as target.
+
+    Only pixels still below threshold are penalized, so confident student
+    responses are not pushed higher and the mask is less likely to dilate.
+    """
+    student = torch.sigmoid(student_logits)
+    teacher = torch.sigmoid(teacher_logits).detach()
+    low = (teacher > thr) & (student < thr)
+    if low.sum() == 0:
+        return student_logits.sum() * 0.0
+    return (thr - student[low]).mean()
+
+
 def kd_logits_loss(student_logits, teacher_logits, T=1.0):
     """MSE on sigmoid masks (stable for segmentation KD)."""
     s = torch.sigmoid(student_logits / T)

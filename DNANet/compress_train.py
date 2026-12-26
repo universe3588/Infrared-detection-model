@@ -49,6 +49,7 @@ from compress.losses import (
     prediction_loss,
     take_final,
     target_fill_loss,
+    teacher_connect_loss,
 )
 from compress.prune import (
     build_pruned_dnanet,
@@ -131,8 +132,12 @@ def parse_args():
                    help="weight for lifting GT pixels still below 0.5, used to reconnect split targets")
     p.add_argument("--lambda_bg", type=float, default=0.0,
                    help="mean probability penalty outside the dilated GT")
+    p.add_argument("--lambda_tconn", type=float, default=0.0,
+                   help="weight for lifting student pixels the teacher already marks above 0.5")
     p.add_argument("--iou_floor", type=float, default=0.0,
-                   help="if >0, also save student_fa.pth.tar by lowest Fa among epochs with mIoU>=floor")
+                   help="if >0, also save student_fa.pth.tar by lowest Fa among eligible epochs")
+    p.add_argument("--iou_slack", type=float, default=0.0,
+                   help="if >0, student_fa is chosen only among epochs within this mIoU gap of the best")
     p.add_argument("--gpus", type=str, default="0")
     p.add_argument("--seed", type=int, default=42)
     return p.parse_args()
@@ -453,7 +458,9 @@ def run_distill(args, teacher, student, train_loader, test_loader, device, work_
 
     best_iou = 0.0
     best_fa = float("inf")
+    fa_ckpt_iou = -1.0
     iou_floor = float(getattr(args, "iou_floor", 0.0) or 0.0)
+    iou_slack = float(getattr(args, "iou_slack", 0.0) or 0.0)
     log_path = os.path.join(work_dir, "distill_log.txt")
     with open(log_path, "w", encoding="utf-8") as f:
         f.write("epoch,train_loss,test_loss,miou,fa_1e6\n")
@@ -478,6 +485,7 @@ def run_distill(args, teacher, student, train_loader, test_loader, device, work_
     }, os.path.join(work_dir, "student_best.pth.tar"))
     if iou_floor > 0 and init_iou >= iou_floor:
         best_fa = init_fa
+        fa_ckpt_iou = init_iou
         torch.save({
             "epoch": -1,
             "state_dict": student.state_dict(),
@@ -504,14 +512,17 @@ def run_distill(args, teacher, student, train_loader, test_loader, device, work_
             # Fill / background terms act on the final mask only. Applying them to
             # every deep-supervision head over-expands the prediction.
             s_final = take_final(s_out)
+            t_final = take_final(t_out)
             loss_fill = target_fill_loss(s_final, labels)
             loss_bg = background_leak_loss(s_final, labels, dilate=args.dilate)
+            loss_tconn = teacher_connect_loss(s_final, t_final.detach())
             loss = (
                 args.lambda_seg * loss_seg
                 + args.lambda_region * loss_region
                 + args.lambda_kd * loss_kd
                 + args.lambda_fill * loss_fill
                 + args.lambda_bg * loss_bg
+                + args.lambda_tconn * loss_tconn
             )
             loss.backward()
             optimizer.step()
@@ -536,9 +547,23 @@ def run_distill(args, teacher, student, train_loader, test_loader, device, work_
                 "nb_filter": nb_filter,
             }, ckpt)
             print(f"[save] best mIoU={best_iou:.4f} Fa={fa_1e6:.2f}e-6 -> {ckpt}")
+            # A new IoU peak can leave the previous Fa checkpoint outside the slack window.
+            if iou_floor > 0 and fa_ckpt_iou >= 0 and iou_slack > 0 and fa_ckpt_iou < best_iou - iou_slack:
+                best_fa = fa_1e6
+                fa_ckpt_iou = miou
+                torch.save({
+                    "epoch": epoch,
+                    "state_dict": student.state_dict(),
+                    "best_iou": miou,
+                    "fa_1e6": fa_1e6,
+                    "nb_filter": nb_filter,
+                }, os.path.join(work_dir, "student_fa.pth.tar"))
+                print(f"[save] Fa checkpoint reset to new IoU peak, Fa={best_fa:.2f}e-6")
 
-        if iou_floor > 0 and miou >= iou_floor and fa_1e6 < best_fa:
+        iou_gate = best_iou - iou_slack if iou_slack > 0 else iou_floor
+        if iou_floor > 0 and miou >= iou_floor and miou >= iou_gate and fa_1e6 < best_fa:
             best_fa = fa_1e6
+            fa_ckpt_iou = miou
             ckpt = os.path.join(work_dir, "student_fa.pth.tar")
             torch.save({
                 "epoch": epoch,
