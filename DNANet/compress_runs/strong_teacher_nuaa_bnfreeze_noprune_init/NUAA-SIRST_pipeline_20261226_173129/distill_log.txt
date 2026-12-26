@@ -1,0 +1,1 @@
+epoch,train_loss,test_loss,miou,fa_1e6
