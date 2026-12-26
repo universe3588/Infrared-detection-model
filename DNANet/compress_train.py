@@ -606,6 +606,18 @@ def main():
         _, keep_path, keep_idx = run_score(
             args, teacher, nb_filter, train_loader, device, work_dir,
         )
+        t_loss_after, t_iou_after, t_pix_after = evaluate(
+            teacher, test_loader, device, args.deep_supervision
+        )
+        t_fa_after = evaluate_fa(teacher, test_loader, device, args.deep_supervision)
+        print(
+            f"[teacher eval after score] loss={t_loss_after:.4f} "
+            f"mIoU={t_iou_after:.4f} pixAcc={t_pix_after:.4f} Fa={t_fa_after:.2f}e-6"
+        )
+        if abs(t_iou_after - t_iou) > 1e-4:
+            raise RuntimeError(
+                f"teacher mIoU changed after scoring: before={t_iou:.6f} after={t_iou_after:.6f}"
+            )
     elif args.keep_path:
         keep_idx, _ = load_keep_masks(args.keep_path)
 

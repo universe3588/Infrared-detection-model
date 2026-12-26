@@ -11,6 +11,57 @@ from compress.adapters.dnanet_adapter import DNANetAdapter
 from compress.losses import RegionSoftIoULoss, take_final
 
 
+def snapshot_bn_stats(model: nn.Module) -> Dict[str, Dict[str, torch.Tensor]]:
+    stats = {}
+    for name, module in model.named_modules():
+        if isinstance(module, nn.modules.batchnorm._BatchNorm):
+            stats[name] = {
+                "running_mean": None if module.running_mean is None else module.running_mean.detach().clone(),
+                "running_var": None if module.running_var is None else module.running_var.detach().clone(),
+                "num_batches_tracked": (
+                    None if module.num_batches_tracked is None
+                    else module.num_batches_tracked.detach().clone()
+                ),
+            }
+    return stats
+
+
+def restore_bn_stats(model: nn.Module, stats: Dict[str, Dict[str, torch.Tensor]]) -> None:
+    for name, module in model.named_modules():
+        if name not in stats:
+            continue
+        saved = stats[name]
+        if saved["running_mean"] is not None:
+            module.running_mean.copy_(saved["running_mean"])
+        if saved["running_var"] is not None:
+            module.running_var.copy_(saved["running_var"])
+        if saved["num_batches_tracked"] is not None:
+            module.num_batches_tracked.copy_(saved["num_batches_tracked"])
+
+
+def bn_stats_max_diff(model: nn.Module, stats: Dict[str, Dict[str, torch.Tensor]]) -> float:
+    max_diff = 0.0
+    for name, module in model.named_modules():
+        if name not in stats:
+            continue
+        saved = stats[name]
+        for key in ("running_mean", "running_var", "num_batches_tracked"):
+            current = getattr(module, key)
+            before = saved[key]
+            if current is None or before is None:
+                continue
+            max_diff = max(max_diff, float((current.detach() - before).abs().max().item()))
+    return max_diff
+
+
+def freeze_bn_for_scoring(model: nn.Module) -> None:
+    """Keep BatchNorm on running statistics while still allowing weight gradients."""
+    model.eval()
+    for module in model.modules():
+        if isinstance(module, nn.modules.batchnorm._BatchNorm):
+            module.eval()
+
+
 class ImportanceEstimator:
     """
     P1: I = alpha * I_task + (1-alpha) * I_contrast
@@ -48,7 +99,9 @@ class ImportanceEstimator:
         return (tgt - bga).mean(dim=0)
 
     def estimate(self, model: nn.Module, dataloader, device="cuda") -> Dict[str, torch.Tensor]:
-        model.train()  # enable grad on weights
+        # eval() keeps BN running stats fixed. Gradients still flow when requires_grad=True.
+        bn_before = snapshot_bn_stats(model)
+        freeze_bn_for_scoring(model)
         num_stages = self.adapter.num_stages
         widths = self.adapter.nb_filter
         task_scores = [torch.zeros(widths[s], device=device) for s in range(num_stages)]
@@ -108,6 +161,16 @@ class ImportanceEstimator:
 
         for h in handles:
             h.remove()
+
+        bn_diff = bn_stats_max_diff(model, bn_before)
+        print(f"[score] bn_stats_max_diff={bn_diff:.6g}")
+        if bn_diff > 0:
+            restore_bn_stats(model, bn_before)
+            raise RuntimeError(
+                f"BN running stats changed during scoring (max diff {bn_diff}). "
+                "Scoring must keep the teacher in eval mode."
+            )
+        freeze_bn_for_scoring(model)
 
         scores = {}
         for stage in range(num_stages):
