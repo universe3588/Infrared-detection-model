@@ -3,6 +3,8 @@
 # 教师固定为公开 DNA-Net 权重。
 # 剪枝率：0.05,0.10,0.20,0.30,0.40
 # 蒸馏：lambda_seg=1，lambda_region=0.5，lambda_kd=0.5
+# 这一档剪完后学生起点已经不低，继续用 lr=0.05 容易把预测打成全背景，mIoU 掉成 0。
+# 因此默认学习率改为 0.005。
 #
 # 判定：官方 214 张上，公开教师 IoU=0.7926。
 # 若学生仍低 3 个百分点以上，即 IoU < 0.7626，则当前 DNA-Net 压缩方案失败，不再扫蒸馏权重。
@@ -23,6 +25,7 @@ EPOCHS="${EPOCHS:-200}"
 BATCH="${BATCH:-8}"
 WORKERS="${WORKERS:-4}"
 GPUS="${GPUS:-0}"
+LR="${LR:-0.005}"
 PRUNE_RATES="${PRUNE_RATES:-0.05,0.10,0.20,0.30,0.40}"
 
 export PYTHONUNBUFFERED=1
@@ -81,7 +84,7 @@ python -u compress_train.py --mode pipeline \
   --lambda_seg 1.0 \
   --lambda_kd 0.5 \
   --lambda_region 0.5 \
-  --lr 0.05 \
+  --lr "$LR" \
   --optimizer Adagrad \
   --gpus "$GPUS" \
   --work_dir "$WORK"
