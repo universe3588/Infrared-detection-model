@@ -46,6 +46,34 @@ class RegionSoftIoULoss(nn.Module):
         return soft_iou_loss(pred, target, weight=weight)
 
 
+def target_fill_loss(pred, target, thr=0.5):
+    """Lift only the GT pixels still below threshold, so split targets reconnect.
+
+    Pixels already above threshold are left alone. A plain BCE on every GT pixel
+    keeps pushing confident target responses higher and dilates the mask.
+    """
+    prob = torch.sigmoid(pred)
+    pos = target > 0.5
+    low = pos & (prob < thr)
+    if low.sum() == 0:
+        return pred.sum() * 0.0
+    return (thr - prob[low]).mean()
+
+
+def background_leak_loss(pred, target, dilate=3):
+    """Penalize probability outside a dilated GT neighborhood."""
+    prob = torch.sigmoid(pred)
+    if dilate > 0:
+        k = 2 * dilate + 1
+        region = (F.avg_pool2d(target, kernel_size=k, stride=1, padding=dilate) > 0).float()
+    else:
+        region = (target > 0.5).float()
+    bg = region < 0.5
+    if bg.sum() == 0:
+        return pred.sum() * 0.0
+    return prob[bg].mean()
+
+
 def kd_logits_loss(student_logits, teacher_logits, T=1.0):
     """MSE on sigmoid masks (stable for segmentation KD)."""
     s = torch.sigmoid(student_logits / T)

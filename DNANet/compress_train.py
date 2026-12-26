@@ -26,6 +26,8 @@ import json
 import os
 from datetime import datetime
 
+import numpy as np
+
 import torch
 import torch.optim as optim
 from torch.optim import lr_scheduler
@@ -42,9 +44,11 @@ from compress.importance import (
 )
 from compress.losses import (
     RegionSoftIoULoss,
+    background_leak_loss,
     kd_logits_loss,
     prediction_loss,
     take_final,
+    target_fill_loss,
 )
 from compress.prune import (
     build_pruned_dnanet,
@@ -123,6 +127,12 @@ def parse_args():
     p.add_argument("--lambda_kd", type=float, default=1.0)
     p.add_argument("--lambda_region", type=float, default=0.5,
                    help="extra region SoftIoU weight on student")
+    p.add_argument("--lambda_fill", type=float, default=0.0,
+                   help="weight for lifting GT pixels still below 0.5, used to reconnect split targets")
+    p.add_argument("--lambda_bg", type=float, default=0.0,
+                   help="mean probability penalty outside the dilated GT")
+    p.add_argument("--iou_floor", type=float, default=0.0,
+                   help="if >0, also save student_fa.pth.tar by lowest Fa among epochs with mIoU>=floor")
     p.add_argument("--gpus", type=str, default="0")
     p.add_argument("--seed", type=int, default=42)
     return p.parse_args()
@@ -229,6 +239,41 @@ def evaluate(model, loader, device, deep_supervision=True):
         metric.update(pred, labels)
     pixacc, miou = metric.get()
     return losses.avg, float(miou), float(pixacc)
+
+
+@torch.no_grad()
+def evaluate_fa(model, loader, device, deep_supervision=True):
+    """Unified Fa: unmatched predicted pixels / all pixels, centroid distance < 3."""
+    from skimage import measure
+
+    model.eval()
+    fa_pixels = 0.0
+    all_pixels = 0
+    use_ds = deep_supervision == "True" or deep_supervision is True
+    for data, labels in loader:
+        data = data.to(device)
+        preds = model(data)
+        pred = take_final(preds)
+        prob = torch.sigmoid(pred).cpu().numpy()
+        gt = labels.numpy()
+        for i in range(prob.shape[0]):
+            pred_bin = (prob[i, 0] > 0.5).astype(np.uint8)
+            gt_bin = (gt[i, 0] > 0.5).astype(np.uint8)
+            all_pixels += pred_bin.size
+            pred_props = measure.regionprops(measure.label(pred_bin, connectivity=2))
+            gt_props = measure.regionprops(measure.label(gt_bin, connectivity=2))
+            remaining = list(pred_props)
+            for g in gt_props:
+                g_c = np.array(g.centroid)
+                hit_i = None
+                for j, p in enumerate(remaining):
+                    if float(np.linalg.norm(np.array(p.centroid) - g_c)) < 3.0:
+                        hit_i = j
+                        break
+                if hit_i is not None:
+                    remaining.pop(hit_i)
+            fa_pixels += sum(float(p.area) for p in remaining)
+    return float(fa_pixels / all_pixels * 1e6) if all_pixels else 0.0
 
 
 def build_student_from_ckpt(ckpt_path, args, device, num_blocks):
@@ -407,9 +452,40 @@ def run_distill(args, teacher, student, train_loader, test_loader, device, work_
     use_ds = args.deep_supervision == "True"
 
     best_iou = 0.0
+    best_fa = float("inf")
+    iou_floor = float(getattr(args, "iou_floor", 0.0) or 0.0)
     log_path = os.path.join(work_dir, "distill_log.txt")
     with open(log_path, "w", encoding="utf-8") as f:
-        f.write("epoch,train_loss,test_loss,miou\n")
+        f.write("epoch,train_loss,test_loss,miou,fa_1e6\n")
+
+    nb_filter = [
+        student.conv0_0[0].conv2.out_channels,
+        student.conv1_0[0].conv2.out_channels,
+        student.conv2_0[0].conv2.out_channels,
+        student.conv3_0[0].conv2.out_channels,
+        student.conv4_0[0].conv2.out_channels,
+    ]
+    init_loss, init_iou, _ = evaluate(student, test_loader, device, args.deep_supervision)
+    init_fa = evaluate_fa(student, test_loader, device, args.deep_supervision)
+    print(f"[eval] init test_loss={init_loss:.4f} mIoU={init_iou:.4f} Fa={init_fa:.2f}e-6")
+    best_iou = init_iou
+    torch.save({
+        "epoch": -1,
+        "state_dict": student.state_dict(),
+        "best_iou": best_iou,
+        "fa_1e6": init_fa,
+        "nb_filter": nb_filter,
+    }, os.path.join(work_dir, "student_best.pth.tar"))
+    if iou_floor > 0 and init_iou >= iou_floor:
+        best_fa = init_fa
+        torch.save({
+            "epoch": -1,
+            "state_dict": student.state_dict(),
+            "best_iou": init_iou,
+            "fa_1e6": init_fa,
+            "nb_filter": nb_filter,
+        }, os.path.join(work_dir, "student_fa.pth.tar"))
+        print(f"[save] init Fa={init_fa:.2f}e-6 mIoU={init_iou:.4f} -> student_fa.pth.tar")
 
     for epoch in range(args.epochs):
         student.train()
@@ -425,10 +501,17 @@ def run_distill(args, teacher, student, train_loader, test_loader, device, work_
             loss_seg = prediction_loss(s_out, labels, seg_crit, deep_supervision=use_ds)
             loss_region = prediction_loss(s_out, labels, region_crit, deep_supervision=use_ds)
             loss_kd = kd_logits_loss(take_final(s_out), take_final(t_out))
+            # Fill / background terms act on the final mask only. Applying them to
+            # every deep-supervision head over-expands the prediction.
+            s_final = take_final(s_out)
+            loss_fill = target_fill_loss(s_final, labels)
+            loss_bg = background_leak_loss(s_final, labels, dilate=args.dilate)
             loss = (
                 args.lambda_seg * loss_seg
                 + args.lambda_region * loss_region
                 + args.lambda_kd * loss_kd
+                + args.lambda_fill * loss_fill
+                + args.lambda_bg * loss_bg
             )
             loss.backward()
             optimizer.step()
@@ -437,9 +520,10 @@ def run_distill(args, teacher, student, train_loader, test_loader, device, work_
 
         scheduler.step()
         test_loss, miou, _pix = evaluate(student, test_loader, device, args.deep_supervision)
-        print(f"[eval] epoch={epoch} test_loss={test_loss:.4f} mIoU={miou:.4f}")
+        fa_1e6 = evaluate_fa(student, test_loader, device, args.deep_supervision)
+        print(f"[eval] epoch={epoch} test_loss={test_loss:.4f} mIoU={miou:.4f} Fa={fa_1e6:.2f}e-6")
         with open(log_path, "a", encoding="utf-8") as f:
-            f.write(f"{epoch},{losses.avg:.6f},{test_loss:.6f},{miou:.6f}\n")
+            f.write(f"{epoch},{losses.avg:.6f},{test_loss:.6f},{miou:.6f},{fa_1e6:.6f}\n")
 
         if miou > best_iou:
             best_iou = miou
@@ -448,15 +532,22 @@ def run_distill(args, teacher, student, train_loader, test_loader, device, work_
                 "epoch": epoch,
                 "state_dict": student.state_dict(),
                 "best_iou": best_iou,
-                "nb_filter": [
-                    student.conv0_0[0].conv2.out_channels,
-                    student.conv1_0[0].conv2.out_channels,
-                    student.conv2_0[0].conv2.out_channels,
-                    student.conv3_0[0].conv2.out_channels,
-                    student.conv4_0[0].conv2.out_channels,
-                ],
+                "fa_1e6": fa_1e6,
+                "nb_filter": nb_filter,
             }, ckpt)
-            print(f"[save] best mIoU={best_iou:.4f} -> {ckpt}")
+            print(f"[save] best mIoU={best_iou:.4f} Fa={fa_1e6:.2f}e-6 -> {ckpt}")
+
+        if iou_floor > 0 and miou >= iou_floor and fa_1e6 < best_fa:
+            best_fa = fa_1e6
+            ckpt = os.path.join(work_dir, "student_fa.pth.tar")
+            torch.save({
+                "epoch": epoch,
+                "state_dict": student.state_dict(),
+                "best_iou": miou,
+                "fa_1e6": fa_1e6,
+                "nb_filter": nb_filter,
+            }, ckpt)
+            print(f"[save] best Fa={best_fa:.2f}e-6 mIoU={miou:.4f} -> {ckpt}")
 
     return best_iou
 

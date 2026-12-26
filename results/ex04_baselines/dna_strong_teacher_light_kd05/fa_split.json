@@ -1,0 +1,1140 @@
+{
+  "teacher": {
+    "fa_pixels_on_target": 2.0,
+    "fa_pixels_off_target": 31.0,
+    "fa_blobs_on_target": 1,
+    "fa_blobs_off_target": 6,
+    "split_targets": 82,
+    "miss_due_to_split": 1,
+    "miss_no_overlap": 2,
+    "miss_other": 1
+  },
+  "student": {
+    "fa_pixels_on_target": 210.0,
+    "fa_pixels_off_target": 109.0,
+    "fa_blobs_on_target": 5,
+    "fa_blobs_off_target": 8,
+    "split_targets": 82,
+    "miss_due_to_split": 3,
+    "miss_no_overlap": 1,
+    "miss_other": 2
+  },
+  "images": [
+    {
+      "stem": "Misc_1",
+      "teacher": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      },
+      "student": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_110",
+      "teacher": {
+        "hits": 1,
+        "targets": 1,
+        "misses": [],
+        "split_targets": 0,
+        "fa": [],
+        "n_pred": 1
+      },
+      "student": {
+        "hits": 1,
+        "targets": 1,
+        "misses": [],
+        "split_targets": 0,
+        "fa": [
+          {
+            "area": 27.0,
+            "overlap_gt": 0,
+            "on_target": false
+          }
+        ],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_121",
+      "teacher": {
+        "hits": 6,
+        "targets": 6,
+        "misses": [],
+        "split_targets": 6,
+        "fa": [],
+        "n_pred": 6
+      },
+      "student": {
+        "hits": 6,
+        "targets": 6,
+        "misses": [],
+        "split_targets": 6,
+        "fa": [],
+        "n_pred": 6
+      }
+    },
+    {
+      "stem": "Misc_123",
+      "teacher": {
+        "hits": 1,
+        "targets": 1,
+        "misses": [],
+        "split_targets": 0,
+        "fa": [
+          {
+            "area": 1.0,
+            "overlap_gt": 0,
+            "on_target": false
+          }
+        ],
+        "n_pred": 2
+      },
+      "student": {
+        "hits": 1,
+        "targets": 1,
+        "misses": [],
+        "split_targets": 0,
+        "fa": [],
+        "n_pred": 1
+      }
+    },
+    {
+      "stem": "Misc_130",
+      "teacher": {
+        "hits": 1,
+        "targets": 1,
+        "misses": [],
+        "split_targets": 1,
+        "fa": [
+          {
+            "area": 1.0,
+            "overlap_gt": 0,
+            "on_target": false
+          },
+          {
+            "area": 2.0,
+            "overlap_gt": 2,
+            "on_target": true
+          }
+        ],
+        "n_pred": 3
+      },
+      "student": {
+        "hits": 1,
+        "targets": 1,
+        "misses": [],
+        "split_targets": 0,
+        "fa": [
+          {
+            "area": 7.0,
+            "overlap_gt": 0,
+            "on_target": false
+          }
+        ],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_137",
+      "teacher": {
+        "hits": 1,
+        "targets": 1,
+        "misses": [],
+        "split_targets": 0,
+        "fa": [],
+        "n_pred": 1
+      },
+      "student": {
+        "hits": 0,
+        "targets": 1,
+        "misses": [
+          {
+            "gt_area": 136.0,
+            "n_overlap_blobs": 2,
+            "overlap_areas": [
+              75.0,
+              15.0
+            ],
+            "overlap_dists": [
+              3.2263533218482143,
+              7.100519096775641
+            ]
+          }
+        ],
+        "split_targets": 1,
+        "fa": [
+          {
+            "area": 75.0,
+            "overlap_gt": 74,
+            "on_target": true
+          },
+          {
+            "area": 15.0,
+            "overlap_gt": 15,
+            "on_target": true
+          }
+        ],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_145",
+      "teacher": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      },
+      "student": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_15",
+      "teacher": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      },
+      "student": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_185",
+      "teacher": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      },
+      "student": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_207",
+      "teacher": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [
+          {
+            "area": 2.0,
+            "overlap_gt": 0,
+            "on_target": false
+          }
+        ],
+        "n_pred": 3
+      },
+      "student": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_208",
+      "teacher": {
+        "hits": 3,
+        "targets": 3,
+        "misses": [],
+        "split_targets": 3,
+        "fa": [],
+        "n_pred": 3
+      },
+      "student": {
+        "hits": 3,
+        "targets": 3,
+        "misses": [],
+        "split_targets": 3,
+        "fa": [],
+        "n_pred": 3
+      }
+    },
+    {
+      "stem": "Misc_222",
+      "teacher": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      },
+      "student": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_240",
+      "teacher": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      },
+      "student": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_249",
+      "teacher": {
+        "hits": 3,
+        "targets": 3,
+        "misses": [],
+        "split_targets": 3,
+        "fa": [],
+        "n_pred": 3
+      },
+      "student": {
+        "hits": 3,
+        "targets": 3,
+        "misses": [],
+        "split_targets": 3,
+        "fa": [],
+        "n_pred": 3
+      }
+    },
+    {
+      "stem": "Misc_275",
+      "teacher": {
+        "hits": 3,
+        "targets": 3,
+        "misses": [],
+        "split_targets": 3,
+        "fa": [],
+        "n_pred": 3
+      },
+      "student": {
+        "hits": 3,
+        "targets": 3,
+        "misses": [],
+        "split_targets": 3,
+        "fa": [],
+        "n_pred": 3
+      }
+    },
+    {
+      "stem": "Misc_276",
+      "teacher": {
+        "hits": 3,
+        "targets": 3,
+        "misses": [],
+        "split_targets": 3,
+        "fa": [],
+        "n_pred": 3
+      },
+      "student": {
+        "hits": 3,
+        "targets": 3,
+        "misses": [],
+        "split_targets": 3,
+        "fa": [],
+        "n_pred": 3
+      }
+    },
+    {
+      "stem": "Misc_277",
+      "teacher": {
+        "hits": 3,
+        "targets": 3,
+        "misses": [],
+        "split_targets": 3,
+        "fa": [],
+        "n_pred": 3
+      },
+      "student": {
+        "hits": 3,
+        "targets": 3,
+        "misses": [],
+        "split_targets": 3,
+        "fa": [],
+        "n_pred": 3
+      }
+    },
+    {
+      "stem": "Misc_28",
+      "teacher": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      },
+      "student": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [
+          {
+            "area": 3.0,
+            "overlap_gt": 0,
+            "on_target": false
+          }
+        ],
+        "n_pred": 3
+      }
+    },
+    {
+      "stem": "Misc_287",
+      "teacher": {
+        "hits": 1,
+        "targets": 1,
+        "misses": [],
+        "split_targets": 0,
+        "fa": [],
+        "n_pred": 1
+      },
+      "student": {
+        "hits": 1,
+        "targets": 1,
+        "misses": [],
+        "split_targets": 0,
+        "fa": [
+          {
+            "area": 6.0,
+            "overlap_gt": 0,
+            "on_target": false
+          }
+        ],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_294",
+      "teacher": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      },
+      "student": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_298",
+      "teacher": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      },
+      "student": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_300",
+      "teacher": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      },
+      "student": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_301",
+      "teacher": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      },
+      "student": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_303",
+      "teacher": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      },
+      "student": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_306",
+      "teacher": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      },
+      "student": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_307",
+      "teacher": {
+        "hits": 1,
+        "targets": 2,
+        "misses": [
+          {
+            "gt_area": 13.0,
+            "n_overlap_blobs": 1,
+            "overlap_areas": [
+              26.0
+            ],
+            "overlap_dists": [
+              1.4620444468267875
+            ]
+          }
+        ],
+        "split_targets": 0,
+        "fa": [],
+        "n_pred": 1
+      },
+      "student": {
+        "hits": 1,
+        "targets": 2,
+        "misses": [
+          {
+            "gt_area": 13.0,
+            "n_overlap_blobs": 1,
+            "overlap_areas": [
+              26.0
+            ],
+            "overlap_dists": [
+              1.4620444468267875
+            ]
+          }
+        ],
+        "split_targets": 0,
+        "fa": [],
+        "n_pred": 1
+      }
+    },
+    {
+      "stem": "Misc_308",
+      "teacher": {
+        "hits": 2,
+        "targets": 3,
+        "misses": [
+          {
+            "gt_area": 15.0,
+            "n_overlap_blobs": 2,
+            "overlap_areas": [
+              14.0,
+              18.0
+            ],
+            "overlap_dists": [
+              142.78764380887372,
+              67.51616175972558
+            ]
+          }
+        ],
+        "split_targets": 3,
+        "fa": [],
+        "n_pred": 2
+      },
+      "student": {
+        "hits": 2,
+        "targets": 3,
+        "misses": [
+          {
+            "gt_area": 15.0,
+            "n_overlap_blobs": 2,
+            "overlap_areas": [
+              12.0,
+              18.0
+            ],
+            "overlap_dists": [
+              142.82725580224525,
+              67.51616175972558
+            ]
+          }
+        ],
+        "split_targets": 3,
+        "fa": [],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_309",
+      "teacher": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      },
+      "student": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_317",
+      "teacher": {
+        "hits": 3,
+        "targets": 3,
+        "misses": [],
+        "split_targets": 3,
+        "fa": [],
+        "n_pred": 3
+      },
+      "student": {
+        "hits": 3,
+        "targets": 3,
+        "misses": [],
+        "split_targets": 3,
+        "fa": [],
+        "n_pred": 3
+      }
+    },
+    {
+      "stem": "Misc_326",
+      "teacher": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [
+          {
+            "area": 8.0,
+            "overlap_gt": 0,
+            "on_target": false
+          }
+        ],
+        "n_pred": 3
+      },
+      "student": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_332",
+      "teacher": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      },
+      "student": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_35",
+      "teacher": {
+        "hits": 0,
+        "targets": 1,
+        "misses": [
+          {
+            "gt_area": 5.0,
+            "n_overlap_blobs": 0,
+            "overlap_areas": [],
+            "overlap_dists": []
+          }
+        ],
+        "split_targets": 0,
+        "fa": [],
+        "n_pred": 0
+      },
+      "student": {
+        "hits": 0,
+        "targets": 1,
+        "misses": [
+          {
+            "gt_area": 5.0,
+            "n_overlap_blobs": 0,
+            "overlap_areas": [],
+            "overlap_dists": []
+          }
+        ],
+        "split_targets": 0,
+        "fa": [],
+        "n_pred": 0
+      }
+    },
+    {
+      "stem": "Misc_356",
+      "teacher": {
+        "hits": 1,
+        "targets": 1,
+        "misses": [],
+        "split_targets": 0,
+        "fa": [],
+        "n_pred": 1
+      },
+      "student": {
+        "hits": 1,
+        "targets": 1,
+        "misses": [],
+        "split_targets": 0,
+        "fa": [
+          {
+            "area": 21.0,
+            "overlap_gt": 0,
+            "on_target": false
+          }
+        ],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_359",
+      "teacher": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      },
+      "student": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_361",
+      "teacher": {
+        "hits": 1,
+        "targets": 1,
+        "misses": [],
+        "split_targets": 0,
+        "fa": [],
+        "n_pred": 1
+      },
+      "student": {
+        "hits": 1,
+        "targets": 1,
+        "misses": [],
+        "split_targets": 0,
+        "fa": [
+          {
+            "area": 27.0,
+            "overlap_gt": 0,
+            "on_target": false
+          }
+        ],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_37",
+      "teacher": {
+        "hits": 0,
+        "targets": 1,
+        "misses": [
+          {
+            "gt_area": 5.0,
+            "n_overlap_blobs": 0,
+            "overlap_areas": [],
+            "overlap_dists": []
+          }
+        ],
+        "split_targets": 0,
+        "fa": [],
+        "n_pred": 0
+      },
+      "student": {
+        "hits": 1,
+        "targets": 1,
+        "misses": [],
+        "split_targets": 0,
+        "fa": [],
+        "n_pred": 1
+      }
+    },
+    {
+      "stem": "Misc_379",
+      "teacher": {
+        "hits": 3,
+        "targets": 3,
+        "misses": [],
+        "split_targets": 3,
+        "fa": [],
+        "n_pred": 3
+      },
+      "student": {
+        "hits": 3,
+        "targets": 3,
+        "misses": [],
+        "split_targets": 3,
+        "fa": [],
+        "n_pred": 3
+      }
+    },
+    {
+      "stem": "Misc_420",
+      "teacher": {
+        "hits": 5,
+        "targets": 5,
+        "misses": [],
+        "split_targets": 5,
+        "fa": [],
+        "n_pred": 5
+      },
+      "student": {
+        "hits": 5,
+        "targets": 5,
+        "misses": [],
+        "split_targets": 5,
+        "fa": [],
+        "n_pred": 5
+      }
+    },
+    {
+      "stem": "Misc_427",
+      "teacher": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      },
+      "student": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_48",
+      "teacher": {
+        "hits": 1,
+        "targets": 1,
+        "misses": [],
+        "split_targets": 0,
+        "fa": [],
+        "n_pred": 1
+      },
+      "student": {
+        "hits": 1,
+        "targets": 1,
+        "misses": [],
+        "split_targets": 1,
+        "fa": [
+          {
+            "area": 2.0,
+            "overlap_gt": 2,
+            "on_target": true
+          }
+        ],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_53",
+      "teacher": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      },
+      "student": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_59",
+      "teacher": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      },
+      "student": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_60",
+      "teacher": {
+        "hits": 1,
+        "targets": 1,
+        "misses": [],
+        "split_targets": 0,
+        "fa": [],
+        "n_pred": 1
+      },
+      "student": {
+        "hits": 0,
+        "targets": 1,
+        "misses": [
+          {
+            "gt_area": 218.0,
+            "n_overlap_blobs": 2,
+            "overlap_areas": [
+              57.0,
+              61.0
+            ],
+            "overlap_dists": [
+              5.2791526338601615,
+              7.125913183911537
+            ]
+          }
+        ],
+        "split_targets": 1,
+        "fa": [
+          {
+            "area": 57.0,
+            "overlap_gt": 53,
+            "on_target": true
+          },
+          {
+            "area": 61.0,
+            "overlap_gt": 60,
+            "on_target": true
+          }
+        ],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_73",
+      "teacher": {
+        "hits": 1,
+        "targets": 1,
+        "misses": [],
+        "split_targets": 0,
+        "fa": [
+          {
+            "area": 7.0,
+            "overlap_gt": 0,
+            "on_target": false
+          }
+        ],
+        "n_pred": 2
+      },
+      "student": {
+        "hits": 1,
+        "targets": 1,
+        "misses": [],
+        "split_targets": 0,
+        "fa": [
+          {
+            "area": 9.0,
+            "overlap_gt": 0,
+            "on_target": false
+          }
+        ],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_75",
+      "teacher": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      },
+      "student": {
+        "hits": 1,
+        "targets": 2,
+        "misses": [
+          {
+            "gt_area": 12.0,
+            "n_overlap_blobs": 1,
+            "overlap_areas": [
+              74.0
+            ],
+            "overlap_dists": [
+              50.03819760811251
+            ]
+          }
+        ],
+        "split_targets": 0,
+        "fa": [],
+        "n_pred": 1
+      }
+    },
+    {
+      "stem": "Misc_85",
+      "teacher": {
+        "hits": 1,
+        "targets": 1,
+        "misses": [],
+        "split_targets": 0,
+        "fa": [
+          {
+            "area": 12.0,
+            "overlap_gt": 0,
+            "on_target": false
+          }
+        ],
+        "n_pred": 2
+      },
+      "student": {
+        "hits": 1,
+        "targets": 1,
+        "misses": [],
+        "split_targets": 0,
+        "fa": [
+          {
+            "area": 9.0,
+            "overlap_gt": 0,
+            "on_target": false
+          }
+        ],
+        "n_pred": 2
+      }
+    },
+    {
+      "stem": "Misc_99",
+      "teacher": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      },
+      "student": {
+        "hits": 2,
+        "targets": 2,
+        "misses": [],
+        "split_targets": 2,
+        "fa": [],
+        "n_pred": 2
+      }
+    }
+  ]
+}
