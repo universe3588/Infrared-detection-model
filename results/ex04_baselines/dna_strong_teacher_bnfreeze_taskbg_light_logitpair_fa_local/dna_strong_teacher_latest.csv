@@ -1,0 +1,5 @@
+model,split,n_images,IoU,nIoU,Pd,Fa_1e6,ckpt
+public_teacher,official_5050_test_214,214,0.7925617184995191,0.760113127127297,0.9847908745247148,2.3529908367406542,D:\Desktop\红外检测模型\DNANet\result\public_nuaa\DNANet_resnet18_nuaa.pth.tar
+strong_student,official_5050_test_214,214,0.7715387019481196,0.7487035872940387,0.9847908745247148,11.265834915303738,DNANet\compress_runs\strong_teacher_nuaa_bnfreeze_taskbg_light_logitpair\NUAA-SIRST_distill_20261226_202045\student_fa.pth.tar
+public_teacher,leakfree_42,42,0.8092485549132948,0.7857027831473538,1.0,0.0,D:\Desktop\红外检测模型\DNANet\result\public_nuaa\DNANet_resnet18_nuaa.pth.tar
+strong_student,leakfree_42,42,0.778393351800554,0.7658888004602405,1.0,20.70835658482143,DNANet\compress_runs\strong_teacher_nuaa_bnfreeze_taskbg_light_logitpair\NUAA-SIRST_distill_20261226_202045\student_fa.pth.tar

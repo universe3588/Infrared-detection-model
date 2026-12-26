@@ -1,0 +1,45 @@
+{
+  "created": "20261226_205304",
+  "rows": [
+    {
+      "model": "public_teacher",
+      "split": "official_5050_test_214",
+      "n_images": 214,
+      "IoU": 0.7925617184995191,
+      "nIoU": 0.760113127127297,
+      "Pd": 0.9847908745247148,
+      "Fa_1e6": 2.3529908367406542,
+      "ckpt": "D:\\Desktop\\\u7ea2\u5916\u68c0\u6d4b\u6a21\u578b\\DNANet\\result\\public_nuaa\\DNANet_resnet18_nuaa.pth.tar"
+    },
+    {
+      "model": "strong_student",
+      "split": "official_5050_test_214",
+      "n_images": 214,
+      "IoU": 0.7715387019481196,
+      "nIoU": 0.7487035872940387,
+      "Pd": 0.9847908745247148,
+      "Fa_1e6": 11.265834915303738,
+      "ckpt": "DNANet\\compress_runs\\strong_teacher_nuaa_bnfreeze_taskbg_light_logitpair\\NUAA-SIRST_distill_20261226_202045\\student_fa.pth.tar"
+    },
+    {
+      "model": "public_teacher",
+      "split": "leakfree_42",
+      "n_images": 42,
+      "IoU": 0.8092485549132948,
+      "nIoU": 0.7857027831473538,
+      "Pd": 1.0,
+      "Fa_1e6": 0.0,
+      "ckpt": "D:\\Desktop\\\u7ea2\u5916\u68c0\u6d4b\u6a21\u578b\\DNANet\\result\\public_nuaa\\DNANet_resnet18_nuaa.pth.tar"
+    },
+    {
+      "model": "strong_student",
+      "split": "leakfree_42",
+      "n_images": 42,
+      "IoU": 0.778393351800554,
+      "nIoU": 0.7658888004602405,
+      "Pd": 1.0,
+      "Fa_1e6": 20.70835658482143,
+      "ckpt": "DNANet\\compress_runs\\strong_teacher_nuaa_bnfreeze_taskbg_light_logitpair\\NUAA-SIRST_distill_20261226_202045\\student_fa.pth.tar"
+    }
+  ]
+}

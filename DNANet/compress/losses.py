@@ -129,6 +129,32 @@ def teacher_logit_pair_loss(student_logits, teacher_logits, thr=0.5):
     return sum(terms) / len(terms)
 
 
+def hard_negative_logit_loss(
+    student_logits,
+    teacher_logits,
+    target,
+    teacher_max=-3.0,
+    student_min=-1.0,
+):
+    """One-sided hard-negative suppression on the final mask.
+
+    Select background pixels that the teacher already suppresses
+    (teacher logit < teacher_max) and that the student still scores high
+    (student logit > student_min). Push those student logits toward 0 with
+    BCE-with-logits. Do not match the teacher's extreme negatives, and do
+    not lift target pixels. Once a pixel falls to student_min, it leaves
+    the mask and the gradient stops.
+    """
+    teacher = teacher_logits.detach()
+    hard = (target < 0.5) & (teacher < teacher_max) & (student_logits > student_min)
+    if hard.sum() == 0:
+        return student_logits.sum() * 0.0
+    return F.binary_cross_entropy_with_logits(
+        student_logits[hard],
+        torch.zeros_like(student_logits[hard]),
+    )
+
+
 def kd_logits_loss(student_logits, teacher_logits, T=1.0):
     """MSE on sigmoid masks (stable for segmentation KD)."""
     s = torch.sigmoid(student_logits / T)

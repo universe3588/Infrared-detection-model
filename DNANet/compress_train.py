@@ -48,6 +48,7 @@ from compress.losses import (
     kd_logits_loss,
     prediction_loss,
     take_final,
+    hard_negative_logit_loss,
     target_fill_loss,
     teacher_connect_loss,
     teacher_logit_pair_loss,
@@ -141,6 +142,12 @@ def parse_args():
                    help="weight for lifting student pixels the teacher already marks above 0.5")
     p.add_argument("--lambda_logit_pair", type=float, default=0.0,
                    help="paired logit lift/suppress against the teacher; keeps gradient on saturated pixels")
+    p.add_argument("--lambda_hn", type=float, default=0.0,
+                   help="one-sided hard-negative logit suppression on teacher-rejected background")
+    p.add_argument("--hn_teacher_max", type=float, default=-3.0,
+                   help="teacher logit must be below this value to count as a hard background pixel")
+    p.add_argument("--hn_student_min", type=float, default=-1.0,
+                   help="student logit must be above this value to receive hard-negative suppression")
     p.add_argument("--iou_floor", type=float, default=0.0,
                    help="if >0, also save student_fa.pth.tar by lowest Fa among eligible epochs")
     p.add_argument("--iou_slack", type=float, default=0.0,
@@ -534,6 +541,16 @@ def run_distill(args, teacher, student, train_loader, test_loader, device, work_
             loss_logit_pair = s_final.sum() * 0.0
             if lambda_logit_pair > 0:
                 loss_logit_pair = teacher_logit_pair_loss(s_final, t_final.detach())
+            lambda_hn = float(getattr(args, "lambda_hn", 0.0) or 0.0)
+            loss_hn = s_final.sum() * 0.0
+            if lambda_hn > 0:
+                loss_hn = hard_negative_logit_loss(
+                    s_final,
+                    t_final.detach(),
+                    labels,
+                    teacher_max=float(getattr(args, "hn_teacher_max", -3.0)),
+                    student_min=float(getattr(args, "hn_student_min", -1.0)),
+                )
             loss = (
                 args.lambda_seg * loss_seg
                 + args.lambda_region * loss_region
@@ -542,6 +559,7 @@ def run_distill(args, teacher, student, train_loader, test_loader, device, work_
                 + args.lambda_bg * loss_bg
                 + args.lambda_tconn * loss_tconn
                 + lambda_logit_pair * loss_logit_pair
+                + lambda_hn * loss_hn
             )
             loss.backward()
             optimizer.step()
