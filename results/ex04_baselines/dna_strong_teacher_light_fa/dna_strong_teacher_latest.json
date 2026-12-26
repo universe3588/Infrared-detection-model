@@ -1,0 +1,45 @@
+{
+  "created": "20261226_140805",
+  "rows": [
+    {
+      "model": "public_teacher",
+      "split": "official_5050_test_214",
+      "n_images": 214,
+      "IoU": 0.7925617184995191,
+      "nIoU": 0.760113127127297,
+      "Pd": 0.9847908745247148,
+      "Fa_1e6": 2.3529908367406542,
+      "ckpt": "/root/autodl-tmp/Infrared-detection-model/DNANet/result/public_nuaa/DNANet_resnet18_nuaa.pth.tar"
+    },
+    {
+      "model": "strong_student",
+      "split": "official_5050_test_214",
+      "n_images": 214,
+      "IoU": 0.763838024484671,
+      "nIoU": 0.7443040575323377,
+      "Pd": 0.9809885931558935,
+      "Fa_1e6": 17.11266063084112,
+      "ckpt": "DNANet/compress_runs/strong_teacher_nuaa_light_fa/NUAA-SIRST_distill_20261226_133513/student_fa.pth.tar"
+    },
+    {
+      "model": "public_teacher",
+      "split": "leakfree_42",
+      "n_images": 42,
+      "IoU": 0.8092485549132948,
+      "nIoU": 0.7857027831473538,
+      "Pd": 1.0,
+      "Fa_1e6": 0.0,
+      "ckpt": "/root/autodl-tmp/Infrared-detection-model/DNANet/result/public_nuaa/DNANet_resnet18_nuaa.pth.tar"
+    },
+    {
+      "model": "strong_student",
+      "split": "leakfree_42",
+      "n_images": 42,
+      "IoU": 0.7759290072102052,
+      "nIoU": 0.7647679188608523,
+      "Pd": 1.0,
+      "Fa_1e6": 23.251488095238095,
+      "ckpt": "DNANet/compress_runs/strong_teacher_nuaa_light_fa/NUAA-SIRST_distill_20261226_133513/student_fa.pth.tar"
+    }
+  ]
+}
