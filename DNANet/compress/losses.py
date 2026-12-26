@@ -96,6 +96,39 @@ def teacher_connect_loss(student_logits, teacher_logits, thr=0.5):
     return (thr - student[low]).mean()
 
 
+def teacher_logit_pair_loss(student_logits, teacher_logits, thr=0.5):
+    """Paired logit constraint that still moves saturated pixels.
+
+    Lift student logits where the teacher marks a target and the student is
+    still on the background side of 0. Suppress student logits where the
+    teacher marks background and the student is still on the target side.
+    The two sides are averaged equally so a large background set cannot
+    drown the sparse split-target pixels. BCE-with-logits keeps a usable
+    gradient after sigmoid has already saturated.
+    """
+    teacher_prob = torch.sigmoid(teacher_logits.detach())
+    lift = (teacher_prob > thr) & (student_logits < 0)
+    suppress = (teacher_prob < thr) & (student_logits > 0)
+    terms = []
+    if lift.any():
+        terms.append(
+            F.binary_cross_entropy_with_logits(
+                student_logits[lift],
+                torch.ones_like(student_logits[lift]),
+            )
+        )
+    if suppress.any():
+        terms.append(
+            F.binary_cross_entropy_with_logits(
+                student_logits[suppress],
+                torch.zeros_like(student_logits[suppress]),
+            )
+        )
+    if not terms:
+        return student_logits.sum() * 0.0
+    return sum(terms) / len(terms)
+
+
 def kd_logits_loss(student_logits, teacher_logits, T=1.0):
     """MSE on sigmoid masks (stable for segmentation KD)."""
     s = torch.sigmoid(student_logits / T)

@@ -1,0 +1,2 @@
+epoch,train_loss,test_loss,miou,fa_1e6
+0,0.495969,0.250905,0.747557,23.244697

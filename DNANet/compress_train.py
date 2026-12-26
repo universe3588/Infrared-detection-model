@@ -50,6 +50,7 @@ from compress.losses import (
     take_final,
     target_fill_loss,
     teacher_connect_loss,
+    teacher_logit_pair_loss,
 )
 from compress.prune import (
     build_pruned_dnanet,
@@ -138,6 +139,8 @@ def parse_args():
                    help="mean probability penalty outside the dilated GT")
     p.add_argument("--lambda_tconn", type=float, default=0.0,
                    help="weight for lifting student pixels the teacher already marks above 0.5")
+    p.add_argument("--lambda_logit_pair", type=float, default=0.0,
+                   help="paired logit lift/suppress against the teacher; keeps gradient on saturated pixels")
     p.add_argument("--iou_floor", type=float, default=0.0,
                    help="if >0, also save student_fa.pth.tar by lowest Fa among eligible epochs")
     p.add_argument("--iou_slack", type=float, default=0.0,
@@ -527,6 +530,10 @@ def run_distill(args, teacher, student, train_loader, test_loader, device, work_
             loss_fill = target_fill_loss(s_final, labels)
             loss_bg = background_leak_loss(s_final, labels, dilate=args.dilate)
             loss_tconn = teacher_connect_loss(s_final, t_final.detach())
+            lambda_logit_pair = float(getattr(args, "lambda_logit_pair", 0.0) or 0.0)
+            loss_logit_pair = s_final.sum() * 0.0
+            if lambda_logit_pair > 0:
+                loss_logit_pair = teacher_logit_pair_loss(s_final, t_final.detach())
             loss = (
                 args.lambda_seg * loss_seg
                 + args.lambda_region * loss_region
@@ -534,6 +541,7 @@ def run_distill(args, teacher, student, train_loader, test_loader, device, work_
                 + args.lambda_fill * loss_fill
                 + args.lambda_bg * loss_bg
                 + args.lambda_tconn * loss_tconn
+                + lambda_logit_pair * loss_logit_pair
             )
             loss.backward()
             optimizer.step()
