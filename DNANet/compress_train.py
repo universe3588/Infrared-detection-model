@@ -111,6 +111,10 @@ def parse_args():
     p.add_argument("--alpha", type=float, default=0.7)
     p.add_argument("--dilate", type=int, default=3)
     p.add_argument(
+        "--score_bg_weight", type=float, default=0.05,
+        help="background weight of the scoring SoftIoU; 1.0 keeps full background gradient",
+    )
+    p.add_argument(
         "--prune_criterion", type=str, default="full",
         choices=["full", "task", "contrast", "random", "l1"],
         help="channel ranking: full=I(alpha), task/contrast, random, l1(|W|)",
@@ -369,7 +373,11 @@ def run_fair_eval(args, teacher, test_loader, device, work_dir, num_blocks):
 def run_score(args, teacher, nb_filter, train_loader, device, work_dir):
     adapter = DNANetAdapter(nb_filter)
     criterion = getattr(args, "prune_criterion", "full")
-    print(f"[score] prune_criterion={criterion} alpha={args.alpha}")
+    score_bg_weight = float(getattr(args, "score_bg_weight", 0.05))
+    print(
+        f"[score] prune_criterion={criterion} alpha={args.alpha} "
+        f"score_bg_weight={score_bg_weight}"
+    )
 
     if criterion == "random":
         scores = random_scores(adapter, seed=args.seed if hasattr(args, "seed") else 42)
@@ -386,6 +394,7 @@ def run_score(args, teacher, nb_filter, train_loader, device, work_dir):
             p.requires_grad_(True)
         estimator = ImportanceEstimator(
             adapter, alpha=alpha, dilate=args.dilate, max_batches=args.score_batches,
+            score_bg_weight=score_bg_weight,
         )
         scores = estimator.estimate(teacher, train_loader, device=device)
         for p in teacher.parameters():
@@ -398,6 +407,7 @@ def run_score(args, teacher, nb_filter, train_loader, device, work_dir):
         "nb_filter": nb_filter,
         "prune_criterion": criterion,
         "alpha": args.alpha,
+        "score_bg_weight": score_bg_weight,
     }, scores_path)
     print(f"[save] scores -> {scores_path}")
 
@@ -410,6 +420,7 @@ def run_score(args, teacher, nb_filter, train_loader, device, work_dir):
         "prune_rates": rates,
         "alpha": args.alpha,
         "prune_criterion": criterion,
+        "score_bg_weight": score_bg_weight,
         "dataset": args.dataset,
     })
     return scores_path, keep_path, keep_idx

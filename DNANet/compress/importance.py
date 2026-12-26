@@ -77,12 +77,16 @@ class ImportanceEstimator:
         alpha: float = 0.7,
         dilate: int = 3,
         max_batches: int = 50,
+        score_bg_weight: float = 0.05,
     ):
         self.adapter = adapter
         self.alpha = alpha
         self.dilate = dilate
         self.max_batches = max_batches
-        self.region_loss = RegionSoftIoULoss(dilate=dilate)
+        self.score_bg_weight = float(score_bg_weight)
+        # Distillation still uses the default background weight 0.05.
+        # Scoring can raise this so clutter-suppression channels keep a task gradient.
+        self.region_loss = RegionSoftIoULoss(dilate=dilate, bg_weight=self.score_bg_weight)
 
     @torch.no_grad()
     def _contrast_score_from_feat(self, feat: torch.Tensor, mask: torch.Tensor) -> torch.Tensor:

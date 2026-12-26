@@ -19,30 +19,38 @@ def soft_iou_loss(pred, target, weight=None, smooth=1.0):
     return 1.0 - (intersection + smooth) / (union + smooth)
 
 
-def make_target_region_weight(mask, dilate=3):
+def make_target_region_weight(mask, dilate=3, bg_weight=0.05):
     """
     Build a spatial weight map that emphasizes target neighborhood.
     mask: (B,1,H,W) in {0,1} or [0,1]
+    bg_weight: weight on pixels outside the dilated target neighborhood.
     """
+    bg_weight = float(bg_weight)
+    if bg_weight >= 1.0:
+        return torch.ones_like(mask)
     if dilate <= 0:
-        return torch.clamp(mask, 0.0, 1.0)
+        region = torch.clamp(mask, 0.0, 1.0)
+        return bg_weight + (1.0 - bg_weight) * region
 
     # avg_pool as cheap dilation approximation on soft/hard masks
     k = 2 * dilate + 1
     pooled = F.avg_pool2d(mask, kernel_size=k, stride=1, padding=dilate)
     region = (pooled > 0).float()
-    # background gets small weight so gradients are not entirely zero outside
-    weight = 0.05 + 0.95 * region
+    # background gets a smaller weight so gradients are not entirely zero outside
+    weight = bg_weight + (1.0 - bg_weight) * region
     return weight
 
 
 class RegionSoftIoULoss(nn.Module):
-    def __init__(self, dilate=3):
+    def __init__(self, dilate=3, bg_weight=0.05):
         super().__init__()
         self.dilate = dilate
+        self.bg_weight = float(bg_weight)
 
     def forward(self, pred, target):
-        weight = make_target_region_weight(target, self.dilate)
+        if self.bg_weight >= 1.0:
+            return soft_iou_loss(pred, target)
+        weight = make_target_region_weight(target, self.dilate, bg_weight=self.bg_weight)
         return soft_iou_loss(pred, target, weight=weight)
 
 
