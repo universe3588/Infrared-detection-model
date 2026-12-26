@@ -1,0 +1,1012 @@
+{
+  "official": {
+    "teacher": {
+      "n": 214,
+      "IoU": 0.7925617184995191,
+      "Pd": 0.9847908745247148,
+      "Fa_1e6": 2.3529908367406542,
+      "fa_pixels": 33.0,
+      "fa_on": 2.0,
+      "fa_off": 31.0,
+      "tp": 7416,
+      "fp": 1008,
+      "fn": 933,
+      "top": [
+        {
+          "stem": "Misc_85",
+          "fa": 12.0,
+          "on": 0,
+          "off": 12.0,
+          "hits": 1,
+          "targets": 1,
+          "pred": 61,
+          "gt": 53,
+          "hit_pix": 44,
+          "fa_blobs": [
+            {
+              "area": 12.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        },
+        {
+          "stem": "Misc_326",
+          "fa": 8.0,
+          "on": 0,
+          "off": 8.0,
+          "hits": 2,
+          "targets": 2,
+          "pred": 43,
+          "gt": 37,
+          "hit_pix": 32,
+          "fa_blobs": [
+            {
+              "area": 8.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        },
+        {
+          "stem": "Misc_73",
+          "fa": 7.0,
+          "on": 0,
+          "off": 7.0,
+          "hits": 1,
+          "targets": 1,
+          "pred": 15,
+          "gt": 6,
+          "hit_pix": 6,
+          "fa_blobs": [
+            {
+              "area": 7.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        },
+        {
+          "stem": "Misc_130",
+          "fa": 3.0,
+          "on": 2.0,
+          "off": 1.0,
+          "hits": 1,
+          "targets": 1,
+          "pred": 32,
+          "gt": 41,
+          "hit_pix": 30,
+          "fa_blobs": [
+            {
+              "area": 1.0,
+              "overlap_gt": 0,
+              "on_target": false
+            },
+            {
+              "area": 2.0,
+              "overlap_gt": 2,
+              "on_target": true
+            }
+          ],
+          "misses": []
+        },
+        {
+          "stem": "Misc_207",
+          "fa": 2.0,
+          "on": 0,
+          "off": 2.0,
+          "hits": 2,
+          "targets": 2,
+          "pred": 26,
+          "gt": 26,
+          "hit_pix": 21,
+          "fa_blobs": [
+            {
+              "area": 2.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        },
+        {
+          "stem": "Misc_123",
+          "fa": 1.0,
+          "on": 0,
+          "off": 1.0,
+          "hits": 1,
+          "targets": 1,
+          "pred": 9,
+          "gt": 8,
+          "hit_pix": 7,
+          "fa_blobs": [
+            {
+              "area": 1.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        },
+        {
+          "stem": "Misc_307",
+          "fa": 0,
+          "on": 0,
+          "off": 0,
+          "hits": 1,
+          "targets": 2,
+          "pred": 26,
+          "gt": 20,
+          "hit_pix": 20,
+          "fa_blobs": [],
+          "misses": [
+            {
+              "gt_area": 13.0,
+              "overlaps": [
+                {
+                  "area": 26.0,
+                  "overlap": 13,
+                  "dist": 1.4620444468267875
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "Misc_308",
+          "fa": 0,
+          "on": 0,
+          "off": 0,
+          "hits": 2,
+          "targets": 3,
+          "pred": 32,
+          "gt": 45,
+          "hit_pix": 29,
+          "fa_blobs": [],
+          "misses": [
+            {
+              "gt_area": 15.0,
+              "overlaps": []
+            }
+          ]
+        },
+        {
+          "stem": "Misc_35",
+          "fa": 0,
+          "on": 0,
+          "off": 0,
+          "hits": 0,
+          "targets": 1,
+          "pred": 0,
+          "gt": 5,
+          "hit_pix": 0,
+          "fa_blobs": [],
+          "misses": [
+            {
+              "gt_area": 5.0,
+              "overlaps": []
+            }
+          ]
+        },
+        {
+          "stem": "Misc_37",
+          "fa": 0,
+          "on": 0,
+          "off": 0,
+          "hits": 0,
+          "targets": 1,
+          "pred": 0,
+          "gt": 5,
+          "hit_pix": 0,
+          "fa_blobs": [],
+          "misses": [
+            {
+              "gt_area": 5.0,
+              "overlaps": []
+            }
+          ]
+        }
+      ],
+      "images_with_fa": 6
+    },
+    "old_student": {
+      "n": 214,
+      "IoU": 0.7727272727272727,
+      "Pd": 0.9771863117870723,
+      "Fa_1e6": 22.74557808849299,
+      "fa_pixels": 319.0,
+      "fa_on": 210.0,
+      "fa_off": 109.0,
+      "tp": 7242,
+      "fp": 1023,
+      "fn": 1107,
+      "top": [
+        {
+          "stem": "Misc_60",
+          "fa": 118.0,
+          "on": 118.0,
+          "off": 0.0,
+          "hits": 0,
+          "targets": 1,
+          "pred": 118,
+          "gt": 218,
+          "hit_pix": 113,
+          "fa_blobs": [
+            {
+              "area": 57.0,
+              "overlap_gt": 53,
+              "on_target": true
+            },
+            {
+              "area": 61.0,
+              "overlap_gt": 60,
+              "on_target": true
+            }
+          ],
+          "misses": [
+            {
+              "gt_area": 218.0,
+              "overlaps": [
+                {
+                  "area": 57.0,
+                  "overlap": 53,
+                  "dist": 5.2791526338601615
+                },
+                {
+                  "area": 61.0,
+                  "overlap": 60,
+                  "dist": 7.125913183911537
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "Misc_137",
+          "fa": 90.0,
+          "on": 90.0,
+          "off": 0.0,
+          "hits": 0,
+          "targets": 1,
+          "pred": 90,
+          "gt": 136,
+          "hit_pix": 89,
+          "fa_blobs": [
+            {
+              "area": 75.0,
+              "overlap_gt": 74,
+              "on_target": true
+            },
+            {
+              "area": 15.0,
+              "overlap_gt": 15,
+              "on_target": true
+            }
+          ],
+          "misses": [
+            {
+              "gt_area": 136.0,
+              "overlaps": [
+                {
+                  "area": 75.0,
+                  "overlap": 74,
+                  "dist": 3.2263533218482143
+                },
+                {
+                  "area": 15.0,
+                  "overlap": 15,
+                  "dist": 7.100519096775641
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "Misc_110",
+          "fa": 27.0,
+          "on": 0,
+          "off": 27.0,
+          "hits": 1,
+          "targets": 1,
+          "pred": 90,
+          "gt": 73,
+          "hit_pix": 62,
+          "fa_blobs": [
+            {
+              "area": 27.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        },
+        {
+          "stem": "Misc_361",
+          "fa": 27.0,
+          "on": 0,
+          "off": 27.0,
+          "hits": 1,
+          "targets": 1,
+          "pred": 55,
+          "gt": 28,
+          "hit_pix": 25,
+          "fa_blobs": [
+            {
+              "area": 27.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        },
+        {
+          "stem": "Misc_356",
+          "fa": 21.0,
+          "on": 0,
+          "off": 21.0,
+          "hits": 1,
+          "targets": 1,
+          "pred": 54,
+          "gt": 18,
+          "hit_pix": 18,
+          "fa_blobs": [
+            {
+              "area": 21.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        },
+        {
+          "stem": "Misc_73",
+          "fa": 9.0,
+          "on": 0,
+          "off": 9.0,
+          "hits": 1,
+          "targets": 1,
+          "pred": 17,
+          "gt": 6,
+          "hit_pix": 6,
+          "fa_blobs": [
+            {
+              "area": 9.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        },
+        {
+          "stem": "Misc_85",
+          "fa": 9.0,
+          "on": 0,
+          "off": 9.0,
+          "hits": 1,
+          "targets": 1,
+          "pred": 55,
+          "gt": 53,
+          "hit_pix": 42,
+          "fa_blobs": [
+            {
+              "area": 9.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        },
+        {
+          "stem": "Misc_130",
+          "fa": 7.0,
+          "on": 0,
+          "off": 7.0,
+          "hits": 1,
+          "targets": 1,
+          "pred": 37,
+          "gt": 41,
+          "hit_pix": 29,
+          "fa_blobs": [
+            {
+              "area": 7.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        },
+        {
+          "stem": "Misc_287",
+          "fa": 6.0,
+          "on": 0,
+          "off": 6.0,
+          "hits": 1,
+          "targets": 1,
+          "pred": 21,
+          "gt": 7,
+          "hit_pix": 7,
+          "fa_blobs": [
+            {
+              "area": 6.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        },
+        {
+          "stem": "Misc_28",
+          "fa": 3.0,
+          "on": 0,
+          "off": 3.0,
+          "hits": 2,
+          "targets": 2,
+          "pred": 96,
+          "gt": 114,
+          "hit_pix": 93,
+          "fa_blobs": [
+            {
+              "area": 3.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        }
+      ],
+      "images_with_fa": 11
+    },
+    "tconn_student": {
+      "n": 214,
+      "IoU": 0.7523477587375351,
+      "Pd": 0.9847908745247148,
+      "Fa_1e6": 17.896990909754674,
+      "fa_pixels": 251.0,
+      "fa_on": 2.0,
+      "fa_off": 249.0,
+      "tp": 7771,
+      "fp": 1980,
+      "fn": 578,
+      "top": [
+        {
+          "stem": "Misc_356",
+          "fa": 82.0,
+          "on": 0,
+          "off": 82.0,
+          "hits": 1,
+          "targets": 1,
+          "pred": 115,
+          "gt": 18,
+          "hit_pix": 18,
+          "fa_blobs": [
+            {
+              "area": 82.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        },
+        {
+          "stem": "Misc_361",
+          "fa": 48.0,
+          "on": 0,
+          "off": 48.0,
+          "hits": 1,
+          "targets": 1,
+          "pred": 78,
+          "gt": 28,
+          "hit_pix": 27,
+          "fa_blobs": [
+            {
+              "area": 15.0,
+              "overlap_gt": 0,
+              "on_target": false
+            },
+            {
+              "area": 33.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        },
+        {
+          "stem": "Misc_110",
+          "fa": 39.0,
+          "on": 0,
+          "off": 39.0,
+          "hits": 1,
+          "targets": 1,
+          "pred": 111,
+          "gt": 73,
+          "hit_pix": 65,
+          "fa_blobs": [
+            {
+              "area": 39.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        },
+        {
+          "stem": "Misc_73",
+          "fa": 18.0,
+          "on": 0,
+          "off": 18.0,
+          "hits": 1,
+          "targets": 1,
+          "pred": 26,
+          "gt": 6,
+          "hit_pix": 6,
+          "fa_blobs": [
+            {
+              "area": 13.0,
+              "overlap_gt": 0,
+              "on_target": false
+            },
+            {
+              "area": 5.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        },
+        {
+          "stem": "Misc_85",
+          "fa": 18.0,
+          "on": 0,
+          "off": 18.0,
+          "hits": 1,
+          "targets": 1,
+          "pred": 71,
+          "gt": 53,
+          "hit_pix": 47,
+          "fa_blobs": [
+            {
+              "area": 18.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        },
+        {
+          "stem": "Misc_287",
+          "fa": 7.0,
+          "on": 0,
+          "off": 7.0,
+          "hits": 1,
+          "targets": 1,
+          "pred": 24,
+          "gt": 7,
+          "hit_pix": 7,
+          "fa_blobs": [
+            {
+              "area": 7.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        },
+        {
+          "stem": "Misc_326",
+          "fa": 7.0,
+          "on": 0,
+          "off": 7.0,
+          "hits": 2,
+          "targets": 2,
+          "pred": 44,
+          "gt": 37,
+          "hit_pix": 34,
+          "fa_blobs": [
+            {
+              "area": 7.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        },
+        {
+          "stem": "Misc_82",
+          "fa": 7.0,
+          "on": 0,
+          "off": 7.0,
+          "hits": 1,
+          "targets": 1,
+          "pred": 47,
+          "gt": 32,
+          "hit_pix": 32,
+          "fa_blobs": [
+            {
+              "area": 1.0,
+              "overlap_gt": 0,
+              "on_target": false
+            },
+            {
+              "area": 6.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        },
+        {
+          "stem": "Misc_79",
+          "fa": 6.0,
+          "on": 0,
+          "off": 6.0,
+          "hits": 1,
+          "targets": 1,
+          "pred": 21,
+          "gt": 10,
+          "hit_pix": 10,
+          "fa_blobs": [
+            {
+              "area": 6.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        },
+        {
+          "stem": "Misc_239",
+          "fa": 4.0,
+          "on": 0,
+          "off": 4.0,
+          "hits": 1,
+          "targets": 1,
+          "pred": 115,
+          "gt": 82,
+          "hit_pix": 81,
+          "fa_blobs": [
+            {
+              "area": 4.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        }
+      ],
+      "images_with_fa": 18
+    }
+  },
+  "leakfree": {
+    "teacher": {
+      "n": 42,
+      "IoU": 0.8092485549132948,
+      "Pd": 1.0,
+      "Fa_1e6": 0.0,
+      "fa_pixels": 0.0,
+      "fa_on": 0.0,
+      "fa_off": 0.0,
+      "tp": 1400,
+      "fp": 190,
+      "fn": 140,
+      "top": [],
+      "images_with_fa": 0
+    },
+    "old_student": {
+      "n": 42,
+      "IoU": 0.7848173515981736,
+      "Pd": 1.0,
+      "Fa_1e6": 17.43861607142857,
+      "fa_pixels": 48.0,
+      "fa_on": 0.0,
+      "fa_off": 48.0,
+      "tp": 1375,
+      "fp": 212,
+      "fn": 165,
+      "top": [
+        {
+          "stem": "Misc_110",
+          "fa": 27.0,
+          "on": 0,
+          "off": 27.0,
+          "hits": 1,
+          "targets": 1,
+          "pred": 90,
+          "gt": 73,
+          "hit_pix": 62,
+          "fa_blobs": [
+            {
+              "area": 27.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        },
+        {
+          "stem": "Misc_356",
+          "fa": 21.0,
+          "on": 0,
+          "off": 21.0,
+          "hits": 1,
+          "targets": 1,
+          "pred": 54,
+          "gt": 18,
+          "hit_pix": 18,
+          "fa_blobs": [
+            {
+              "area": 21.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        }
+      ],
+      "images_with_fa": 2
+    },
+    "tconn_student": {
+      "n": 42,
+      "IoU": 0.7297702297702298,
+      "Pd": 1.0,
+      "Fa_1e6": 46.139671688988095,
+      "fa_pixels": 127.0,
+      "fa_on": 0.0,
+      "fa_off": 127.0,
+      "tp": 1461,
+      "fp": 462,
+      "fn": 79,
+      "top": [
+        {
+          "stem": "Misc_356",
+          "fa": 82.0,
+          "on": 0,
+          "off": 82.0,
+          "hits": 1,
+          "targets": 1,
+          "pred": 115,
+          "gt": 18,
+          "hit_pix": 18,
+          "fa_blobs": [
+            {
+              "area": 82.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        },
+        {
+          "stem": "Misc_110",
+          "fa": 39.0,
+          "on": 0,
+          "off": 39.0,
+          "hits": 1,
+          "targets": 1,
+          "pred": 111,
+          "gt": 73,
+          "hit_pix": 65,
+          "fa_blobs": [
+            {
+              "area": 39.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        },
+        {
+          "stem": "Misc_79",
+          "fa": 6.0,
+          "on": 0,
+          "off": 6.0,
+          "hits": 1,
+          "targets": 1,
+          "pred": 21,
+          "gt": 10,
+          "hit_pix": 10,
+          "fa_blobs": [
+            {
+              "area": 6.0,
+              "overlap_gt": 0,
+              "on_target": false
+            }
+          ],
+          "misses": []
+        }
+      ],
+      "images_with_fa": 3
+    }
+  },
+  "focus": {
+    "Misc_60": {
+      "teacher": {
+        "stem": "Misc_60",
+        "gt": 218,
+        "pred": 215,
+        "hit": 194,
+        "blobs": 1,
+        "hits": 1,
+        "targets": 1,
+        "gt_prob_mean": 0.8850607872009277,
+        "gt_prob_min": 3.388094996023555e-16,
+        "gt_below_05": 24,
+        "fa": [],
+        "misses": []
+      },
+      "old_student": {
+        "stem": "Misc_60",
+        "gt": 218,
+        "pred": 118,
+        "hit": 113,
+        "blobs": 2,
+        "hits": 0,
+        "targets": 1,
+        "gt_prob_mean": 0.5206964015960693,
+        "gt_prob_min": 2.1789700263327253e-19,
+        "gt_below_05": 105,
+        "fa": [
+          {
+            "area": 57.0,
+            "overlap_gt": 53,
+            "on_target": true
+          },
+          {
+            "area": 61.0,
+            "overlap_gt": 60,
+            "on_target": true
+          }
+        ],
+        "misses": [
+          {
+            "gt_area": 218.0,
+            "overlaps": [
+              {
+                "area": 57.0,
+                "overlap": 53,
+                "dist": 5.2791526338601615
+              },
+              {
+                "area": 61.0,
+                "overlap": 60,
+                "dist": 7.125913183911537
+              }
+            ]
+          }
+        ]
+      },
+      "tconn_student": {
+        "stem": "Misc_60",
+        "gt": 218,
+        "pred": 210,
+        "hit": 192,
+        "blobs": 1,
+        "hits": 1,
+        "targets": 1,
+        "gt_prob_mean": 0.8758764863014221,
+        "gt_prob_min": 5.859481872145036e-14,
+        "gt_below_05": 26,
+        "fa": [],
+        "misses": []
+      }
+    },
+    "Misc_137": {
+      "teacher": {
+        "stem": "Misc_137",
+        "gt": 136,
+        "pred": 116,
+        "hit": 111,
+        "blobs": 1,
+        "hits": 1,
+        "targets": 1,
+        "gt_prob_mean": 0.8159723877906799,
+        "gt_prob_min": 2.1304127150009906e-14,
+        "gt_below_05": 25,
+        "fa": [],
+        "misses": []
+      },
+      "old_student": {
+        "stem": "Misc_137",
+        "gt": 136,
+        "pred": 90,
+        "hit": 89,
+        "blobs": 2,
+        "hits": 0,
+        "targets": 1,
+        "gt_prob_mean": 0.6520647406578064,
+        "gt_prob_min": 4.175657283595098e-15,
+        "gt_below_05": 47,
+        "fa": [
+          {
+            "area": 75.0,
+            "overlap_gt": 74,
+            "on_target": true
+          },
+          {
+            "area": 15.0,
+            "overlap_gt": 15,
+            "on_target": true
+          }
+        ],
+        "misses": [
+          {
+            "gt_area": 136.0,
+            "overlaps": [
+              {
+                "area": 75.0,
+                "overlap": 74,
+                "dist": 3.2263533218482143
+              },
+              {
+                "area": 15.0,
+                "overlap": 15,
+                "dist": 7.100519096775641
+              }
+            ]
+          }
+        ]
+      },
+      "tconn_student": {
+        "stem": "Misc_137",
+        "gt": 136,
+        "pred": 116,
+        "hit": 112,
+        "blobs": 1,
+        "hits": 1,
+        "targets": 1,
+        "gt_prob_mean": 0.8176977634429932,
+        "gt_prob_min": 3.6325220609256803e-10,
+        "gt_below_05": 24,
+        "fa": [],
+        "misses": []
+      }
+    }
+  },
+  "leak_ids": [
+    "Misc_110",
+    "Misc_111",
+    "Misc_124",
+    "Misc_139",
+    "Misc_145",
+    "Misc_15",
+    "Misc_153",
+    "Misc_154",
+    "Misc_156",
+    "Misc_176",
+    "Misc_203",
+    "Misc_205",
+    "Misc_235",
+    "Misc_240",
+    "Misc_248",
+    "Misc_25",
+    "Misc_270",
+    "Misc_274",
+    "Misc_276",
+    "Misc_277",
+    "Misc_303",
+    "Misc_306",
+    "Misc_317",
+    "Misc_323",
+    "Misc_331",
+    "Misc_34",
+    "Misc_345",
+    "Misc_346",
+    "Misc_347",
+    "Misc_356",
+    "Misc_357",
+    "Misc_374",
+    "Misc_386",
+    "Misc_387",
+    "Misc_394",
+    "Misc_395",
+    "Misc_396",
+    "Misc_413",
+    "Misc_54",
+    "Misc_66",
+    "Misc_79",
+    "Misc_91"
+  ]
+}

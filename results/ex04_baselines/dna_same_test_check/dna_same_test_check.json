@@ -1,0 +1,103 @@
+{
+  "rows": [
+    {
+      "model": "paper_teacher",
+      "split": "paper_test_86",
+      "n_images": 86,
+      "IoU": 0.71712652249565,
+      "nIoU": 0.7214072783107305,
+      "Pd": 0.963302752293578,
+      "Fa_1e6": 3.903411155523256
+    },
+    {
+      "model": "paper_teacher",
+      "split": "official_test_214_LEAKED",
+      "n_images": 214,
+      "IoU": 0.7774129353233831,
+      "nIoU": 0.7415455764462071,
+      "Pd": 0.9809885931558935,
+      "Fa_1e6": 3.707743136682243
+    },
+    {
+      "model": "paper_teacher",
+      "split": "leakfree_42",
+      "n_images": 42,
+      "IoU": 0.755880815473079,
+      "nIoU": 0.7232532794314699,
+      "Pd": 0.9811320754716981,
+      "Fa_1e6": 2.5431315104166665
+    },
+    {
+      "model": "paper_teacher",
+      "split": "paper_test_in_official_train_44",
+      "n_images": 44,
+      "IoU": 0.6819905213270142,
+      "nIoU": 0.7196451863318428,
+      "Pd": 0.9464285714285714,
+      "Fa_1e6": 5.201859907670454
+    },
+    {
+      "model": "paper_teacher",
+      "split": "official_test_seen_by_paper_train_172",
+      "n_images": 172,
+      "IoU": 0.7824751136782598,
+      "nIoU": 0.7460123001358521,
+      "Pd": 0.9809523809523809,
+      "Fa_1e6": 3.992125045421512
+    },
+    {
+      "model": "public_resnet18",
+      "split": "paper_test_86_LEAKED",
+      "n_images": 86,
+      "IoU": 0.8013513513513514,
+      "nIoU": 0.7746680076977943,
+      "Pd": 1.0,
+      "Fa_1e6": 1.2419944585755816
+    },
+    {
+      "model": "public_resnet18",
+      "split": "official_test_214",
+      "n_images": 214,
+      "IoU": 0.7925617184995191,
+      "nIoU": 0.760113127127297,
+      "Pd": 0.9847908745247148,
+      "Fa_1e6": 2.3529908367406542
+    },
+    {
+      "model": "public_resnet18",
+      "split": "leakfree_42",
+      "n_images": 42,
+      "IoU": 0.8092485549132948,
+      "nIoU": 0.7857027831473538,
+      "Pd": 1.0,
+      "Fa_1e6": 0.0
+    },
+    {
+      "model": "public_resnet18",
+      "split": "paper_test_in_official_train_44",
+      "n_images": 44,
+      "IoU": 0.7944162436548223,
+      "nIoU": 0.7641348129504874,
+      "Pd": 1.0,
+      "Fa_1e6": 2.4275346235795454
+    },
+    {
+      "model": "public_resnet18",
+      "split": "official_test_seen_by_paper_train_172",
+      "n_images": 172,
+      "IoU": 0.7887767143044447,
+      "nIoU": 0.7538644901921667,
+      "Pd": 0.9809523809523809,
+      "Fa_1e6": 2.927558366642442
+    }
+  ],
+  "counts": {
+    "paper_train": 341,
+    "paper_test": 86,
+    "official_train": 213,
+    "official_test": 214,
+    "paper_test_in_official_train": 44,
+    "official_test_in_paper_train": 172,
+    "leakfree_42": 42
+  }
+}
